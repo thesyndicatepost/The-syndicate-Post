@@ -1,0 +1,7 @@
+# Launch audit — 14 December 2026
+
+Source inspection: 14 HTML pages; no missing local href/src files or fragment IDs identified; no duplicate HTML IDs; all pages noindex. Directory: 181 cards and distinct HTTPS domains. These checks do not verify external websites, ownership, regulatory status or browser rendering. SEO build check succeeded. Public Workers URL could not be fetched by the assistant's browsing tool. User previously confirmed homepage worked.
+
+Changes: basic browser security headers using Workers static assets _headers; homepage article fallback; preserve archive cards when catalogue fetch fails; mobile gutters and navigation. No change to Wrangler routing. X-Robots-Tag applies during development; remove global noindex at launch, retain editorial noindex rules. Source checks are not a penetration test.
+
+Launch blockers: confirm permanent domain; browser test all pages and article links on desktop/mobile; verify new Cloudflare build and HTTP headers; confirm directory official URLs and current operators individually; verify photo permissions; decide pricing and advertising terms; publish accurate contact/privacy information; secure the editorial tools if moving beyond local-only drafting. Public repository and tools must not contain passwords, private records or customer data. Connect consent-based newsletter provider and confirm official social URLs before enabling subscriptions or account links. Test accessibility/performance with Lighthouse on live domain. No subscriber collection or checkout enabled.
