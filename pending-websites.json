@@ -1,0 +1,1061 @@
+{
+  "updated": "2026-12-14",
+  "purpose": "Research register: excluded from public directory until official operator website is identified and verified. Sources are leads, not official website confirmations.",
+  "count": 80,
+  "entries": [
+    {
+      "id": "4racing-owners-club",
+      "name": "4Racing Owners Club",
+      "description": "National Hunt shared ownership group.",
+      "ownership_model": "Syndicate / club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/4racing-owners-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"4racing-owners-club\" data-type=\"Syndicate / club\" data-code=\"Jumps\"><h2><a href=\"#4racing-owners-club\">4Racing Owners Club</a></h2><p>National Hunt shared ownership group.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#4racing-owners-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%204Racing%20Owners%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "affordable-horseracing-partnership",
+      "name": "Affordable Horseracing Partnership",
+      "description": "Flat ownership scheme listed in the independent comparison directory.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racingdatabase.com/flat/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"affordable-horseracing-partnership\" data-type=\"Syndicate\" data-code=\"Flat\"><h2><a href=\"#affordable-horseracing-partnership\">Affordable Horseracing Partnership</a></h2><p>Flat ownership scheme listed in the independent comparison directory.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#affordable-horseracing-partnership\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Affordable%20Horseracing%20Partnership\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "alex-hales-racing-club",
+      "name": "Alex Hales Racing Club",
+      "description": "Trainer-linked membership at Alex Hales's yard near Banbury.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.horsebox.io/race-clubs"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"alex-hales-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#alex-hales-racing-club\">Alex Hales Racing Club</a></h2><p>Trainer-linked membership at Alex Hales's yard near Banbury.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#alex-hales-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Alex%20Hales%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "all-for-one-racing",
+      "name": "All For One Racing",
+      "description": "Industry directory listing; current arrangements to be confirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/page/2/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"all-for-one-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#all-for-one-racing\">All For One Racing</a></h2><p>Industry directory listing; current arrangements to be confirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#all-for-one-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20All%20For%20One%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "ben-lund-racing-club",
+      "name": "Ben Lund Racing Club",
+      "description": "Somerset trainer-linked membership scheme listed by a specialist directory. Current activity not independently confirmed.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.mykingdomforahorse.org/finder/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"ben-lund-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#ben-lund-racing-club\">Ben Lund Racing Club</a></h2><p>Somerset trainer-linked membership scheme listed by a specialist directory. Current activity not independently confirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#ben-lund-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Ben%20Lund%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "ben-turner-racing",
+      "name": "Ben Turner Racing",
+      "description": "Bloodstock agent Darren O’Dwyer describes sourcing Charlus for Ben Turner’s syndicate and inviting enquiries about remaining shares. Current availability is not confirmed.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.dpodwyerbloodstock.co.uk/news"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"ben-turner-racing\" data-type=\"Syndicate\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#ben-turner-racing\">Ben Turner Racing</a></h2><p>Bloodstock agent Darren O’Dwyer describes sourcing Charlus for Ben Turner’s syndicate and inviting enquiries about remaining shares. Current availability is not confirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#ben-turner-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Ben%20Turner%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "capture-the-moment-k-bler-racing",
+      "name": "Capture The Moment (Kübler Racing)",
+      "description": "Daniel and Claire Kübler's ownership offering; also associated with Diskovery Partnership and Innovate Racing.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/capture-the-moment/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"capture-the-moment-k-bler-racing\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#capture-the-moment-k-bler-racing\">Capture The Moment (Kübler Racing)</a></h2><p>Daniel and Claire Kübler's ownership offering; also associated with Diskovery Partnership and Innovate Racing.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#capture-the-moment-k-bler-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Capture%20The%20Moment%20(K%C3%BCbler%20Racing)\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "century-racing-club",
+      "name": "Century Racing Club",
+      "description": "Multi-horse scheme described in trade press in 2024 and listed in Racehorse UK. Current trading status and legal model unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://theownerbreeder.com/stories/fantoms-mission/",
+        "https://racehorseuk.co.uk/racehorse-syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"century-racing-club\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#century-racing-club\">Century Racing Club</a></h2><p>Multi-horse scheme described in trade press in 2024 and listed in Racehorse UK. Current trading status and legal model unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#century-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Century%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "cheltenham-south-west-racing-club",
+      "name": "Cheltenham & South West Racing Club",
+      "description": "Cheltenham, Gloucestershire.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"cheltenham-south-west-racing-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#cheltenham-south-west-racing-club\">Cheltenham &amp; South West Racing Club</a></h2><p>Cheltenham, Gloucestershire.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#cheltenham-south-west-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Cheltenham%20%26%20South%20West%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "city-slickers-racing-club",
+      "name": "City Slickers Racing Club",
+      "description": "Industry directory identifies the club with Philip Kirby in North Yorkshire. Current membership arrangements not independently confirmed.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.mykingdomforahorse.org/finder/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"city-slickers-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#city-slickers-racing-club\">City Slickers Racing Club</a></h2><p>Industry directory identifies the club with Philip Kirby in North Yorkshire. Current membership arrangements not independently confirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#city-slickers-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20City%20Slickers%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "clarendon-thoroughbred-racing",
+      "name": "Clarendon Thoroughbred Racing",
+      "description": "Yorkshire; Ed Bethell's yard.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/",
+        "https://bethellracing.co.uk/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"clarendon-thoroughbred-racing\" data-type=\"Syndicate\" data-code=\"Flat\"><h2><a href=\"#clarendon-thoroughbred-racing\">Clarendon Thoroughbred Racing</a></h2><p>Yorkshire; Ed Bethell's yard.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#clarendon-thoroughbred-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Clarendon%20Thoroughbred%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "clear-racing",
+      "name": "Clear Racing",
+      "description": "Named in RSA membership directory; current offering unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"clear-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#clear-racing\">Clear Racing</a></h2><p>Named in RSA membership directory; current offering unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#clear-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Clear%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "cynthia-woods-racing",
+      "name": "Cynthia Woods Racing",
+      "description": "East Sussex trainer-linked syndicates described in the Jumps Club industry directory.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/directory/cynthia-woods-racing/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"cynthia-woods-racing\" data-type=\"Syndicate\" data-code=\"Jumps\"><h2><a href=\"#cynthia-woods-racing\">Cynthia Woods Racing</a></h2><p>East Sussex trainer-linked syndicates described in the Jumps Club industry directory.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#cynthia-woods-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Cynthia%20Woods%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "daffodil-racing",
+      "name": "Daffodil Racing",
+      "description": "Named in RSA membership directory; current offering unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"daffodil-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#daffodil-racing\">Daffodil Racing</a></h2><p>Named in RSA membership directory; current offering unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#daffodil-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Daffodil%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "decimus-racing",
+      "name": "Decimus Racing",
+      "description": "Named in RSA membership directory; current offering unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"decimus-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#decimus-racing\">Decimus Racing</a></h2><p>Named in RSA membership directory; current offering unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#decimus-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Decimus%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "devon-racing",
+      "name": "Devon Racing",
+      "description": "Horsebox lists horses with Nigel Hawke and Mark Hoad.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.horsebox.io/marketplace/browse"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"devon-racing\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#devon-racing\">Devon Racing</a></h2><p>Horsebox lists horses with Nigel Hawke and Mark Hoad.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#devon-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Devon%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "ds-bloodstock",
+      "name": "DS Bloodstock",
+      "description": "Named scheme associated with Mick and David Easterby, whose site lists DS Bloodstock separately. Independent management and contract terms not established.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Flat",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.mickeasterby.co.uk/syndicatedetails.cfm?id=36",
+        "https://racehorseuk.co.uk/racehorse-syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"ds-bloodstock\" data-type=\"Check agreement\" data-code=\"Flat\"><h2><a href=\"#ds-bloodstock\">DS Bloodstock</a></h2><p>Named scheme associated with Mick and David Easterby, whose site lists DS Bloodstock separately. Independent management and contract terms not established.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#ds-bloodstock\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20DS%20Bloodstock\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "dynasty-racing",
+      "name": "Dynasty Racing",
+      "description": "Operator with ownership and lease arrangements across Britain and Ireland.",
+      "ownership_model": "Syndicate / club",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racingdatabase.com/regions/multiple-regions/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"dynasty-racing\" data-type=\"Syndicate / club\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#dynasty-racing\">Dynasty Racing</a></h2><p>Operator with ownership and lease arrangements across Britain and Ireland.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#dynasty-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Dynasty%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "endless-acres-racing",
+      "name": "Endless Acres Racing",
+      "description": "Welsh stud-based ownership scheme in the Vale of Glamorgan; renewal status unconfirmed.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/endless-acres-racing/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"endless-acres-racing\" data-type=\"Syndicate\" data-code=\"Flat\"><h2><a href=\"#endless-acres-racing\">Endless Acres Racing</a></h2><p>Welsh stud-based ownership scheme in the Vale of Glamorgan; renewal status unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#endless-acres-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Endless%20Acres%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "fakenham-race-club",
+      "name": "Fakenham Race Club",
+      "description": "Norfolk racehorse club, distinct from ordinary racecourse admission membership. Confirm current season arrangements.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racingpost.com/news/features/series/so-whats-it-like-to-be-part-of-the-fakenham-race-club-aljqd5n91RNe/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"fakenham-race-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#fakenham-race-club\">Fakenham Race Club</a></h2><p>Norfolk racehorse club, distinct from ordinary racecourse admission membership. Confirm current season arrangements.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#fakenham-race-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Fakenham%20Race%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "flawless-racing",
+      "name": "Flawless Racing",
+      "description": "Named in the RSA member directory; current public offerings have not been established.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"flawless-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#flawless-racing\">Flawless Racing</a></h2><p>Named in the RSA member directory; current public offerings have not been established.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#flawless-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Flawless%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "folkham-stud-syndicates",
+      "name": "Folkham Stud Syndicates",
+      "description": "Named in the RSA member directory; current public offerings have not been established.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"folkham-stud-syndicates\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#folkham-stud-syndicates\">Folkham Stud Syndicates</a></h2><p>Named in the RSA member directory; current public offerings have not been established.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#folkham-stud-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Folkham%20Stud%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "g-t-racing-club",
+      "name": "G&T Racing Club",
+      "description": "Listed in the shared ownership archive; club or ownership rights require confirmation.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/page/2/",
+        "https://staibles.com/listing/tom-ellis-racing-g-t-racing-club"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"g-t-racing-club\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#g-t-racing-club\">G&amp;T Racing Club</a></h2><p>Listed in the shared ownership archive; club or ownership rights require confirmation.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd><dt>Related scheme information</dt><dd>Also listed as the G&amp;T Racing Club with Tom Ellis Racing; not counted as a second operator.</dd></dl><a href=\"#g-t-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20G%26T%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "gay-kelleway-racing",
+      "name": "Gay Kelleway Racing",
+      "description": "RSA-listed trainer-linked scheme also described in a public syndication catalogue. Trainer website availability and present terms are unconfirmed.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/",
+        "https://www.lslracing.com/RacingCatalogueAll/racehorse-syndicates"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"gay-kelleway-racing\" data-type=\"Syndicate\" data-code=\"Flat\"><h2><a href=\"#gay-kelleway-racing\">Gay Kelleway Racing</a></h2><p>RSA-listed trainer-linked scheme also described in a public syndication catalogue. Trainer website availability and present terms are unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#gay-kelleway-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Gay%20Kelleway%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "habton-racing-club",
+      "name": "Habton Racing Club",
+      "description": "Listed separately from Reality Partners by Go Racing in Yorkshire, with Tim Easterby as trainer. Confirm club terms and management.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"habton-racing-club\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#habton-racing-club\">Habton Racing Club</a></h2><p>Listed separately from Reality Partners by Go Racing in Yorkshire, with Tim Easterby as trainer. Confirm club terms and management.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#habton-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Habton%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "harriet-dickin-racing",
+      "name": "Harriet Dickin Racing",
+      "description": "Cotswolds training-yard ownership enquiries; verify current shared ownership packages.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"harriet-dickin-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#harriet-dickin-racing\">Harriet Dickin Racing</a></h2><p>Cotswolds training-yard ownership enquiries; verify current shared ownership packages.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#harriet-dickin-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Harriet%20Dickin%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "harry-whittington-racing",
+      "name": "Harry Whittington Racing",
+      "description": "Syndicate management and pre-training.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"harry-whittington-racing\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#harry-whittington-racing\">Harry Whittington Racing</a></h2><p>Syndicate management and pre-training.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#harry-whittington-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Harry%20Whittington%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "hatch-elsworth-syndicate",
+      "name": "Hatch A Plan / Hatch Elsworth Syndicate",
+      "description": "The current Racehorse UK listing calls this scheme Hatch A Plan, previously advertised as Hatch Elsworth. It describes lease participation in horses with Ryan Hatch. Some previously advertised horses have since changed ownership; current offering not confirmed.",
+      "ownership_model": "Lease syndicate",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racehorseuk.co.uk/racehorse-syndicates/",
+        "https://www.racingpost.com/profile/horse/5627433/lord-chamberlain/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"hatch-elsworth-syndicate\" data-type=\"Lease syndicate\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#hatch-elsworth-syndicate\">Hatch A Plan / Hatch Elsworth Syndicate</a></h2><p>The current Racehorse UK listing calls this scheme Hatch A Plan, previously advertised as Hatch Elsworth. It describes lease participation in horses with Ryan Hatch. Some previously advertised horses have since changed ownership; current offering not confirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#hatch-elsworth-syndicate\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Hatch%20Elsworth%20Syndicate\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "haydock-park-racing-club",
+      "name": "Haydock Park Racing Club",
+      "description": "Racecourse-linked club listed in Jumps Club's directory.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"haydock-park-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#haydock-park-racing-club\">Haydock Park Racing Club</a></h2><p>Racecourse-linked club listed in Jumps Club's directory.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#haydock-park-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Haydock%20Park%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "hicky-parmar-racing",
+      "name": "Hicky Parmar Racing",
+      "description": "British and international racing connections.",
+      "ownership_model": "Syndicate / club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/",
+        "https://staibles.com/listing/hicky-parmar-racing-club",
+        "https://racingdatabase.com/trainers/james-owen/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"hicky-parmar-racing\" data-type=\"Syndicate / club\" data-code=\"Check operator\"><h2><a href=\"#hicky-parmar-racing\">Hicky Parmar Racing</a></h2><p>British and international racing connections.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd><dt>Related ownership information</dt><dd>Also offers a racing club membership according to its published listing.</dd><dt>Related scheme information</dt><dd>A secondary comparison source describes club membership as well as syndication; check the current contract.</dd></dl><a href=\"#hicky-parmar-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Hicky%20Parmar%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "hill-house-racing-club",
+      "name": "Hill House Racing Club",
+      "description": "Yorkshire; listed with Jess Bedi.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"hill-house-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#hill-house-racing-club\">Hill House Racing Club</a></h2><p>Yorkshire; listed with Jess Bedi.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#hill-house-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Hill%20House%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "hp-racing",
+      "name": "HP Racing",
+      "description": "Established small-group racing syndicates.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"hp-racing\" data-type=\"Syndicate\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#hp-racing\">HP Racing</a></h2><p>Established small-group racing syndicates.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#hp-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20HP%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "infinity-racing-club",
+      "name": "Infinity Racing Club",
+      "description": "RSA-listed club; current membership terms require confirmation.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"infinity-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#infinity-racing-club\">Infinity Racing Club</a></h2><p>RSA-listed club; current membership terms require confirmation.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#infinity-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Infinity%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "johnson-white-racing-syndicates",
+      "name": "Johnson White Racing Syndicates",
+      "description": "Trainer-linked syndication established in 2023 at the Philip Hobbs and Johnson White yard; current offers not verified.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.teresadavis.co.uk/racing-team"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"johnson-white-racing-syndicates\" data-type=\"Syndicate\" data-code=\"Jumps\"><h2><a href=\"#johnson-white-racing-syndicates\">Johnson White Racing Syndicates</a></h2><p>Trainer-linked syndication established in 2023 at the Philip Hobbs and Johnson White yard; current offers not verified.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#johnson-white-racing-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Johnson%20White%20Racing%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "jolly-good-fun-racing-club",
+      "name": "Jolly Good Fun Racing Club",
+      "description": "Adstone, Northamptonshire.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/directory/jolly-good-fun-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"jolly-good-fun-racing-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#jolly-good-fun-racing-club\">Jolly Good Fun Racing Club</a></h2><p>Adstone, Northamptonshire.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#jolly-good-fun-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Jolly%20Good%20Fun%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "k-m-racing-club",
+      "name": "K&M Racing Club",
+      "description": "Near Stow-on-the-Wold, Gloucestershire.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"k-m-racing-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#k-m-racing-club\">K&amp;M Racing Club</a></h2><p>Near Stow-on-the-Wold, Gloucestershire.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#k-m-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20K%26M%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "kayley-woollacott-racing-club-syndicates",
+      "name": "Kayley Woollacott Racing Club & Syndicates",
+      "description": "Trainer-linked shared ownership options.",
+      "ownership_model": "Syndicate / club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/kayley-woollacott-racing-club-syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"kayley-woollacott-racing-club-syndicates\" data-type=\"Syndicate / club\" data-code=\"Check operator\"><h2><a href=\"#kayley-woollacott-racing-club-syndicates\">Kayley Woollacott Racing Club &amp; Syndicates</a></h2><p>Trainer-linked shared ownership options.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#kayley-woollacott-racing-club-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Kayley%20Woollacott%20Racing%20Club%20%26%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "keep-kicking-racing",
+      "name": "Keep Kicking Racing",
+      "description": "Lists purchase and lease arrangements.",
+      "ownership_model": "Syndicate / lease",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/keep-kicking-racing/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"keep-kicking-racing\" data-type=\"Syndicate / lease\" data-code=\"Check operator\"><h2><a href=\"#keep-kicking-racing\">Keep Kicking Racing</a></h2><p>Lists purchase and lease arrangements.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#keep-kicking-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Keep%20Kicking%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "lets-go-racing",
+      "name": "Lets Go Racing",
+      "description": "Yorkshire industry listing associated with Richard Fahey; distinct name from Lets Get Racing.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"lets-go-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#lets-go-racing\">Lets Go Racing</a></h2><p>Yorkshire industry listing associated with Richard Fahey; distinct name from Lets Get Racing.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#lets-go-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Lets%20Go%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "lilly-hall-syndicates",
+      "name": "Lilly Hall Syndicates",
+      "description": "Yard-linked syndication listed by In The Paddock.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/page/2/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"lilly-hall-syndicates\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#lilly-hall-syndicates\">Lilly Hall Syndicates</a></h2><p>Yard-linked syndication listed by In The Paddock.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#lilly-hall-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Lilly%20Hall%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "ludlow-racecourse-racing-club",
+      "name": "Ludlow Racecourse Racing Club",
+      "description": "Shropshire racecourse-linked club; check current season.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"ludlow-racecourse-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#ludlow-racecourse-racing-club\">Ludlow Racecourse Racing Club</a></h2><p>Shropshire racecourse-linked club; check current season.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#ludlow-racecourse-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Ludlow%20Racecourse%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "mark-walford-racing-club",
+      "name": "Mark Walford Racing Club",
+      "description": "Trainer-linked club named in a specialist directory; current contract and membership status require confirmation.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.mykingdomforahorse.org/finder/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"mark-walford-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#mark-walford-racing-club\">Mark Walford Racing Club</a></h2><p>Trainer-linked club named in a specialist directory; current contract and membership status require confirmation.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#mark-walford-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Mark%20Walford%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "martin-higgs-racing-syndicates",
+      "name": "Martin Higgs Racing Syndicates",
+      "description": "Public LSL catalogue names this syndicator in connection with Dance Ifyoucan and Kayley Woollacott. Confirm current availability and agreement.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.lslracing.com/RacingCatalogueAll/racehorse-syndicates"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"martin-higgs-racing-syndicates\" data-type=\"Syndicate\" data-code=\"Jumps\"><h2><a href=\"#martin-higgs-racing-syndicates\">Martin Higgs Racing Syndicates</a></h2><p>Public LSL catalogue names this syndicator in connection with Dance Ifyoucan and Kayley Woollacott. Confirm current availability and agreement.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#martin-higgs-racing-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Martin%20Higgs%20Racing%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "millennial-racing",
+      "name": "Millennial Racing",
+      "description": "Shared ownership listing; current trading status to be confirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/page/2/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"millennial-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#millennial-racing\">Millennial Racing</a></h2><p>Shared ownership listing; current trading status to be confirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#millennial-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Millennial%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "million-in-mind-partnership",
+      "name": "Million in Mind Partnership",
+      "description": "National Hunt; Highflyer Bloodstock.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/",
+        "https://highflyerbloodstock.com/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"million-in-mind-partnership\" data-type=\"Syndicate\" data-code=\"Jumps\"><h2><a href=\"#million-in-mind-partnership\">Million in Mind Partnership</a></h2><p>National Hunt; Highflyer Bloodstock.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#million-in-mind-partnership\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Million%20in%20Mind%20Partnership\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "mpd-racing",
+      "name": "MPD Racing",
+      "description": "Mike Dean's syndicate identified on Ruth Carr Racing's page for Palmarian.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://ruthcarrracing.co.uk/horses-for-sale/palmarian-for-sale/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"mpd-racing\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#mpd-racing\">MPD Racing</a></h2><p>Mike Dean's syndicate identified on Ruth Carr Racing's page for Palmarian.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#mpd-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20MPD%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "newton-barn-racing",
+      "name": "Newton Barn Racing",
+      "description": "Named in RSA membership directory; current offering unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"newton-barn-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#newton-barn-racing\">Newton Barn Racing</a></h2><p>Named in RSA membership directory; current offering unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#newton-barn-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Newton%20Barn%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "nick-gifford-racing-club",
+      "name": "Nick Gifford Racing Club",
+      "description": "Trainer-linked club membership listed on Staibles.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://staibles.com/listing/nick-gifford-racing-club.html"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"nick-gifford-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#nick-gifford-racing-club\">Nick Gifford Racing Club</a></h2><p>Trainer-linked club membership listed on Staibles.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#nick-gifford-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Nick%20Gifford%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "nick-kent-racing-club",
+      "name": "Nick Kent Racing Club",
+      "description": "Lincolnshire trainer-linked National Hunt club; confirm membership terms directly.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racingdatabase.com/syndicates/nick-kent-racing/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"nick-kent-racing-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#nick-kent-racing-club\">Nick Kent Racing Club</a></h2><p>Lincolnshire trainer-linked National Hunt club; confirm membership terms directly.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#nick-kent-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Nick%20Kent%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "nikki-evans-racing-club",
+      "name": "Nikki Evans Racing Club",
+      "description": "Pandy, Monmouthshire trainer-linked scheme. A public advert describes a horse share, so legal ownership model requires checking rather than relying on the club name.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racehorseuk.co.uk/racehorse-syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"nikki-evans-racing-club\" data-type=\"Check agreement\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#nikki-evans-racing-club\">Nikki Evans Racing Club</a></h2><p>Pandy, Monmouthshire trainer-linked scheme. A public advert describes a horse share, so legal ownership model requires checking rather than relying on the club name.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#nikki-evans-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Nikki%20Evans%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "north-west-national-hunt-racing-club",
+      "name": "North West National Hunt Racing Club",
+      "description": "Malpas, Cheshire; check current membership.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"north-west-national-hunt-racing-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#north-west-national-hunt-racing-club\">North West National Hunt Racing Club</a></h2><p>Malpas, Cheshire; check current membership.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#north-west-national-hunt-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20North%20West%20National%20Hunt%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "osman-racing",
+      "name": "Osman Racing",
+      "description": "Horsebox lists shares in horses with Dan Horsford.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.horsebox.io/marketplace/browse"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"osman-racing\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#osman-racing\">Osman Racing</a></h2><p>Horsebox lists shares in horses with Dan Horsford.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#osman-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Osman%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "owners-for-owners",
+      "name": "Owners for Owners",
+      "description": "Shared ownership group linked by Karl Burke's yard. A named horse moved to a different ownership group in May 2026; present schemes and management status require checking.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.karlburke.co.uk/links",
+        "https://www.racingpost.com/profile/horse/3880911/duke-of-luckley/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"owners-for-owners\" data-type=\"Syndicate\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#owners-for-owners\">Owners for Owners</a></h2><p>Shared ownership group linked by Karl Burke's yard. A named horse moved to a different ownership group in May 2026; present schemes and management status require checking.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#owners-for-owners\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Owners%20for%20Owners\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "pangfield-racing-v",
+      "name": "Pangfield Racing V",
+      "description": "Named in the RSA member directory; current public offerings have not been established.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"pangfield-racing-v\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#pangfield-racing-v\">Pangfield Racing V</a></h2><p>Named in the RSA member directory; current public offerings have not been established.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#pangfield-racing-v\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Pangfield%20Racing%20V\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "pat-morris-racing-club",
+      "name": "Pat Morris Racing Club",
+      "description": "Trainer-linked club with a 2026 membership listing and December 2026 runner record.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racehorseuk.co.uk/race-clubs-listings/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"pat-morris-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#pat-morris-racing-club\">Pat Morris Racing Club</a></h2><p>Trainer-linked club with a 2026 membership listing and December 2026 runner record.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#pat-morris-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Pat%20Morris%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "piece-of-the-action-racing",
+      "name": "Piece Of The Action Racing",
+      "description": "Named racehorse syndication scheme listed separately on Mick and David Easterby's website; check the identity of the manager.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://mickeasterby.co.uk/syndicatedetails.cfm?id=45"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"piece-of-the-action-racing\" data-type=\"Syndicate\" data-code=\"Flat\"><h2><a href=\"#piece-of-the-action-racing\">Piece Of The Action Racing</a></h2><p>Named racehorse syndication scheme listed separately on Mick and David Easterby's website; check the identity of the manager.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#piece-of-the-action-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Piece%20Of%20The%20Action%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "pursuit-racing",
+      "name": "Pursuit Racing",
+      "description": "Named in RSA membership directory; current offering unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"pursuit-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#pursuit-racing\">Pursuit Racing</a></h2><p>Named in RSA membership directory; current offering unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#pursuit-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Pursuit%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "quantum-ellipsis",
+      "name": "Quantum Ellipsis",
+      "description": "Separate RSA entry from Quantum Leap Racing; verify independence and offering.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"quantum-ellipsis\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#quantum-ellipsis\">Quantum Ellipsis</a></h2><p>Separate RSA entry from Quantum Leap Racing; verify independence and offering.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#quantum-ellipsis\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Quantum%20Ellipsis\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "saint-wendred-s-racing",
+      "name": "Saint Wendred's Racing",
+      "description": "Listed in the ownership archive; ask about current arrangements.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/page/2/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"saint-wendred-s-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#saint-wendred-s-racing\">Saint Wendred's Racing</a></h2><p>Listed in the ownership archive; ask about current arrangements.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#saint-wendred-s-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Saint%20Wendred's%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "sam-england-racing-club",
+      "name": "Sam England Racing Club",
+      "description": "Trainer-linked Yorkshire group featured in Racing Post's Join The Club series; current terms and availability require confirmation.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racingpost.com/news/features/series/so-whats-it-like-to-be-part-of-the-sam-england-racing-club-a7aQD1U7L91u/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"sam-england-racing-club\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#sam-england-racing-club\">Sam England Racing Club</a></h2><p>Trainer-linked Yorkshire group featured in Racing Post's Join The Club series; current terms and availability require confirmation.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#sam-england-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Sam%20England%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "raceshare",
+      "name": "Santorini Thoroughbreds (formerly RaceShare)",
+      "description": "Formerly RaceShare; offers shared ownership across both racing codes.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/santorini-thoroughbreds/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"raceshare\" data-type=\"Syndicate\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#raceshare\">Santorini Thoroughbreds (formerly RaceShare)</a></h2><p>Formerly RaceShare; offers shared ownership across both racing codes.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#raceshare\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Santorini%20Thoroughbreds%20(formerly%20RaceShare)\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "santry-racing",
+      "name": "Santry Racing",
+      "description": "Yorkshire industry listing associated with Declan Carroll.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"santry-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#santry-racing\">Santry Racing</a></h2><p>Yorkshire industry listing associated with Declan Carroll.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#santry-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Santry%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "saxby-partnership",
+      "name": "Saxby Partnership",
+      "description": "Public advert describes a lease opportunity with Mark Walford; the exact legal structure and availability need confirmation.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racehorseuk.co.uk/racehorse-syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"saxby-partnership\" data-type=\"Check agreement\" data-code=\"Jumps\"><h2><a href=\"#saxby-partnership\">Saxby Partnership</a></h2><p>Public advert describes a lease opportunity with Mark Walford; the exact legal structure and availability need confirmation.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#saxby-partnership\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Saxby%20Partnership\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "shannon-lodge-racing-syndicates",
+      "name": "Shannon Lodge Racing Syndicates",
+      "description": "Kayley Woollacott connection; separately named syndicate.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"shannon-lodge-racing-syndicates\" data-type=\"Syndicate\" data-code=\"Jumps\"><h2><a href=\"#shannon-lodge-racing-syndicates\">Shannon Lodge Racing Syndicates</a></h2><p>Kayley Woollacott connection; separately named syndicate.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#shannon-lodge-racing-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Shannon%20Lodge%20Racing%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "spectre-racing",
+      "name": "Spectre Racing",
+      "description": "Named in RSA membership directory; current offering unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"spectre-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#spectre-racing\">Spectre Racing</a></h2><p>Named in RSA membership directory; current offering unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#spectre-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Spectre%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "stratford-racecourse-racing-club",
+      "name": "Stratford Racecourse Racing Club",
+      "description": "Warwickshire racecourse-linked club; check current season.",
+      "ownership_model": "Racing club",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"stratford-racecourse-racing-club\" data-type=\"Racing club\" data-code=\"Check operator\"><h2><a href=\"#stratford-racecourse-racing-club\">Stratford Racecourse Racing Club</a></h2><p>Warwickshire racecourse-linked club; check current season.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#stratford-racecourse-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Stratford%20Racecourse%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "sullivan-racing",
+      "name": "Sullivan Racing",
+      "description": "Named in RSA membership directory; current offering unconfirmed.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"sullivan-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#sullivan-racing\">Sullivan Racing</a></h2><p>Named in RSA membership directory; current offering unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#sullivan-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Sullivan%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "syndication-the-smart-way",
+      "name": "Syndication the Smart Way",
+      "description": "Yorkshire; Bryan Smart's yard.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/",
+        "https://www.bryansmart-racing.com/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"syndication-the-smart-way\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#syndication-the-smart-way\">Syndication the Smart Way</a></h2><p>Yorkshire; Bryan Smart's yard.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#syndication-the-smart-way\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Syndication%20the%20Smart%20Way\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "the-amantes-syndicate",
+      "name": "The Amantes Syndicate",
+      "description": "Listed in the shared ownership archive; confirm current contracts.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.inthepaddock.co.uk/syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"the-amantes-syndicate\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#the-amantes-syndicate\">The Amantes Syndicate</a></h2><p>Listed in the shared ownership archive; confirm current contracts.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#the-amantes-syndicate\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20The%20Amantes%20Syndicate\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "the-gold-cup-racing-club",
+      "name": "The Gold Cup Racing Club",
+      "description": "Cheltenham, Gloucestershire.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"the-gold-cup-racing-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#the-gold-cup-racing-club\">The Gold Cup Racing Club</a></h2><p>Cheltenham, Gloucestershire.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#the-gold-cup-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20The%20Gold%20Cup%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "the-morestead-syndicates",
+      "name": "The Morestead Syndicates",
+      "description": "Trainer Chris Gordon.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"the-morestead-syndicates\" data-type=\"Syndicate\" data-code=\"Jumps\"><h2><a href=\"#the-morestead-syndicates\">The Morestead Syndicates</a></h2><p>Trainer Chris Gordon.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#the-morestead-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20The%20Morestead%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "the-multifruit-syndicate",
+      "name": "The Multifruit Syndicate",
+      "description": "Named syndicate in the Yorkshire industry directory; confirm whether public membership remains available.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"the-multifruit-syndicate\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#the-multifruit-syndicate\">The Multifruit Syndicate</a></h2><p>Named syndicate in the Yorkshire industry directory; confirm whether public membership remains available.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#the-multifruit-syndicate\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20The%20Multifruit%20Syndicate\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "the-northern-racing-club",
+      "name": "The Northern Racing Club",
+      "description": "Separate named scheme associated with Susan Corbett, with a recorded October 2026 runner. Management independence unconfirmed.",
+      "ownership_model": "Racing club",
+      "racing_code": "Jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://susancorbettracing.co.uk/shares-and-horses-for-sale/",
+        "https://racing365.com/owner/the-northern-racing-club/35588"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"the-northern-racing-club\" data-type=\"Racing club\" data-code=\"Jumps\"><h2><a href=\"#the-northern-racing-club\">The Northern Racing Club</a></h2><p>Separate named scheme associated with Susan Corbett, with a recorded October 2026 runner. Management independence unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#the-northern-racing-club\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20The%20Northern%20Racing%20Club\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "the-scout-syndicate",
+      "name": "The Scout Syndicate",
+      "description": "Horsebox lists an ownership scheme with Tom Ward.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.horsebox.io/marketplace/browse"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"the-scout-syndicate\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#the-scout-syndicate\">The Scout Syndicate</a></h2><p>Horsebox lists an ownership scheme with Tom Ward.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#the-scout-syndicate\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20The%20Scout%20Syndicate\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "the-sefton-syndicate",
+      "name": "The Sefton Syndicate",
+      "description": "Listed in Malpas, Cheshire; confirm whether independently managed.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.jumpsclub.co.uk/find-your-racing-club/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"the-sefton-syndicate\" data-type=\"Syndicate\" data-code=\"Check operator\"><h2><a href=\"#the-sefton-syndicate\">The Sefton Syndicate</a></h2><p>Listed in Malpas, Cheshire; confirm whether independently managed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#the-sefton-syndicate\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20The%20Sefton%20Syndicate\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "tt-racing",
+      "name": "TT Racing",
+      "description": "Go Racing in Yorkshire identifies Tom Tate as its trainer.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/",
+        "https://www.tomtate.co.uk/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"tt-racing\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#tt-racing\">TT Racing</a></h2><p>Go Racing in Yorkshire identifies Tom Tate as its trainer.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#tt-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20TT%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "vivid-racing-syndicates",
+      "name": "Vivid Racing Syndicates",
+      "description": "Southern England.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat & jumps",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://www.racehorsesyndicates.org/join-a-syndicate/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"vivid-racing-syndicates\" data-type=\"Syndicate\" data-code=\"Flat &amp; jumps\"><h2><a href=\"#vivid-racing-syndicates\">Vivid Racing Syndicates</a></h2><p>Southern England.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Contact operator directly; not verified by us.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#vivid-racing-syndicates\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Vivid%20Racing%20Syndicates\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "winner-s-circle-racing",
+      "name": "Winner’s Circle Racing",
+      "description": "Advertised an interest in Control Room with Grace Harris through Racehorse UK; current membership and legal terms unconfirmed.",
+      "ownership_model": "Syndicate",
+      "racing_code": "Flat",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racehorseuk.co.uk/racehorse-syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"winner-s-circle-racing\" data-type=\"Syndicate\" data-code=\"Flat\"><h2><a href=\"#winner-s-circle-racing\">Winner’s Circle Racing</a></h2><p>Advertised an interest in Control Room with Grace Harris through Racehorse UK; current membership and legal terms unconfirmed.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#winner-s-circle-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Winner%E2%80%99s%20Circle%20Racing\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "yorkshire-nine",
+      "name": "Yorkshire Nine",
+      "description": "Listed in Yorkshire with Micky Hammond's training yard.",
+      "ownership_model": "Check agreement",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://goracing.co.uk/syndicate/",
+        "https://mickyhammondracing.co.uk/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"yorkshire-nine\" data-type=\"Check agreement\" data-code=\"Check operator\"><h2><a href=\"#yorkshire-nine\">Yorkshire Nine</a></h2><p>Listed in Yorkshire with Micky Hammond's training yard.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#yorkshire-nine\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Yorkshire%20Nine\">Suggest a correction</a></div></article>"
+    },
+    {
+      "id": "zoe-hawkins-racing",
+      "name": "Zoe Hawkins Racing",
+      "description": "A Racehorse UK listing identifies a lease-share scheme for a yearling filly with Zoe Hawkins in Devon. Confirm current terms and licensing with the operator.",
+      "ownership_model": "Lease syndicate",
+      "racing_code": "Check operator",
+      "official_website": null,
+      "status": "Awaiting identification and verification of official website",
+      "research_sources": [
+        "https://racehorseuk.co.uk/racehorse-syndicates/"
+      ],
+      "archived_profile_html": "<article class=\"sd-card\" id=\"zoe-hawkins-racing\" data-type=\"Lease syndicate\" data-code=\"Check operator\"><h2><a href=\"#zoe-hawkins-racing\">Zoe Hawkins Racing</a></h2><p>A Racehorse UK listing identifies a lease-share scheme for a yearling filly with Zoe Hawkins in Devon. Confirm current terms and licensing with the operator.</p><details><summary>View profile</summary><dl><dt>Fees and availability</dt><dd>Not verified; confirm directly.</dd><dt>Licence</dt><dd>Not individually confirmed.</dd></dl><a href=\"#zoe-hawkins-racing\">Link to this profile</a></details><div class=\"sd-actions\"><a href=\"mailto:thesyndicatepostuk@gmail.com?subject=Directory%20correction%3A%20Zoe%20Hawkins%20Racing\">Suggest a correction</a></div></article>"
+    }
+  ]
+}
