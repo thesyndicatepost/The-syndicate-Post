@@ -6,3 +6,5 @@ wrangler.jsonc
 .assetsignore
 .env*
 *.log
+
+SEO-MAINTENANCE.md

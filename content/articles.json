@@ -31,7 +31,8 @@
             "Racehorse ownership should be approached as a discretionary leisure expense, not as a guaranteed source of income. Compare arrangements carefully and only commit to costs you can afford."
           ]
         }
-      ]
+      ],
+      "staticPath": "story-what-is-a-racing-syndicate"
     },
     {
       "slug": "the-first-stable-visit",
@@ -62,7 +63,8 @@
             "Meeting fellow members can be as much a part of the experience as seeing the horse. A stable visit is an opportunity to understand the people behind the colours and to enjoy racing away from the racecourse."
           ]
         }
-      ]
+      ],
+      "staticPath": "story-the-first-stable-visit"
     },
     {
       "slug": "questions-before-buying-a-share",
@@ -103,7 +105,8 @@
             "Understand the arrangements for retirement, rehoming or sale, including potential costs and who is responsible for decisions. A clear agreement helps you understand your responsibilities before joining."
           ]
         }
-      ]
+      ],
+      "staticPath": "story-questions-before-buying-a-share"
     }
   ]
 }

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Development: HTML noindex directives remain active.
