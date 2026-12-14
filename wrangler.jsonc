@@ -4,6 +4,6 @@
   "workers_dev": true,
   "assets": {
     "directory": ".",
-    "html_handling": "none"
+    "html_handling": "auto-trailing-slash"
   }
 }
