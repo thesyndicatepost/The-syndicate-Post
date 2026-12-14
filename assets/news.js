@@ -3,7 +3,7 @@ const base=new URL(".",document.currentScript.src);const root=new URL("../",base
 const url=p=>new URL(p,root).href;
 const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!==undefined)x.textContent=text;return x};
 const link=(text,href,cls)=>{const x=el("a",cls,text);x.href=href;return x};
-const categories=["News","Features","Interviews","Ownership guides","Winner’s enclosure","Syndicate spotlight"];
+const categories=["From the Editor","News","Features","Interviews","Ownership guides","Winner’s enclosure","Syndicate spotlight"];
 const validSlug=s=>typeof s==="string"&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s);
 const articleUrl=a=>url(a.staticPath==="story-"+a.slug?a.staticPath:"article.html?story="+encodeURIComponent(a.slug));
 const formatDate=d=>new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(d+"T12:00:00Z"));

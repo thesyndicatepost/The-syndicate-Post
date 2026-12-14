@@ -2,6 +2,42 @@
   "version": 1,
   "articles": [
     {
+      "slug": "from-a-microshare-to-the-syndicate-post",
+      "title": "From a Microshare to The Syndicate Post",
+      "category": "From the Editor",
+      "date": "2026-12-14",
+      "author": "Mark Wilson",
+      "featured": true,
+      "summary": "My journey through racing and why shared ownership matters more than ever.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "My journey in racing began with a microshare. Like many racing enthusiasts, I wanted to experience the sport from the other side of the rail, to have a horse to follow and feel a genuine connection to its journey.",
+            "From there, I became a racing club member, progressed to owning shares in racehorses, went on to manage a syndicate and eventually became a jockey agent.",
+            "Each step gave me a different perspective on the sport and a greater appreciation of the people who make it all possible.",
+            "I've experienced racing from the position of someone taking their first small steps into ownership, through to being involved in the day-to-day workings of the industry.",
+            "Throughout that journey, I've seen how shared ownership has become increasingly prevalent and important within British racing, not just for owners, but for trainers too.",
+            "For owners, syndicates provide an accessible and affordable route into the sport. For trainers, they offer an opportunity to attract new owners, build lasting relationships and introduce more people to life within a racing yard.",
+            "I believe shared ownership will have an increasingly important role to play in the future of British racing. It deserves greater recognition, visibility and a dedicated platform of its own.",
+            "That's where The Syndicate Post comes in.",
+            "My ambition is to create an independent publication that champions shared racehorse ownership. Somewhere for syndicate managers to showcase what they do, for trainers to highlight their work, for owners to share their experiences and for prospective owners to discover the opportunities available to them.",
+            "From established syndicates to smaller, emerging operations, everyone deserves an opportunity to tell their story.",
+            "We'll celebrate the winners, explore life behind the scenes, discuss the challenges facing shared ownership and introduce readers to the people who make this industry so special.",
+            "The Syndicate Post is at the very beginning of its journey, and I want the racing community to help shape its future.",
+            "If you're a syndicate manager, trainer, racing club organiser or racehorse owner, I'd genuinely love to hear from you.",
+            "After all, my own journey started with nothing more than a microshare."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/mark-wilson-mark-johnston-newmarket.webp",
+        "alt": "Mark Wilson and Mark Johnston at Newmarket",
+        "credit": "The Syndicate Post founder Mark Wilson alongside legendary racehorse trainer Mark Johnston at Newmarket. In 2022, Johnston became the first trainer in British racing history to reach 5,000 winners. Photograph supplied by Mark Wilson."
+      },
+      "staticPath": "story-from-a-microshare-to-the-syndicate-post"
+    },
+    {
       "slug": "what-is-a-racing-syndicate",
       "title": "What is a racing syndicate?",
       "category": "Ownership guides",
