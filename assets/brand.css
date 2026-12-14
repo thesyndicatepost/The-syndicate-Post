@@ -1,0 +1,35 @@
+/* The Syndicate Post · black, gold, white and charcoal. */
+:root{color-scheme:dark;--green:#d4af37;--dark:#080808;--paper:#121212;--white:#242424;--ink:#f5f5f5;--muted:#c3c3c3;--gold:#d4af37;--line:#454545;--gold-hover:#e7cc76;--surface:#242424;--brand-black:#080808;--brand-white:#ffffff}
+html,body{background:var(--paper);color:var(--ink)}
+a{color:var(--gold)}a:hover{color:var(--gold-hover)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.masthead,.nw-header{background:var(--brand-black);padding:18px 0 20px;border-bottom:1px solid var(--gold)}
+.brand .official-logo,.nw-header img{display:block;width:184px;max-width:66vw;height:auto;margin:auto;aspect-ratio:1}
+.brand-tag{color:var(--gold);margin-top:10px}
+.utility{background:var(--brand-black);color:var(--ink)}.utility .wrap{justify-content:flex-end}
+.utility a{color:var(--ink)}
+.nav{background:var(--brand-black);border-color:var(--line);border-bottom-color:var(--gold)}
+.nav a,.nw-nav a{color:var(--ink)}.nav a:first-of-type,.nw-nav a[aria-current=page],.nav a:hover,.nw-nav a:hover{color:var(--gold)}
+.nw-nav{margin-top:14px}
+.hero h1,.section-head h2,.feature-panel h3,.story h3,.guide-grid summary,.trade h2,.nw-title,.nw-body h2,.nw-related h2,.nw-card h3 a,.sd-heading,.sd-premium-name,.ad-title,.ad-card h3,.nl-title,.nl-card h3,.we-heading,.we-card h3,.sh-card h2,.sh-submit h2,.sh-section,.desk-box h2{color:var(--ink)}
+.kicker,.nw-kicker,.nw-label,.sd-premium-label,.guide-grid .number{color:var(--gold)}
+.section-head,.nw-card,.nw-related{border-top-color:var(--gold)}
+.hero-art,.community,.ad-hero,.nl-hero,.we-hero,.trade,.nw-error,.desk-notice,.desk-box,.desk .notice,.ad-steps,.nl-notice,.sh-notice,.ad-card,.nl-card,.we-card,.sh-card,.sh-submit,.sd-premium-card,.feature-panel,.guide-grid details{background:var(--surface);color:var(--ink)}
+.community h2,.ad-hero .nw-title,.nl-hero .nw-title,.we-hero .nw-title{color:var(--ink)}
+.community p,.hero p,.nw-body p,.sd-premium-card p{color:var(--ink)}
+.community .kicker,.ad-hero .nw-kicker,.nl-hero .nw-kicker,.we-hero .nw-kicker{color:var(--gold)}
+.sd-premium-card .sd-source,.sd-premium-facts dt,.nw-meta,.nw-image-credit,.nw-intro,.intro,.small-note,.sd-empty,.ad-note,.we-note,.sh-note,.desk-hint{color:var(--muted)}
+.btn,.ad-btn,.nl-btn,.we-btn,.sh-btn,.desk-btn,.desk button,.sd-premium-links a,.community .btn,.ad-hero .ad-btn,.nl-hero .nl-btn,.we-hero .we-btn{background:var(--gold);border-color:var(--gold);color:var(--brand-black)!important}
+.btn:hover,.ad-btn:hover,.nl-btn:hover,.we-btn:hover,.sh-btn:hover,.desk-btn:hover,.desk button:hover,.sd-premium-links a:hover,.community .btn:hover,.ad-hero .ad-btn:hover,.nl-hero .nl-btn:hover,.we-hero .we-btn:hover{background:var(--gold-hover);color:var(--brand-black)!important;text-decoration:none}
+.btn.outline,.we-btn.secondary,.desk-btn.secondary,.desk button.secondary,.sd-premium-links a+a,.we-hero .we-btn.secondary{background:transparent;color:var(--gold)!important;border:1px solid var(--gold)}
+.btn.outline:hover,.we-btn.secondary:hover,.desk-btn.secondary:hover,.desk button.secondary:hover,.sd-premium-links a+a:hover{background:var(--gold);color:var(--brand-black)!important}
+.sd-list a{color:var(--ink)}.sd-list a:hover,.sd-list a:focus-visible{color:var(--gold)}
+.sd-premium-card{border-color:var(--gold)}.sd-premium-card .sd-premium-logo{object-fit:contain}
+.sd-premium-facts dd,.sd-premium-toggle{color:var(--gold)}
+.sd-search input,.nw-filters input,.nw-filters select,.sh-search input,.desk-form input:not([type=checkbox]),.desk-form select,.desk-form textarea,.desk input:not([type=checkbox]),.desk select,.desk textarea{background:var(--surface);color:var(--ink);border-color:#777}
+input::placeholder,textarea::placeholder{color:#bfbfbf;opacity:1}
+.footer,.nw-footer{background:var(--brand-black);color:var(--ink);border-top:1px solid var(--gold)}
+.footer a,.nw-footer a,.footer p{color:var(--ink)}.footer a:hover,.nw-footer a:hover{color:var(--gold)}.footer h3{color:var(--gold)}
+.skip{background:var(--brand-black);color:var(--gold)}
+.tsp-share button,.tsp-share a{color:var(--gold);border-color:var(--gold);background:transparent}.tsp-share button:hover,.tsp-share a:hover{background:var(--gold);color:var(--brand-black)}
+@media(max-width:690px){.masthead,.nw-header{padding:12px 0 15px}.brand .official-logo,.nw-header img{width:146px}.brand-tag{margin-top:7px}.nw-nav{margin-top:11px}.hero h1{font-size:clamp(36px,11vw,49px)}}
