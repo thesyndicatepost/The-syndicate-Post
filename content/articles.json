@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "slug": "what-is-a-racing-syndicate",
+      "title": "What is a racing syndicate?",
+      "category": "Ownership guides",
+      "date": "2026-12-14",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "A practical introduction to shared racehorse ownership, the different arrangements available and the questions to ask before joining.",
+      "body": [
+        {
+          "heading": "What shared ownership means",
+          "paragraphs": [
+            "A racing syndicate brings people together to share the experience and costs of having a racehorse in training. Instead of taking on the full cost alone, members participate under an agreement that sets out what they receive and what they pay.",
+            "The word syndicate does not tell you everything about the arrangement. Some members acquire a share of a horse, others lease an interest for a set period, and racing clubs may offer membership benefits without an ownership stake. Always establish which arrangement applies."
+          ]
+        },
+        {
+          "heading": "What your membership might include",
+          "paragraphs": [
+            "Depending on the terms, members may receive updates from the trainer or manager, invitations to stable visits and opportunities to attend race days. Access to owner badges can depend on availability and the syndicate’s allocation policy.",
+            "Ask how prize money, decisions about the horse, sale proceeds and any additional costs are handled. The written agreement matters more than an appealing advertisement."
+          ]
+        },
+        {
+          "heading": "Before you join",
+          "paragraphs": [
+            "Request a full breakdown of upfront and ongoing costs, the duration of the agreement and the process if you want to leave. Ask what happens if the horse is injured, retired or sold.",
+            "Racehorse ownership should be approached as a discretionary leisure expense, not as a guaranteed source of income. Compare arrangements carefully and only commit to costs you can afford."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "the-first-stable-visit",
+      "title": "Your first stable visit: what to expect",
+      "category": "Features",
+      "date": "2026-12-14",
+      "author": "The Syndicate Post",
+      "featured": false,
+      "summary": "From meeting the team to seeing your horse in training, a stable visit can be one of the most rewarding parts of shared ownership.",
+      "body": [
+        {
+          "heading": "A look behind the scenes",
+          "paragraphs": [
+            "A stable visit offers a chance to understand the routine behind a racehorse’s preparation. Depending on the yard and the arrangements made by your syndicate, you may be able to see the horse in its stable, meet members of the team or watch exercise from an agreed viewing area.",
+            "Training yards are working environments. Visits are normally arranged in advance and the trainer or syndicate manager should explain where guests may go. Follow their instructions around horses and equipment."
+          ]
+        },
+        {
+          "heading": "Questions worth asking",
+          "paragraphs": [
+            "Ask how your horse is settling into its routine, what the trainer is looking for in its work and how decisions about future races are made. Plans can change with fitness, ground conditions or other factors.",
+            "It is also worth finding out how often updates are sent and whether further visits are included in your ownership package."
+          ]
+        },
+        {
+          "heading": "Enjoying the shared experience",
+          "paragraphs": [
+            "Meeting fellow members can be as much a part of the experience as seeing the horse. A stable visit is an opportunity to understand the people behind the colours and to enjoy racing away from the racecourse."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "questions-before-buying-a-share",
+      "title": "Five questions to ask before buying a racehorse share",
+      "category": "Ownership guides",
+      "date": "2026-12-14",
+      "author": "The Syndicate Post",
+      "featured": false,
+      "summary": "A straightforward checklist to help prospective owners compare syndicates and understand the costs and responsibilities involved.",
+      "body": [
+        {
+          "heading": "1. What exactly am I buying?",
+          "paragraphs": [
+            "Establish whether you are buying an ownership interest, leasing a share or joining a club. Ask for written terms and how any sale proceeds are allocated."
+          ]
+        },
+        {
+          "heading": "2. What is the full cost?",
+          "paragraphs": [
+            "Request a breakdown of the initial fee, recurring charges and any costs that may be charged separately. Ask about veterinary care, insurance, transport and the possibility of further contributions."
+          ]
+        },
+        {
+          "heading": "3. How long is the commitment?",
+          "paragraphs": [
+            "Check the duration of the agreement, renewal arrangements, cancellation terms and whether you can transfer or sell your interest."
+          ]
+        },
+        {
+          "heading": "4. What is included on race days?",
+          "paragraphs": [
+            "Ask about badges, guest access, allocations when demand is high and how the manager communicates entries and declarations."
+          ]
+        },
+        {
+          "heading": "5. What happens when the horse stops racing?",
+          "paragraphs": [
+            "Understand the arrangements for retirement, rehoming or sale, including potential costs and who is responsible for decisions. A clear agreement helps you understand your responsibilities before joining."
+          ]
+        }
+      ]
+    }
+  ]
+}
