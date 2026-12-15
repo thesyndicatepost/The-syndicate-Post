@@ -1,0 +1,2372 @@
+{
+  "auditDate": "2026-12-15",
+  "windowStart": "2025-06-15",
+  "windowEnd": "2026-12-15",
+  "policy": "Include completed race starts (not declarations alone) within the window and a working official site or official trainer ownership page. Web content retrieved is a point-in-time check. Positive results may be confirmed from shorter 2026 subset; missing names do not prove inactivity.",
+  "scope": "First pass only; pending entries retain original names and URLs for individual checks including June–December 2025. No permanent deletion or claim of inactivity.",
+  "counts": {
+    "original": 181,
+    "included": 75,
+    "pending": 106
+  },
+  "premium": [
+    {
+      "id": "ursa-major-racing",
+      "name": "Ursa Major Racing",
+      "website": "https://www.ursamajorracing.com/",
+      "runnerEvidence": "https://racingdatabase.com/league-tables/2026/",
+      "status": "included"
+    },
+    {
+      "id": "ruth-carr-racing-club",
+      "name": "Ruth Carr Racing Club",
+      "website": "https://ruthcarrracing.co.uk/racing-club/",
+      "runnerEvidence": "https://ruthcarrracing.co.uk/racing-club/",
+      "note": "Club’s dated 2026 results, 7 November 2026",
+      "status": "included"
+    }
+  ],
+  "standard": [
+    {
+      "id": "advantage-racing-club",
+      "name": "Advantage Racing Club",
+      "originalWebsite": "https://advantageracingclub.com/",
+      "website": "https://advantageracingclub.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "alan-king-racing-club",
+      "name": "Alan King Racing Club",
+      "originalWebsite": "https://alankingracing.co.uk/racing-club/",
+      "website": "https://alankingracing.co.uk/racing-club/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://alankingracing.co.uk/racing-club/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "alastair-ralph-racing",
+      "name": "Alastair Ralph Racing",
+      "originalWebsite": "https://www.alastairralphracing.co.uk/ownership",
+      "website": "https://www.alastairralphracing.co.uk/ownership",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "always-trying-racing-syndicate",
+      "name": "Always Trying Racing Syndicate",
+      "originalWebsite": "https://alwaystrying.co.uk/pages/about-always-trying-racing",
+      "website": "https://alwaystrying.co.uk/pages/about-always-trying-racing",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "amazing-racing",
+      "name": "Amazing Racing",
+      "originalWebsite": "https://www.amazingracing.co.uk/",
+      "website": "https://www.amazingracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "anthony-honeyball-racing-club",
+      "name": "Anthony Honeyball Racing Club",
+      "originalWebsite": "https://ajhoneyballracing.co.uk/owning-a-racehorse/",
+      "website": "https://ajhoneyballracing.co.uk/owning-a-racehorse/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://ajhoneyballracing.co.uk/owning-a-racehorse/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://optimaracing.co.uk/owner/anthony-honeyball-racing-club",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "antony-brittain-racing",
+      "name": "Antony Brittain Racing",
+      "originalWebsite": "https://www.antonybrittain.co.uk/index.html",
+      "website": "https://www.antonybrittain.co.uk/index.html",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "apollo-horses",
+      "name": "Apollo Horses",
+      "originalWebsite": "https://www.apollohorses.com/racehorse-ownership",
+      "website": "https://www.apollohorses.com/racehorse-ownership",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "arc-racing-club",
+      "name": "ARC Racing Club",
+      "originalWebsite": "https://www.arenaracingcompany.co.uk/racing/racing-club",
+      "website": "https://www.arenaracingcompany.co.uk/racing/racing-club",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "basher-watts-racing",
+      "name": "Basher Watts Racing",
+      "originalWebsite": "https://basherwattsracing.com/",
+      "website": "https://basherwattsracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://basherwattsracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://race.watch/owners/basher-watts-racing?tab=registered_as",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "bdr-syndicates",
+      "name": "BDR Syndicates",
+      "originalWebsite": "https://www.bdrsyndicates.com/",
+      "website": "https://www.bdrsyndicates.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.bdrsyndicates.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "belt-and-braces-racing",
+      "name": "Belt and Braces Racing",
+      "originalWebsite": "https://www.beltandbracesracing.co.uk/",
+      "website": "https://www.beltandbracesracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "ben-pauling-racing-club",
+      "name": "Ben Pauling Racing Club",
+      "originalWebsite": "https://www.benpaulingracing.com/",
+      "website": "https://www.benpaulingracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.benpaulingracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.portfoliosports.com/horse-racing/owners/own_1018424/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "bg-racing-syndicates",
+      "name": "BG Racing Syndicates",
+      "originalWebsite": "https://bgracingsyndicates.co.uk/",
+      "website": "https://bgracingsyndicates.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://bgracingsyndicates.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "blazing-blues-and-twos-racing-club",
+      "name": "Blazing Blues and Twos Racing Club",
+      "originalWebsite": "https://www.blazingbluesandtwos.co.uk/own_shares_in_a_racehorse/",
+      "website": "https://www.blazingbluesandtwos.co.uk/own_shares_in_a_racehorse/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.blazingbluesandtwos.co.uk/own_shares_in_a_racehorse/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "blu-bloodstock",
+      "name": "Blu Bloodstock",
+      "originalWebsite": "https://blubloodstock.co.uk/why-join-a-blu-bloodstock-racing-club/",
+      "website": "https://blubloodstock.co.uk/why-join-a-blu-bloodstock-racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "bonita-racing-club",
+      "name": "Bonita Racing Club",
+      "originalWebsite": "https://emmalavelle.com/ownershipcottageracingclub/",
+      "website": "https://emmalavelle.com/ownershipcottageracingclub/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "brian-ellison-racing-club",
+      "name": "Brian Ellison Racing Club",
+      "originalWebsite": "https://brianellisonracingclub.co.uk/",
+      "website": "https://brianellisonracingclub.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://brianellisonracingclub.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.portfoliosports.com/horse-racing/owners/own_358564/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "brownsbarn-thoroughbreds",
+      "name": "Brownsbarn Thoroughbreds",
+      "originalWebsite": "https://www.brownsbarnthoroughbreds.com/syndicate",
+      "website": "https://www.brownsbarnthoroughbreds.com/syndicate",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "cambridge-racing",
+      "name": "Cambridge Racing",
+      "originalWebsite": "https://www.cambridgeracing.co.uk/",
+      "website": "https://www.cambridgeracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "canter-banter-racing",
+      "name": "Canter Banter Racing",
+      "originalWebsite": "https://canterbanterracing.co.uk/",
+      "website": "https://canterbanterracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "case-racing-partnership",
+      "name": "Case Racing Partnership",
+      "originalWebsite": "https://www.bencaseracing.com/join-our-racing-clubs",
+      "website": "https://www.bencaseracing.com/join-our-racing-clubs",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "castle-farm-racing-club",
+      "name": "Castle Farm Racing Club",
+      "originalWebsite": "https://www.robstephensracing.co.uk/racing-club/",
+      "website": "https://www.robstephensracing.co.uk/racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "catch-us-if-you-can-racing",
+      "name": "Catch Us If You Can Racing",
+      "originalWebsite": "https://catchusifyoucanracing.co.uk/",
+      "website": "https://catchusifyoucanracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "charlie-longsdon-racing",
+      "name": "Charlie Longsdon Racing",
+      "originalWebsite": "https://www.charlielongsdonracing.com/",
+      "website": "https://www.charlielongsdonracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "chase-the-dream",
+      "name": "Chase The Dream",
+      "originalWebsite": "https://www.ctdracing.co.uk/",
+      "website": "https://www.ctdracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "chris-honour-racing",
+      "name": "Chris Honour Racing",
+      "originalWebsite": "https://www.chrishonourracing.co.uk/",
+      "website": "https://www.chrishonourracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.chrishonourracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "corinthian-racing",
+      "name": "Corinthian Racing",
+      "originalWebsite": "https://www.corinthianracing.co.uk/about-corinthian",
+      "website": "https://www.corinthianracing.co.uk/about-corinthian",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "coronation-thoroughbreds",
+      "name": "Coronation Thoroughbreds",
+      "originalWebsite": "https://www.coronationthoroughbreds.co.uk/",
+      "website": "https://www.coronationthoroughbreds.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "craig-lidster-racing-club",
+      "name": "Craig Lidster Racing Club",
+      "originalWebsite": "https://www.craiglidsterracing.com/",
+      "website": "https://www.craiglidsterracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "crest-racing",
+      "name": "Crest Racing",
+      "originalWebsite": "https://cresthorseracing.co.uk/",
+      "website": "https://cresthorseracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://cresthorseracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "dare-2-dream-racing",
+      "name": "Dare 2 Dream Racing",
+      "originalWebsite": "https://www.daretodreamracing.co.uk/",
+      "website": "https://www.daretodreamracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.daretodreamracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "david-pipe-racing-club",
+      "name": "David Pipe Racing Club",
+      "originalWebsite": "https://davidpipe.com/horses-for-sale/david-pipe-racing-club",
+      "website": "https://davidpipe.com/horses-for-sale/david-pipe-racing-club",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://davidpipe.com/horses-for-sale/david-pipe-racing-club",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://optimaracing.co.uk/owner/david-pipe-racing-club",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "diamond-racing",
+      "name": "Diamond Racing",
+      "originalWebsite": "https://diamondracing.co.uk/",
+      "website": "https://diamondracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "diomed-racing",
+      "name": "Diomed Racing",
+      "originalWebsite": "https://www.stuartwilliamsracing.co.uk/",
+      "website": "https://www.stuartwilliamsracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.stuartwilliamsracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "donald-mccain-racing-club",
+      "name": "Donald McCain Racing Club",
+      "originalWebsite": "https://www.donaldmccain.co.uk/racing-club/",
+      "website": "https://www.donaldmccain.co.uk/racing-club/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.donaldmccain.co.uk/racing-club/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://optimaracing.co.uk/owner/donald-mccain-racing-club",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "dooley-thoroughbreds",
+      "name": "Dooley Thoroughbreds",
+      "originalWebsite": "https://www.dooleythoroughbreds.co.uk/",
+      "website": "https://www.dooleythoroughbreds.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "eclipse-sports-racing-club",
+      "name": "Eclipse Sports Racing Club",
+      "originalWebsite": "https://eclipsesports.co.uk/",
+      "website": "https://eclipsesports.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "eclipse-thoroughbred-partners-europe",
+      "name": "Eclipse Thoroughbred Partners (Europe)",
+      "originalWebsite": "https://eclipsetbpartners.com/",
+      "website": "https://eclipsetbpartners.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "ed-bailey-bloodstock",
+      "name": "Ed Bailey Bloodstock",
+      "originalWebsite": "https://www.edbaileybloodstock.co.uk/",
+      "website": "https://www.edbaileybloodstock.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "ed-dunlop-racing-club",
+      "name": "Ed Dunlop Racing Club",
+      "originalWebsite": "https://edunlop.com/",
+      "website": "https://edunlop.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "edward-smyth-osbourne-racing-e-s-o-racing",
+      "name": "Edward Smyth-Osbourne Racing (E S-O Racing)",
+      "originalWebsite": "https://www.esoracing.com/copy-of-state-of-rest",
+      "website": "https://www.esoracing.com/copy-of-state-of-rest",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "elite-racing-club",
+      "name": "Elite Racing Club",
+      "originalWebsite": "https://www.eliteracingclub.co.uk/",
+      "website": "https://www.eliteracingclub.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.eliteracingclub.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "emris-racing",
+      "name": "Emris Racing",
+      "originalWebsite": "https://www.emrisracing.com/racing-syndicates",
+      "website": "https://www.emrisracing.com/racing-syndicates",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "eve-johnson-houghton-racing-woodway-20-and-eden-racing-club",
+      "name": "Eve Johnson Houghton Racing – Woodway 20 and Eden Racing Club",
+      "originalWebsite": "https://www.johnsonhoughton.com/ownership2",
+      "website": "https://www.johnsonhoughton.com/ownership2",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "ewan-whillans-racing-club",
+      "name": "Ewan Whillans Racing Club",
+      "originalWebsite": "https://www.ewanwhillansracing.co.uk/",
+      "website": "https://www.ewanwhillansracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.ewanwhillansracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "fergal-o-brien-racing",
+      "name": "Fergal O’Brien Racing",
+      "originalWebsite": "https://www.fergalobrienracing.co.uk/ownership",
+      "website": "https://www.fergalobrienracing.co.uk/ownership",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "foal-to-the-finish",
+      "name": "Foal to the Finish",
+      "originalWebsite": "https://foaltothefinish.co.uk/",
+      "website": "https://foaltothefinish.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "foxtrot-racing",
+      "name": "Foxtrot Racing",
+      "originalWebsite": "https://www.foxtrotracing.com/",
+      "website": "https://www.foxtrotracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.foxtrotracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "fred-archer-racing",
+      "name": "Fred Archer Racing",
+      "originalWebsite": "https://www.jamesfanshawe.com/fred-archer-racing-syndicates/",
+      "website": "https://www.jamesfanshawe.com/fred-archer-racing-syndicates/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.jamesfanshawe.com/fred-archer-racing-syndicates/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "gee-gees-racing",
+      "name": "Gee Gees Racing",
+      "originalWebsite": "https://geegeesracing.com/shares",
+      "website": "https://geegeesracing.com/shares",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://geegeesracing.com/shares",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.irishracing.com/owner/Gee-Gees-Racing-%26-Partner/1858876",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "geegeez-racing-syndicates",
+      "name": "Geegeez Racing Syndicates",
+      "originalWebsite": "https://www.geegeez.co.uk/syndicates/",
+      "website": "https://www.geegeez.co.uk/syndicates/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.geegeez.co.uk/syndicates/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "goldenblue-racing",
+      "name": "GoldenBlue Racing",
+      "originalWebsite": "https://www.goldenblueracing.com/horses",
+      "website": "https://www.goldenblueracing.com/horses",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "gove-and-shaw-racing",
+      "name": "Gove and Shaw Racing",
+      "originalWebsite": "https://www.goveandshawracing.com/",
+      "website": "https://www.goveandshawracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "grange-park-racing",
+      "name": "Grange Park Racing",
+      "originalWebsite": "https://www.grangeparkracing.co.uk/",
+      "website": "https://www.grangeparkracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.grangeparkracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "grissell-racing-brightling-park",
+      "name": "Grissell Racing (Brightling Park)",
+      "originalWebsite": "https://www.brightlingpark.com/grissell-racing/own-a-racehorse/",
+      "website": "https://www.brightlingpark.com/grissell-racing/own-a-racehorse/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "hambleton-racing",
+      "name": "Hambleton Racing",
+      "originalWebsite": "https://www.hambletonracing.co.uk/",
+      "website": "https://www.hambletonracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.hambletonracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "harry-fry-racing-syndicate",
+      "name": "Harry Fry Racing Syndicate",
+      "originalWebsite": "https://harryfryracing.com/harry-fry-racing-syndicate/",
+      "website": "https://harryfryracing.com/harry-fry-racing-syndicate/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://harryfryracing.com/harry-fry-racing-syndicate/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://portfoliosports.com/horse-racing/trainers/trn_244530/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "hasmonean-racing",
+      "name": "Hasmonean Racing",
+      "originalWebsite": "https://hasmoneanracing.com/",
+      "website": "https://hasmoneanracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "heart-of-the-south-racing",
+      "name": "Heart of the South Racing",
+      "originalWebsite": "https://hotsr.co.uk/become-an-owner/",
+      "website": "https://hotsr.co.uk/become-an-owner/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://hotsr.co.uk/become-an-owner/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "heart-racing",
+      "name": "Heart Racing",
+      "originalWebsite": "https://heart-racing.co.uk/",
+      "website": "https://heart-racing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "henry-daly-racing-club",
+      "name": "Henry Daly Racing Club",
+      "originalWebsite": "https://www.henrydaly.co.uk/henry-daly-racing-club/",
+      "website": "https://www.henrydaly.co.uk/henry-daly-racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "hereford-racing-club",
+      "name": "Hereford Racing Club",
+      "originalWebsite": "https://www.hereford-racecourse.co.uk/hereford-racecourse/hereford-racing-club",
+      "website": "https://www.hereford-racecourse.co.uk/hereford-racecourse/hereford-racing-club",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "highclere-thoroughbred-racing",
+      "name": "Highclere Thoroughbred Racing",
+      "originalWebsite": "https://www.highclereracing.co.uk/",
+      "website": "https://www.highclereracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.highclereracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "horizon-thoroughbreds",
+      "name": "Horizon Thoroughbreds",
+      "originalWebsite": "https://horizonthoroughbreds.com/",
+      "website": "https://horizonthoroughbreds.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "hot-to-trot-racing",
+      "name": "Hot To Trot Racing",
+      "originalWebsite": "https://hottotrotracing.com/",
+      "website": "https://hottotrotracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://hottotrotracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "hughes-co-racing-club",
+      "name": "Hughes & Co Racing Club",
+      "originalWebsite": "https://www.hughesco.co.uk/racing-club",
+      "website": "https://www.hughesco.co.uk/racing-club",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "iain-jardine-racing-club",
+      "name": "Iain Jardine Racing Club",
+      "originalWebsite": "https://iainjardineracing.com/racing-club/",
+      "website": "https://iainjardineracing.com/racing-club/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://iainjardineracing.com/racing-club/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "ingleby-racing",
+      "name": "Ingleby Racing",
+      "originalWebsite": "https://www.inglebyracing.co.uk/",
+      "website": "https://www.inglebyracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "inside-track-racing",
+      "name": "Inside Track Racing",
+      "originalWebsite": "https://www.insidetrack-racing.co.uk/",
+      "website": "https://www.insidetrack-racing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "insignia-racing",
+      "name": "Insignia Racing",
+      "originalWebsite": "https://insigniaracing.com/",
+      "website": "https://insigniaracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://insigniaracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "jack-jones-racing",
+      "name": "Jack Jones Racing",
+      "originalWebsite": "https://jackjonesracing.co.uk/ownership",
+      "website": "https://jackjonesracing.co.uk/ownership",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "jackie-stephen-racing-clubs",
+      "name": "Jackie Stephen Racing Clubs",
+      "originalWebsite": "https://jackiestephenracing.com/racehorse-salelease/",
+      "website": "https://jackiestephenracing.com/racehorse-salelease/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "jamie-snowden-racing-club",
+      "name": "Jamie Snowden Racing Club",
+      "originalWebsite": "https://www.jamiesnowdenracing.co.uk/horses/the-jamie-snowden-racing-club/",
+      "website": "https://www.jamiesnowdenracing.co.uk/horses/the-jamie-snowden-racing-club/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.jamiesnowdenracing.co.uk/horses/the-jamie-snowden-racing-club/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.portfoliosports.com/horse-racing/owners/own_798476/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "joe-tickle-racing-club",
+      "name": "Joe Tickle Racing Club",
+      "originalWebsite": "https://www.joetickleracing.co.uk/racing-club/terms",
+      "website": "https://www.joetickleracing.co.uk/racing-club/terms",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "joey-ramsden-racing-kindred-spirits-racing-club",
+      "name": "Joey Ramsden Racing – Kindred Spirits Racing Club",
+      "originalWebsite": "https://www.joeyramsdenracing.co.uk/ownership",
+      "website": "https://www.joeyramsdenracing.co.uk/ownership",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "johnnie-delta-racing",
+      "name": "Johnnie Delta Racing",
+      "originalWebsite": "https://jdracing.co.uk/",
+      "website": "https://jdracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://jdracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "keatley-owners-group",
+      "name": "Keatley Owners Group",
+      "originalWebsite": "https://www.keatleyracing.com/horses-for-sale",
+      "website": "https://www.keatleyracing.com/horses-for-sale",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "keeper-s-stables-racing-partnerships-denis-coakley",
+      "name": "Keeper's Stables Racing Partnerships (Denis Coakley)",
+      "originalWebsite": "https://www.deniscoakley.com/owners.php",
+      "website": "https://www.deniscoakley.com/owners.php",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "kennet-valley-syndicates",
+      "name": "Kennet Valley Syndicates",
+      "originalWebsite": "https://kvsyndicates.com/",
+      "website": "https://kvsyndicates.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://kvsyndicates.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "kevin-frost-racing-club",
+      "name": "Kevin Frost Racing Club",
+      "originalWebsite": "https://kevinfrostracing.co.uk/our-racing-club/",
+      "website": "https://kevinfrostracing.co.uk/our-racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "kim-bailey-racing",
+      "name": "Kim Bailey Racing",
+      "originalWebsite": "https://www.kimbaileyracing.com/",
+      "website": "https://www.kimbaileyracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "kingsclere-racing-club",
+      "name": "Kingsclere Racing Club",
+      "originalWebsite": "https://www.kingsclere.com/ownership/kingsclere-racing-club/",
+      "website": "https://www.kingsclere.com/ownership/kingsclere-racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "kingsley-park-partnerships-johnston-racing",
+      "name": "Kingsley Park Partnerships (Johnston Racing)",
+      "originalWebsite": "https://www.johnston.racing/ownership/partnership/kingsley-park-partnerships/",
+      "website": "https://www.johnston.racing/ownership/partnership/kingsley-park-partnerships/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "legacy-racing",
+      "name": "Legacy Racing",
+      "originalWebsite": "https://www.thelegacygroupracingclub.com/",
+      "website": "https://www.thelegacygroupracingclub.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "let-s-be-lucky-racing",
+      "name": "Let's Be Lucky Racing",
+      "originalWebsite": "https://letsbeluckyracing.com/",
+      "website": "https://letsbeluckyracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://letsbeluckyracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "lets-get-racing",
+      "name": "Lets Get Racing",
+      "originalWebsite": "https://www.letsgetracing.co.uk/",
+      "website": "https://www.letsgetracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "lucinda-russell-racing-syndicates",
+      "name": "Lucinda Russell Racing Syndicates",
+      "originalWebsite": "https://lucindarussell.com/horses-for-syndicate.php",
+      "website": "https://lucindarussell.com/horses-for-syndicate.php",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "lycett-racing-100-club",
+      "name": "Lycett Racing 100 Club",
+      "originalWebsite": "https://lycettracing100club.co.uk/",
+      "website": "https://lycettracing100club.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "making-headway-racing",
+      "name": "Making Headway Racing",
+      "originalWebsite": "https://www.makingheadwayracing.co.uk/our-horses",
+      "website": "https://www.makingheadwayracing.co.uk/our-horses",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.makingheadwayracing.co.uk/our-horses",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "mark-bradstock-racing-club",
+      "name": "Mark Bradstock Racing Club",
+      "originalWebsite": "https://www.markbradstockracing.co.uk/ownership/mark-bradstock-racing-club/",
+      "website": "https://www.markbradstockracing.co.uk/ownership/mark-bradstock-racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "mark-usher-racing-club",
+      "name": "Mark Usher Racing Club",
+      "originalWebsite": "https://www.markusherracing.co.uk/racingclub.php",
+      "website": "https://www.markusherracing.co.uk/racingclub.php",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "martin-keighley-racing-partnerships",
+      "name": "Martin Keighley Racing Partnerships",
+      "originalWebsite": "https://www.martinkeighley.com/",
+      "website": "https://martinkeighleyracehorsetrainer.com/syndicates/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://martinkeighleyracehorsetrainer.com/syndicates/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "maximum-racing",
+      "name": "Maximum Racing",
+      "originalWebsite": "https://www.maximumracing.co.uk/",
+      "website": "https://www.maximumracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "mcgoldrick-racing",
+      "name": "McGoldrick Racing",
+      "originalWebsite": "https://www.mcgoldrickracing.co.uk/our-members/",
+      "website": "https://www.mcgoldrickracing.co.uk/our-members/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "michael-owen-racing-club",
+      "name": "Michael Owen Racing Club",
+      "originalWebsite": "https://www.michaelowenracingclub.com/",
+      "website": "https://www.michaelowenracingclub.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "mick-and-david-easterby-racing-club",
+      "name": "Mick and David Easterby Racing Club",
+      "originalWebsite": "https://www.mickeasterby.co.uk/",
+      "website": "https://www.mickeasterby.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.mickeasterby.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.mickeasterby.co.uk/results.cfm",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "middleham-park-racing",
+      "name": "Middleham Park Racing",
+      "originalWebsite": "https://www.middlehamparkracing.net/",
+      "website": "https://www.middlehamparkracing.net/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.middlehamparkracing.net/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://race.watch/owners/middleham-park-racing?tab=form",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "mildmay-racing",
+      "name": "Mildmay Racing",
+      "originalWebsite": "https://www.mildmayracing.com/horses-forsale.php",
+      "website": "https://www.mildmayracing.com/horses-forsale.php",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "mills-racing",
+      "name": "Mills Racing",
+      "originalWebsite": "https://www.millsracing.co.uk/",
+      "website": "https://www.millsracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "my-racing-manager",
+      "name": "My Racing Manager",
+      "originalWebsite": "https://www.myracingmanager.co.uk/",
+      "website": "https://www.myracingmanager.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.myracingmanager.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "myracehorse",
+      "name": "MyRacehorse",
+      "originalWebsite": "https://myracehorse.com/uk",
+      "website": "https://myracehorse.com/uk",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://myracehorse.com/uk",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racing365.com/owner/myracehorse/17190",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "neil-mulholland-racing-club",
+      "name": "Neil Mulholland Racing Club",
+      "originalWebsite": "https://www.neilmulhollandracing.com/contact",
+      "website": "https://www.neilmulhollandracing.com/contact",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "newmarket-racing-club",
+      "name": "Newmarket Racing Club",
+      "originalWebsite": "https://www.newmarketracingclub.com/",
+      "website": "https://www.newmarketracingclub.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.newmarketracingclub.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "next-gen-racing",
+      "name": "Next Gen Racing",
+      "originalWebsite": "https://www.nextgenracing.co.uk/",
+      "website": "https://www.nextgenracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "nick-bradley-racing",
+      "name": "Nick Bradley Racing",
+      "originalWebsite": "https://nickbradleyracing.com/",
+      "website": "https://nickbradleyracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://nickbradleyracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://mickeasterby.co.uk/results.cfm",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "nick-brown-racing",
+      "name": "Nick Brown Racing",
+      "originalWebsite": "https://nickbrownracing.co.uk/",
+      "website": "https://nickbrownracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://nickbrownracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://optimaracing.co.uk/owner/nick-brown-racing",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "nicky-richards-racing",
+      "name": "Nicky Richards Racing",
+      "originalWebsite": "https://nickyrichardsracing.com/",
+      "website": "https://nickyrichardsracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "nigel-hawke-racing",
+      "name": "Nigel Hawke Racing",
+      "originalWebsite": "https://nigelhawkethornefarmracing.co.uk/racing-syndicate/",
+      "website": "https://nigelhawkethornefarmracing.co.uk/racing-syndicate/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "noel-fehily-racing-syndicates",
+      "name": "Noel Fehily Racing Syndicates",
+      "originalWebsite": "https://noelfehilyracing.com/",
+      "website": "https://noelfehilyracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://noelfehilyracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "noel-williams-racing-syndicates",
+      "name": "Noel Williams Racing Syndicates",
+      "originalWebsite": "https://www.noelwilliamsracing.co.uk/",
+      "website": "https://www.noelwilliamsracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "oakman-racing-club",
+      "name": "Oakman Racing Club",
+      "originalWebsite": "https://www.oakmanracingclub.co.uk/",
+      "website": "https://www.oakmanracingclub.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.oakmanracingclub.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "olbg-racing",
+      "name": "OLBG Racing",
+      "originalWebsite": "https://www.olbg.com/racing",
+      "website": "https://www.olbg.com/racing",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "old-gold-racing",
+      "name": "Old Gold Racing",
+      "originalWebsite": "https://oldgoldracing.com/",
+      "website": "https://oldgoldracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://oldgoldracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "ollie-draper-racing",
+      "name": "Ollie Draper Racing",
+      "originalWebsite": "https://olliedraperracing.com/syndicate",
+      "website": "https://olliedraperracing.com/syndicate",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "olly-murphy-racing-club",
+      "name": "Olly Murphy Racing Club",
+      "originalWebsite": "https://ollymurphyracing.com/olly-murphy-racing-2/",
+      "website": "https://ollymurphyracing.com/olly-murphy-racing-2/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "on-the-gallops-racing",
+      "name": "On The Gallops Racing",
+      "originalWebsite": "https://onthegallopsracingclub.com/",
+      "website": "https://onthegallopsracingclub.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://onthegallopsracingclub.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "only-fillies-racing-club",
+      "name": "Only Fillies Racing Club",
+      "originalWebsite": "https://onlyfillies.co.uk/our-racing-club/",
+      "website": "https://onlyfillies.co.uk/our-racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "ontoawinner",
+      "name": "Ontoawinner",
+      "originalWebsite": "https://ontoawinner.net/",
+      "website": "https://ontoawinner.net/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://ontoawinner.net/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "opulence-thoroughbreds",
+      "name": "Opulence Thoroughbreds",
+      "originalWebsite": "https://www.opulencethoroughbreds.com/",
+      "website": "https://otbloodstock.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://otbloodstock.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "ownaracehorse",
+      "name": "Ownaracehorse",
+      "originalWebsite": "https://www.ownaracehorse.co.uk/terms.php",
+      "website": "https://www.ownaracehorse.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.ownaracehorse.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.racingpost.com/results/513/wolverhampton-aw/2026-12-14/933854/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "owners-group",
+      "name": "Owners Group",
+      "originalWebsite": "https://www.ownersgroup.co.uk/",
+      "website": "https://www.ownersgroup.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.ownersgroup.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "paddy-brennan-racing-syndicate",
+      "name": "Paddy Brennan Racing Syndicate",
+      "originalWebsite": "https://www.paddybrennanracing.com/",
+      "website": "https://www.paddybrennanracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.paddybrennanracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "patrick-neville-racing-club",
+      "name": "Patrick Neville Racing Club",
+      "originalWebsite": "https://patricknevilleracing.co.uk/",
+      "website": "https://patricknevilleracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "patrick-owens-racing-club",
+      "name": "Patrick Owens Racing Club",
+      "originalWebsite": "https://www.patrickowens.co.uk/racing-club",
+      "website": "https://www.patrickowens.co.uk/racing-club",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "peak-racing",
+      "name": "Peak Racing",
+      "originalWebsite": "https://www.peak-racing.co.uk/about-us",
+      "website": "https://www.peak-racing.co.uk/about-us",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "pimlico-racing",
+      "name": "Pimlico Racing",
+      "originalWebsite": "https://pimlicoracing.co.uk/",
+      "website": "https://pimlicoracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://pimlicoracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "pmracing-syndications",
+      "name": "PMRacing Syndications",
+      "originalWebsite": "https://www.pmracing.co.uk/about-pmracing/",
+      "website": "https://www.pmracing.co.uk/about-pmracing/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "pompey-ventures",
+      "name": "Pompey Ventures",
+      "originalWebsite": "https://www.pompeyventures.co.uk/",
+      "website": "https://www.pompeyventures.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.pompeyventures.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "premier-thoroughbred-racing",
+      "name": "Premier Thoroughbred Racing",
+      "originalWebsite": "https://www.premierthoroughbredracing.co.uk/",
+      "website": "https://www.premierthoroughbredracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.premierthoroughbredracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "propulsion-racing",
+      "name": "Propulsion Racing",
+      "originalWebsite": "https://www.propulsionracing.co.uk/about",
+      "website": "https://www.propulsionracing.co.uk/about",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "quantum-leap-racing",
+      "name": "Quantum Leap Racing",
+      "originalWebsite": "https://www.quantumleapracing.co.uk/",
+      "website": "https://quantumleapracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://quantumleapracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "quest-thoroughbreds",
+      "name": "Quest Thoroughbreds",
+      "originalWebsite": "https://www.questtb.co.uk/",
+      "website": "https://www.questtb.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.questtb.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "racehorse-ownership-com",
+      "name": "Racehorse-Ownership.com",
+      "originalWebsite": "https://www.racehorse-ownership.com/",
+      "website": "https://www.racehorse-ownership.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "racehorseclub",
+      "name": "RacehorseClub",
+      "originalWebsite": "https://www.racehorseclub.com/faqs",
+      "website": "https://www.racehorseclub.com/faqs",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "racing-club-rc-syndicates",
+      "name": "Racing Club (RC Syndicates)",
+      "originalWebsite": "https://racingclub.com/",
+      "website": "https://racingclub.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://racingclub.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "racing-knights",
+      "name": "Racing Knights",
+      "originalWebsite": "https://www.racingknights.com/about-us.html",
+      "website": "https://www.racingknights.com/about-us.html",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.racingknights.com/about-us.html",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "racing-to-profit-syndicate",
+      "name": "Racing To Profit Syndicate",
+      "originalWebsite": "https://rtpsyndicate.co.uk/",
+      "website": "https://rtpsyndicate.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://rtpsyndicate.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "rebecca-menzies-racing-club",
+      "name": "Rebecca Menzies Racing Club",
+      "originalWebsite": "https://rebeccamenziesracing.co.uk/racing-club",
+      "website": "https://rebeccamenziesracing.co.uk/racing-club",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "rebel-racing",
+      "name": "Rebel Racing",
+      "originalWebsite": "https://rebel-racing.co.uk/",
+      "website": "https://rebel-racing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      },
+      "note": "2026 runner evidence found, official website retrieval inconclusive; retry."
+    },
+    {
+      "id": "richard-fahey-ebor-racing-club",
+      "name": "Richard Fahey Ebor Racing Club",
+      "originalWebsite": "https://www.richardfaheyeborracingclub.com/",
+      "website": "https://www.richardfaheyeborracingclub.com/latestnews",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.richardfaheyeborracingclub.com/latestnews",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.richardfaheyeborracingclub.com/latestnews",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "richard-phillips-syndicate",
+      "name": "Richard Phillips Syndicate",
+      "originalWebsite": "https://richardphillipsracing.com/ownership-information/",
+      "website": "https://richardphillipsracing.com/ownership-information/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "richenda-ford-racing",
+      "name": "Richenda Ford Racing",
+      "originalWebsite": "https://www.richendafordracing.co.uk/",
+      "website": "https://www.richendafordracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "robert-eddery-racing",
+      "name": "Robert Eddery Racing",
+      "originalWebsite": "https://www.robertedderyracing.com/",
+      "website": "https://www.robertedderyracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "rogues-gallery-racing",
+      "name": "Rogues Gallery Racing",
+      "originalWebsite": "https://www.roguesgalleryracing.com/",
+      "website": "https://www.roguesgalleryracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "ronnie-racing",
+      "name": "Ronnie Racing",
+      "originalWebsite": "https://ronnieracing.com/",
+      "website": "https://ronnieracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "roudee-racing",
+      "name": "Roudee Racing",
+      "originalWebsite": "https://roudeeracing.com/",
+      "website": "https://roudeeracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://roudeeracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "royal-arch-racing",
+      "name": "Royal Arch Racing",
+      "originalWebsite": "https://www.royalarchracing.com/",
+      "website": "https://www.royalarchracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.royalarchracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "royal-blue-racing",
+      "name": "Royal Blue Racing",
+      "originalWebsite": "https://royalblueracing.co.uk/",
+      "website": "https://royalblueracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "ruby-red-racing",
+      "name": "Ruby Red Racing",
+      "originalWebsite": "https://rubyredracing.co.uk/",
+      "website": "https://rubyredracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "run-away-racing",
+      "name": "Run Away Racing",
+      "originalWebsite": "https://www.runawayracing.co.uk/",
+      "website": "https://www.runawayracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.runawayracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "solario-racing",
+      "name": "Solario Racing",
+      "originalWebsite": "https://www.solarioracing.com/",
+      "website": "https://www.solarioracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "stepping-stones-racing",
+      "name": "Stepping Stones Racing",
+      "originalWebsite": "https://christianwilliamsracing.com/being-an-owner-2",
+      "website": "https://christianwilliamsracing.com/being-an-owner-2",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://christianwilliamsracing.com/being-an-owner-2",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "stockton-hall-racing-syndicates",
+      "name": "Stockton Hall Racing Syndicates",
+      "originalWebsite": "https://greenall-guerriero.co.uk/horses-for-sale/",
+      "website": "https://greenall-guerriero.co.uk/horses-for-sale/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "str-racing-syndicates",
+      "name": "STR Racing Syndicates",
+      "originalWebsite": "https://stracingsyndicates.com/",
+      "website": "https://stracingsyndicates.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "stuart-edmunds-racing-club",
+      "name": "Stuart Edmunds Racing Club",
+      "originalWebsite": "https://www.edmundsracing.co.uk/",
+      "website": "https://www.edmundsracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.edmundsracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "surrey-racing",
+      "name": "Surrey Racing",
+      "originalWebsite": "https://www.surreyracing.co.uk/ownership/",
+      "website": "https://www.surreyracing.co.uk/ownership/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.surreyracing.co.uk/ownership/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racing365.com/owner/surrey-racing/26858",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "susan-corbett-racing-girsonfield-and-tweed-valley",
+      "name": "Susan Corbett Racing – Girsonfield and Tweed Valley",
+      "originalWebsite": "https://susancorbettracing.co.uk/girsonfield-racing-club/",
+      "website": "https://susancorbettracing.co.uk/girsonfield-racing-club/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "syd-hosie-racing-club",
+      "name": "Syd Hosie Racing Club",
+      "originalWebsite": "https://sydhosieracing.com/",
+      "website": "https://sydhosieracing.com/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "tay-valley-chasers-racing-club",
+      "name": "Tay Valley Chasers Racing Club",
+      "originalWebsite": "https://www.tayvalleychasers.com/",
+      "website": "https://www.tayvalleychasers.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.tayvalleychasers.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "the-good-racing-company",
+      "name": "The Good Racing Company",
+      "originalWebsite": "https://thegoodracing.co/",
+      "website": "https://thegoodracing.co/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://thegoodracing.co/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "the-horse-watchers",
+      "name": "The Horse Watchers",
+      "originalWebsite": "https://www.thehorsewatchers.com/",
+      "website": "https://www.thehorsewatchers.com/horses",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.thehorsewatchers.com/horses",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "the-mammoth-pack",
+      "name": "The Mammoth Pack",
+      "originalWebsite": "https://www.themammothpack.co.uk/",
+      "website": "https://www.themammothpack.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "the-racing-emporium",
+      "name": "The Racing Emporium",
+      "originalWebsite": "https://www.theracingemporium.com/terms-and-conditions/",
+      "website": "https://www.theracingemporium.com/terms-and-conditions/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "thurloe-thoroughbreds",
+      "name": "Thurloe Thoroughbreds",
+      "originalWebsite": "https://thurloethoroughbreds.com/about-us/",
+      "website": "https://thurloethoroughbreds.com/about-us/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://thurloethoroughbreds.com/about-us/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "tim-easterby-reality-partners",
+      "name": "Tim Easterby Reality Partners",
+      "originalWebsite": "https://www.timeasterby.co.uk/",
+      "website": "https://www.timeasterby.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.timeasterby.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "titanium-racing-club",
+      "name": "Titanium Racing Club",
+      "originalWebsite": "https://www.titanium-racing.co.uk/",
+      "website": "https://www.titanium-racing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "tom-gretton-racing",
+      "name": "Tom Gretton Racing",
+      "originalWebsite": "https://www.tomgrettonracing.co.uk/about-syndicates.php",
+      "website": "https://www.tomgrettonracing.co.uk/about-syndicates.php",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "tom-ward-racing-join-the-party",
+      "name": "Tom Ward Racing – Join The Party",
+      "originalWebsite": "https://tomwardracing.com/news/join-the-party",
+      "website": "https://tomwardracing.com/news/join-the-party",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "tomlinson-racing",
+      "name": "Tomlinson Racing",
+      "originalWebsite": "https://www.tomlinsonracing.co.uk/",
+      "website": "https://www.tomlinsonracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "value-racing-club",
+      "name": "Value Racing Club",
+      "originalWebsite": "https://www.valueracing.co.uk/",
+      "website": "https://www.valueracing.co.uk/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.valueracing.co.uk/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "venetia-williams-racing-syndicates",
+      "name": "Venetia Williams Racing Syndicates",
+      "originalWebsite": "https://venetiawilliams.com/ownership/syndicates/",
+      "website": "https://venetiawilliams.com/ownership/syndicates/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "vesper-solis-racing",
+      "name": "Vesper Solis Racing",
+      "originalWebsite": "https://www.vespersolisracing.com/",
+      "website": "https://www.vespersolisracing.com/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.vespersolisracing.com/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "whitsbury-racing-syndicates",
+      "name": "Whitsbury Racing Syndicates",
+      "originalWebsite": "https://marcustregoningracing.co.uk/ownership/whitsbury-racing-syndicates-wrs/",
+      "website": "https://marcustregoningracing.co.uk/ownership/whitsbury-racing-syndicates-wrs/",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://marcustregoningracing.co.uk/ownership/whitsbury-racing-syndicates-wrs/",
+        "method": "Official site content retrieved during audit (web crawl; not continuous uptime monitoring)",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://racingdatabase.com/league-tables/2026/",
+        "period": "2026",
+        "note": "At least one recorded run during qualifying period; league table data through 11 November 2026, or individual source as linked."
+      }
+    },
+    {
+      "id": "wise-choice-racing",
+      "name": "Wise Choice Racing",
+      "originalWebsite": "https://wisechoiceracing.co.uk/",
+      "website": "https://wisechoiceracing.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "wrb-racing",
+      "name": "WRB Racing",
+      "originalWebsite": "https://www.wrbracing.com/index.php/about-us/",
+      "website": "https://www.wrbracing.com/index.php/about-us/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "yorkshire-moors-racing",
+      "name": "Yorkshire Moors Racing",
+      "originalWebsite": "https://www.gemmatutty.com/ymr-syndicate",
+      "website": "https://www.gemmatutty.com/ymr-syndicate",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "yorkshire-owners-racing-club",
+      "name": "Yorkshire Owners Racing Club",
+      "originalWebsite": "https://yorkshireownersracingclub.co.uk/",
+      "website": "https://yorkshireownersracingclub.co.uk/",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "yorkshire-racer-syndicate",
+      "name": "Yorkshire Racer Syndicate",
+      "originalWebsite": "https://www.yorkshireracersyndicate.co.uk/about",
+      "website": "https://www.yorkshireracersyndicate.co.uk/about",
+      "status": "pending-review",
+      "websiteEvidence": null,
+      "runnerEvidence": null,
+      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    }
+  ]
+}
