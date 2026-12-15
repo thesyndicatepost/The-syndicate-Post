@@ -6,8 +6,10 @@
   "scope": "First pass only; pending entries retain original names and URLs for individual checks including June–December 2025. No permanent deletion or claim of inactivity.",
   "counts": {
     "original": 181,
-    "included": 75,
-    "pending": 106
+    "included": 76,
+    "pending": 106,
+    "addedAfterOriginalAudit": 1,
+    "socialPageExceptions": 1
   },
   "premium": [
     {
@@ -2367,6 +2369,26 @@
       "websiteEvidence": null,
       "runnerEvidence": null,
       "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+    },
+    {
+      "id": "rb-syndicates",
+      "name": "RB Syndicates",
+      "registeredOwner": "RB Racing Syndicate",
+      "originalWebsite": "https://www.facebook.com/share/p/1ErY9iqhXy/",
+      "website": "https://www.facebook.com/profile.php?id=61568670051870",
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.inthepaddock.co.uk/syndicates/ross-burdon-racing/",
+        "method": "Great British Racing ownership directory links to official Facebook profile. Facebook itself not accessible to verification; standalone website https://rossburdonracing.com/ is under construction.",
+        "checked": "2026-12-15"
+      },
+      "runnerEvidence": {
+        "url": "https://www.racingpost.com/results/1079/kempton-aw/2026-10-05/930266/",
+        "additionalUrl": "https://emiratesracing.com/owners/acc-00034694-09112026",
+        "period": "2026",
+        "note": "Mesaafi won at Kempton 5 October, Meydan 20 November and 11 December."
+      },
+      "note": "User-requested exception to standalone website criterion; use official profile linked from ownership directory rather than inaccessible share-post URL."
     }
   ]
 }
