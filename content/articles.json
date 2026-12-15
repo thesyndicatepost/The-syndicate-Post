@@ -2,6 +2,52 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-14-december-2026",
+      "title": "Winning Connections: Monday 14 December 2026",
+      "category": "Winning Connections",
+      "date": "2026-12-15",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Pimlico Racing, Ownaracehorse, Keates & West and The Pat Morris Racing Club celebrate a winning Monday at Plumpton and Wolverhampton.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "A productive Monday for shared racehorse ownership, with Pimlico Racing celebrating a winner over hurdles at Plumpton before Ownaracehorse, Keates & West and The Pat Morris Racing Club enjoyed success under the lights at Wolverhampton."
+          ]
+        },
+        {
+          "heading": "Zeus Forlonge | Pimlico Racing",
+          "paragraphs": [
+            "14:30 Plumpton · Trainer: Olly Murphy · Jockey: Sean Bowen · Winning margin: 1 length · Winner’s prize money: £4,040.",
+            "The four-year-old French recruit defied top weight of 12st to land the two-and-a-half-mile handicap hurdle at Plumpton. Ridden by Sean Bowen, Zeus Forlonge got the better of Ephyra in the closing stages to score by a length for the Pimlico Racing team."
+          ]
+        },
+        {
+          "heading": "Let’s Go Hugo | Ownaracehorse, Keates & West",
+          "paragraphs": [
+            "19:00 Wolverhampton · Trainer: Ollie Pears · Jockey: Tom Kiely-Marshall · Winning margin: neck · Winner’s prize money: £3,140.",
+            "There was a tight finish to the five-furlong handicap at Wolverhampton, with the Ollie Pears-trained Let’s Go Hugo prevailing by a neck under Tom Kiely-Marshall. Showtime Mahomes and Macanudo filled the remaining places."
+          ]
+        },
+        {
+          "heading": "Fleurman | The Pat Morris Racing Club",
+          "paragraphs": [
+            "20:30 Wolverhampton · Trainer: Patrick Morris · Jockey: Dylan Hogan · Winning margin: half a length · Winner’s prize money: £3,716.",
+            "The in-form Pat Morris yard continued its fine spell as eight-year-old Fleurman landed the concluding staying handicap at Wolverhampton under Dylan Hogan, getting the better of Galahad Threepwood by half a length.",
+            "Morris had sent out five winners from 21 runners in the fortnight leading into Monday’s racing, a strike rate of 24%.",
+            "The three winners earned £10,896 in first-place prize money. Congratulations to all winning connections."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-14-december-2026.svg",
+        "alt": "Winning Connections, 14 December 2026: illustrative racing silks and results for Zeus Forlonge, Let’s Go Hugo and Fleurman.",
+        "credit": "The Syndicate Post · illustrated racing silks from the supplied artwork."
+      },
+      "staticPath": "story-winning-connections-14-december-2026"
+    },
+    {
       "slug": "from-a-microshare-to-the-syndicate-post",
       "title": "From a Microshare to The Syndicate Post",
       "category": "From the Editor",
