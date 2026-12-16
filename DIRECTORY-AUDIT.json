@@ -6,8 +6,8 @@
   "scope": "First pass only; pending entries retain original names and URLs for individual checks including June–December 2025. No permanent deletion or claim of inactivity.",
   "counts": {
     "original": 181,
-    "included": 76,
-    "pending": 106,
+    "included": 77,
+    "pending": 105,
     "addedAfterOriginalAudit": 1,
     "socialPageExceptions": 1
   },
@@ -1670,10 +1670,18 @@
       "name": "Peak Racing",
       "originalWebsite": "https://www.peak-racing.co.uk/about-us",
       "website": "https://www.peak-racing.co.uk/about-us",
-      "status": "pending-review",
-      "websiteEvidence": null,
-      "runnerEvidence": null,
-      "note": "Both criteria not yet established in this audit. Not a finding of inactivity."
+      "status": "included",
+      "websiteEvidence": {
+        "url": "https://www.peak-racing.co.uk/about-us",
+        "method": "Official About Us page retrieved; confirms syndicate operation and member arrangements.",
+        "checked": "2026-12-16"
+      },
+      "runnerEvidence": {
+        "url": "https://optimaracing.co.uk/owner/peak-racing",
+        "additionalUrl": "https://www.portfoliosports.com/horse-racing/owners/own_1369532/",
+        "period": "2026",
+        "note": "Recorded starts through 7 July 2026; independent owner form lists Southwell on 5 February 2026."
+      }
     },
     {
       "id": "pimlico-racing",
