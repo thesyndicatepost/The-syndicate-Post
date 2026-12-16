@@ -2,6 +2,48 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-15-december-2026",
+      "title": "The Winners’ Enclosure: Tuesday 15 December 2026",
+      "category": "Winning Connections",
+      "date": "2026-12-16",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Based, Masai Angel and Merapi deliver three shared-ownership victories under the lights at Wolverhampton.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Shared ownership enjoyed a successful evening at Wolverhampton on Tuesday, with three syndicate-owned horses finding the winners’ enclosure, including two breaking their maiden tags."
+          ]
+        },
+        {
+          "heading": "Based | Rathmoy Racing III",
+          "paragraphs": [
+            "William Knight’s three-year-old returned to winning ways in the 18:30 seven-furlong handicap under Taylor Fisher. Having been briefly denied a clear run, the son of Oasis Dream made his challenge on the inside before pulling clear of Searchingtheblues to score by a length and a quarter, collecting £3,140 in prize money."
+          ]
+        },
+        {
+          "heading": "Masai Angel | Richard Fahey Ebor Racing Club",
+          "paragraphs": [
+            "Patience was rewarded for members of the Ebor Racing Club as Masai Angel secured his first career victory at the 12th attempt. Trained by Richard and Peter Fahey, the three-year-old was held up by David Nolan before finding a gap inside the final furlong and running on strongly to beat Luna Beaux by three-quarters of a length."
+          ]
+        },
+        {
+          "heading": "Merapi | Apollo Horses VII",
+          "paragraphs": [
+            "The evening’s third syndicate success came courtesy of Merapi, who opened her winning account for trainer Michael Keady. The four-year-old daughter of Frankel, partnered by Lewis Edmunds, edged out Book Of Life by a short head in the extended-mile handicap, rewarding connections after a series of encouraging performances.",
+            "With more than £9,400 in combined winning prize money, it was a productive evening for shared ownership at Dunstall Park."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-15-december-2026.svg",
+        "alt": "The Winners’ Enclosure, 15 December 2026: illustrated racing silks and results for Based, Masai Angel and Merapi.",
+        "credit": "The Syndicate Post · illustrated racing silks, adapted from the supplied artwork."
+      },
+      "staticPath": "story-winning-connections-15-december-2026"
+    },
+    {
       "slug": "winning-connections-14-december-2026",
       "title": "Winning Connections: Monday 14 December 2026",
       "category": "Winning Connections",
