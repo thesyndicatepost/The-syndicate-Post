@@ -2,6 +2,115 @@
   "version": 1,
   "articles": [
     {
+      "slug": "craig-talbot-10-questions",
+      "title": "10 Questions: Craig Talbot",
+      "category": "Interviews",
+      "date": "2026-12-17",
+      "author": "Mark Wilson",
+      "featured": true,
+      "summary": "From Cape Hideaway to around 45 horses, Craig Talbot talks about building URSA Major Racing, a Scottish National runner and back-to-back all-weather bonuses.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "If you’re a regular racegoer, particularly in the North, there’s a good chance you’ll have seen the now familiar pink and yellow ‘Battenberg’ colours of URSA Major Racing in the winner’s enclosure.",
+            "It’s been a particularly fruitful few weeks for the syndicate, with the James Owen-trained Mini Mac, a bargain 5,000-guinea purchase, securing a share of November’s ARC All-Weather Horse of the Month bonus.",
+            "The Sam England-trained Asian Journey has since followed suit, completing a December hat-trick at Southwell to guarantee URSA at least a share of the bonus for a second successive month.",
+            "What started with a small tipping group and a single horse has grown into a syndicate with around 45 horses spread across ten different trainers.",
+            "In the latest instalment of 10 Questions, we catch up with the man behind those distinctive colours, Craig Talbot, to discuss the rise of URSA Major Racing, the realities of running a syndicate and why he believes shared ownership is the future of British racing."
+          ]
+        },
+        {
+          "heading": "1. How did your involvement in racing first begin?",
+          "paragraphs": [
+            "My involvement in racing first started when I had a little tipping group and a few of us bought a horse called Cape Hideaway with Mark Walford.",
+            "I emailed a lot of trainers and Mark was the only trainer to reply. We got Cape Hideaway and he won at Doncaster on the opening weekend of the Flat season. It all kind of started from there."
+          ]
+        },
+        {
+          "heading": "2. What inspired you to start URSA Major Racing?",
+          "paragraphs": [
+            "From that moment, we just chipped away and got a few extra horses.",
+            "Really, when Covid happened and everyone had the furlough money, I think we bought three or four horses and they sold out straight away. URSA Major was born."
+          ]
+        },
+        {
+          "heading": "3. How has URSA developed since you started?",
+          "paragraphs": [
+            "I think we’ve just improved the quality. We don’t spend big on our horses, but we buy them well and place them well.",
+            "I think our results are outstanding for the money we spend.",
+            "We’ve obviously developed with different trainers too. We’ve got ten different trainers now and around 45 horses, which is great."
+          ]
+        },
+        {
+          "heading": "4. What makes the URSA ownership experience different?",
+          "paragraphs": [
+            "It’s difficult to say because I’m not sure what people get elsewhere.",
+            "We like to provide our owners with good updates and always tell the truth, good or bad, because ultimately it’s horse racing and both of those things can happen.",
+            "We like to price ours fairly and just give everyone a good experience. Like a racing family."
+          ]
+        },
+        {
+          "heading": "5. What’s been your proudest moment in racing so far?",
+          "paragraphs": [
+            "I think my proudest moment would be when Chasingouttheblues ran in the Scottish National.",
+            "Although he didn’t win, it was a real pinch-myself moment. We were at the top table with a horse with a genuine chance.",
+            "Since then, obviously Mini Mac winning the all-weather bonus was another one. Hopefully, we can do that in half an hour with Asian Journey and win two!",
+            "Editor’s note — Half an hour after Craig recorded his answer, Asian Journey won at Southwell for his third victory of December, securing at least a share of the ARC All-Weather Horse of the Month bonus."
+          ]
+        },
+        {
+          "heading": "6. What goes on behind the scenes as a syndicate manager that people might not appreciate?",
+          "paragraphs": [
+            "Behind the scenes, I think there’s a lot of work that people don’t see.",
+            "There’s a lot of paperwork and office work, managing people’s payments, training fees, contracts and all of those things that people don’t necessarily see."
+          ]
+        },
+        {
+          "heading": "7. How important is shared ownership to the future of British racing?",
+          "paragraphs": [
+            "I think shared ownership is going to be the norm in racing within a few years.",
+            "Everything is just so expensive now that people are joining forces to own horses, which is great.",
+            "Syndicates are the way forward and I think you’ll see a lot of partnerships with three, four or five owners alongside the syndicates and racing clubs."
+          ]
+        },
+        {
+          "heading": "8. If you could change one thing about British racing, what would it be?",
+          "paragraphs": [
+            "The obvious one would be prize money. It’s very frustrating.",
+            "I’m a firm believer that if your horse wins three races at any level, which is so hard to do, that should be your training fees covered for the year."
+          ]
+        },
+        {
+          "heading": "9. What are your ambitions for URSA going forward?",
+          "paragraphs": [
+            "It’s not necessarily about getting much bigger than we are now. It’s about improving the quality of horse.",
+            "We work with a great bunch of trainers and owners, so we’re really happy.",
+            "We just want to keep improving the quality of horse and competing in those bigger races."
+          ]
+        },
+        {
+          "heading": "10. What advice would you give someone considering their first racehorse share?",
+          "paragraphs": [
+            "Do your homework before you jump in.",
+            "There are loads of different options. Some great, some not so great, in my opinion.",
+            "Look for value for money, good reviews and good communication.",
+            "It’s a great sport and I would definitely jump in.",
+            "",
+            "A big thank you to Craig for taking the time to answer our 10 Questions and giving us an insight into life behind the famous Battenberg colours.",
+            "For more information about URSA Major Racing, their horses and the shares currently available, visit www.ursamajorracing.com.",
+            "All photographs courtesy of URSA Major Racing, reproduced from their social media channels with permission."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/craig-talbot-chasingouttheblues.webp",
+        "alt": "Craig Talbot leading in Chasingouttheblues at Carlisle",
+        "credit": "Photograph courtesy of URSA Major Racing."
+      },
+      "staticPath": "story-craig-talbot-10-questions"
+    },
+    {
       "slug": "winning-connections-16-december-2026",
       "title": "Asian Journey and Teardrops share top spot in ARC bonus race",
       "category": "Winning Connections",
