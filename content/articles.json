@@ -2,6 +2,67 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-16-december-2026",
+      "title": "Asian Journey and Teardrops share top spot in ARC bonus race",
+      "category": "Winning Connections",
+      "date": "2026-12-17",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Shared ownership enjoyed an afternoon to remember at Southwell on Wednesday as Asian Journey and Teardrops both secured at least a share of December’s ARC Horse of the Month bonus.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "The pair completed their respective December hat-tricks within 100 minutes of one another, accumulating the maximum 75 points available. Should they remain alone at the top of the standings, their respective connections will receive £15,000 apiece."
+          ]
+        },
+        {
+          "heading": "Another masterstroke from URSA Major",
+          "paragraphs": [
+            "Asian Journey recorded his fourth consecutive victory in just 26 days when getting the better of Captain Parma by a neck under Rhys Elliott.",
+            "The Sam England-trained five-year-old followed up three victories at Newcastle, securing a second successive monthly bonus for Craig Talbot’s URSA Major Racing.",
+            "It comes just a fortnight after Mini Mac, a 5,000-guinea purchase trained by James Owen, shared the October and November award with Dowman, earning connections £15,000.",
+            "Asian Journey was another inexpensive acquisition, purchased by England at the Tattersalls Autumn Horses in Training Sale in October 2025, having failed to win for Brian Meehan.",
+            "Considerable credit must go to Talbot for his ability to source horses with untapped potential and, alongside his trainers, place them to such telling effect.",
+            "To secure maximum points in successive monthly competitions with two different horses from two different yards is an outstanding achievement.",
+            "Should the standings remain unchanged, the pair will have earned connections £30,000 in bonuses alone, with the £100,000 Horse of the Year prize still to play for."
+          ]
+        },
+        {
+          "heading": "Teardrops completes December hat-trick",
+          "paragraphs": [
+            "Earlier on the card, SF Racing Club celebrated a third victory in a fortnight as Teardrops ran out a convincing length-and-three-quarter winner under Harry Vigors.",
+            "The Tony Carroll-trained four-year-old followed up victories at Newcastle and Southwell to secure maximum points alongside Asian Journey.",
+            "It represents quite a turnaround for the daughter of Tasleet, who had gone without a victory since January before embarking on her current winning sequence."
+          ]
+        },
+        {
+          "heading": "David’s Well worth the wait",
+          "paragraphs": [
+            "At Newbury, the patience of The Morestead Select Syndicate was rewarded as David’s Well returned from a 368-day absence to maintain his unbeaten record over fences.",
+            "The Chris Gordon-trained seven-year-old produced a bold front-running performance under the trainer’s son Freddie, finishing five lengths clear of Javert Allen.",
+            "Now five from five over fences, David’s Well collected a further £10,562 in prize money."
+          ]
+        },
+        {
+          "heading": "Double delight at Ayr",
+          "paragraphs": [
+            "Roll The Dice enjoyed success with Lance Les Des, who carried top weight to victory under Sean Quinlan for Nick Alexander.",
+            "The seven-year-old scored by two and three-quarter lengths from Buzz Iceclear, representing the Racing To Profit Syndicate and G Walford.",
+            "Just over half an hour later, the Swanee River Partnership celebrated an emphatic 16-length victory with Galatrona.",
+            "Trained by Charlie Longsdon and ridden by Brian Hughes, the five-year-old mare remains unbeaten in three starts under rules, following previous victories at Ffos Las and Carlisle.",
+            "Her success capped a productive few days for the partnership, who also enjoyed victory with Swindon Village at Lingfield on Saturday."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-16-december-2026.webp",
+        "alt": "The Winning Connections, Wednesday 16 December 2026. Racing silks and results for Lance Les Des, Galatrona, Teardrops, David’s Well and Asian Journey.",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-16-december-2026"
+    },
+    {
       "slug": "paul-mcgonnell-10-questions",
       "title": "10 Questions: Paul McGonnell",
       "category": "Interviews",
