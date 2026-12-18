@@ -266,8 +266,42 @@
       "upfront": "£350",
       "priceLabel": "From £350 + £45/month",
       "ongoing": "1%: £350 upfront + £45/month; 2.5%: £875 upfront + £100/month; 5%: £1,750 upfront + £200/month.",
-      "description": "A 2024 bay filly by Ulysses out of Degree (Dubawi), eligible for GBB Plus. The syndicate advertises 60% remaining. She is bred to progress over further distances.",
-      "url": "https://wisechoiceracing.co.uk/our-horses"
+      "description": "Mini Marj is a bay filly by Ulysses out of Degree, a daughter of Dubawi. Degree is a half-sister to Integral, who won the Falmouth Stakes and the Sun Chariot Stakes. Dan Horsford trains Mini Marj at Sharpridge Farm on the Barbury Castle Estate in Wiltshire.",
+      "url": "https://wisechoiceracing.co.uk/our-horses",
+      "email": "hello@wisechoiceracing.co.uk",
+      "brandImage": "assets/wcr-logo.jpg",
+      "gallery": [
+        [
+          "mini",
+          "Mini Marj standing side-on"
+        ],
+        [
+          "mini-stable",
+          "Mini Marj at her stable door"
+        ]
+      ],
+      "options": [
+        [
+          "1%",
+          "£350",
+          "£45"
+        ],
+        [
+          "2.5%",
+          "£875",
+          "£100"
+        ],
+        [
+          "5%",
+          "£1,750",
+          "£200"
+        ]
+      ],
+      "details": [
+        "Wise Choice Racing lists 60% of the filly as available. She qualifies for the Great British Bonus Plus scheme.",
+        "Owners receive their share of prize money, bonuses and any net sale proceeds. The monthly fee is fixed for each share size.",
+        "Members can attend yard visits, apply for owners’ badges when she runs and follow her progress through email and WhatsApp videos."
+      ]
     },
     {
       "operator": "Wise Choice Racing",
@@ -282,8 +316,32 @@
       "upfront": "£1,450",
       "priceLabel": "£1,450 for 2.5%",
       "ongoing": "No additional monthly fees. All purchase, training and racing costs for the term are included; instalments may be arranged on request.",
-      "description": "A 2025 bay filly, fully GBB eligible, being prepared for her juvenile season. The plan is to sell her at the October 2027 horses-in-training sale, with members receiving their portion of proceeds and any prize money or bonuses. The operator advertises 30 shares, with members invited to suggest names.",
-      "url": "https://wisechoiceracing.co.uk/our-horses"
+      "description": "This bay filly is by Sussex Stakes winner Mohaather. Her dam Tattenhams won twice, as did her first runner, Exciting Brave. Dan Horsford will prepare the filly for her two-year-old season in 2027. She qualifies for the Great British Bonus scheme and Band D restricted races.",
+      "url": "https://wisechoiceracing.co.uk/our-horses",
+      "email": "hello@wisechoiceracing.co.uk",
+      "brandImage": "assets/wcr-logo.jpg",
+      "gallery": [
+        [
+          "mohaather",
+          "The Mohaather × Tattenhams filly"
+        ],
+        [
+          "mohaather-head",
+          "The filly in autumn 2026"
+        ]
+      ],
+      "options": [
+        [
+          "2.5%",
+          "£1,450",
+          "£0"
+        ]
+      ],
+      "details": [
+        "Wise Choice Racing advertises 30 shares for a 12-month term. The price includes purchase, training, veterinary care, farrier work, entries and transport. Ask about paying in instalments.",
+        "Members can propose and vote on a name, attend three stable visits and receive updates from the yard. The syndicate guarantees an owner’s badge on at least one occasion.",
+        "The plan is to target bonus and sales races before entering the filly in the Tattersalls October Horses in Training Sale in 2027. Members share any prize money, bonuses and sale proceeds at the end of the term."
+      ]
     },
     {
       "operator": "Wise Choice Racing",
@@ -297,15 +355,27 @@
       "arrangement": "12-month membership",
       "upfront": "£99",
       "priceLabel": "£99 per year",
-      "ongoing": "One annual fee; no equity ownership or entitlement to winnings or sale proceeds.",
-      "description": "Follow the stable's runners through a year of membership without buying a share in a horse.",
+      "ongoing": "The £99 fee covers the year. Club members have no ownership stake or entitlement to prize money or sale proceeds.",
+      "description": "Follow the Wise Choice Racing horses from Dan Horsford’s Wiltshire yard to the racecourse. Membership runs for 12 months and can also be given as a gift.",
       "benefits": [
-        "Welcome pack with branded merchandise",
-        "Email and WhatsApp news",
-        "A visit to the training yard",
-        "One complimentary racecourse admission"
+        "Visit the stable to meet the horses and see the team at work.",
+        "Receive one complimentary raceday ticket.",
+        "Follow the horses through email reports and WhatsApp videos from the yard and gallops.",
+        "Receive a welcome pack containing a WCR cap, pin and pen."
       ],
-      "url": "https://wisechoiceracing.co.uk/racing-club"
+      "url": "https://wisechoiceracing.co.uk/racing-club",
+      "email": "hello@wisechoiceracing.co.uk",
+      "brandImage": "assets/wcr-logo.jpg",
+      "gallery": [
+        [
+          "club",
+          "Wise Choice Racing mug and colours pin"
+        ],
+        [
+          "silks",
+          "Wise Choice Racing colours"
+        ]
+      ]
     }
   ]
 }

@@ -65,6 +65,44 @@
     return article;
   }
 
+  function wcrLogo() {
+    const img=el('img');
+    img.src='assets/wcr-logo.jpg'; img.alt='Wise Choice Racing';
+    img.style.cssText='width:100%;max-width:180px;height:auto;aspect-ratio:auto;border-radius:0;display:block;margin-bottom:12px';
+    return img;
+  }
+  function wcrCard(ad) {
+    const c=el('article',undefined,'sh-card');
+    const media=el('aside',undefined,'poster');
+    for(const [id,caption] of ad.gallery){
+      const img=el('img');
+      img.src='assets/wcr-'+id+'.jpg'; img.alt=caption;
+      img.style.cssText='width:100%;height:auto;display:block;max-height:480px;object-fit:contain;background:#151515';
+      const link=el('a'); link.href=img.src; link.target='_blank'; link.rel='noopener noreferrer';
+      link.append(img); media.append(link,el('p',caption+' · Wise Choice Racing','sh-note'));
+    }
+    c.append(media,wcrLogo(),el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
+    if(ad.options){
+      c.append(el('strong',ad.arrangement));
+      const table=el('table'); table.style.cssText='width:100%;border-collapse:collapse;margin:12px 0 20px;text-align:left';
+      for(const [i,row] of [['Share','Upfront','Monthly'],...ad.options].entries()){
+        const tr=el('tr');
+        for(const value of row){const cell=el(i?'td':'th',value);cell.style.cssText='padding:8px 2px;border-bottom:1px solid #555';tr.append(cell)}
+        table.append(tr);
+      }
+      const wrap=el('div');wrap.style.cssText='overflow:auto;max-width:100%';wrap.append(table);c.append(wrap);
+      for(const line of ad.details)c.append(el('p',line));
+    }else{
+      c.append(el('strong',ad.upfront+' · '+ad.arrangement),el('p',ad.ongoing));
+      const ul=el('ul');ul.style.paddingLeft='18px';for(const item of ad.benefits)ul.append(el('li',item));c.append(ul);
+    }
+    const go=el('a',ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗','sh-btn');
+    go.href=ad.url;go.target='_blank';go.rel='noopener noreferrer';
+    const email=el('a',ad.email);email.style.overflowWrap='anywhere';email.href='mailto:'+ad.email+'?subject='+encodeURIComponent(ad.horse+' enquiry');
+    const actions=el('div',undefined,'sh-actions');actions.append(go,email);
+    c.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));
+    return c;
+  }
   fetch('content/adverts.json', {cache: 'no-cache'})
     .then(response => {
       if (!response.ok) throw Error();
@@ -83,10 +121,10 @@
           detail.textContent = 'This listing is no longer available.';
           return;
         }
-        const article = ad.photo ? horseCard(ad) : card(ad);
+        const article = ad.brandImage && ad.gallery ? wcrCard(ad) : ad.photo ? horseCard(ad) : card(ad);
         article.querySelector('h2').replaceWith(el('h1', ad.horse));
         const poster = article.querySelector('img')?.parentElement;
-        if (poster?.tagName === 'A') {
+        if (!ad.gallery && poster?.tagName === 'A') {
           const figure = el('figure', undefined, 'poster');
           const credit = poster.nextElementSibling;
           figure.append(poster, credit);
@@ -125,6 +163,13 @@
           const preview = el('article', undefined, 'sh-card');
           const link = el('a', undefined, 'sh-preview');
           link.style.gridTemplateColumns = '1fr';
+          if(ad.gallery){
+            if(ad.category==='racing-clubs') link.append(wcrLogo());
+            else {
+              const img=el('img');img.src='assets/wcr-'+ad.gallery[0][0]+'.jpg';img.alt=ad.gallery[0][1];
+              img.style.cssText='width:100%;max-height:235px;object-fit:contain;background:#151515';link.append(img);
+            }
+          }
           link.href = '/shares/' + ad.slug;
           const info = el('div');
           info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.priceLabel || ad.upfront));
@@ -168,6 +213,7 @@
         const prices = horses.map(ad => /^£[\d,]+(?:\.\d{1,2})?$/.test(ad.upfront.trim())
           ? Number(ad.upfront.replace(/[£,]/g, '')) : NaN);
         const count = horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
+        if(first.brandImage) info.append(wcrLogo());
         info.append(el('span', first.operator, 'sh-group-name'), el('span', count));
         if (prices.every(Number.isFinite)) {
           info.append(el('span', 'Shares from £' + Math.min(...prices).toLocaleString('en-GB') + ' upfront'));
