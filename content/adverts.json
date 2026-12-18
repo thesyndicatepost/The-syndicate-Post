@@ -401,6 +401,27 @@
       "url": "https://www.peak-racing.co.uk/contact",
       "start": "2026-12-18",
       "end": "2027-01-16"
+    },
+    {
+      "slug": "richard-fahey-ebor-racing-club",
+      "category": "racing-clubs",
+      "horse": "Richard Fahey Ebor Racing Club",
+      "operator": "Richard Fahey Ebor Racing Club",
+      "trainer": "Richard & Peter Fahey",
+      "thumbnail": "assets/ebor-racing-club.webp",
+      "priceLabel": "£175 for six months · £249 for a year (individual)",
+      "upfront": "£175 for six months (individual)",
+      "arrangement": "£249 for a year (individual) or £399 for a year (joint)",
+      "ongoing": "Membership starts on the day you join. It covers all the club horses and carries no ownership share or entitlement to prize money or sale proceeds.",
+      "description": "There’s a particular pleasure in picking out a horse on the gallops at Musley Bank and then cheering it home in the club’s orange and black silks. With Richard and Peter Fahey’s team based near Malton, members can follow the whole string through the turf and all-weather seasons.",
+      "benefits": [
+        "Meet the team on stable visits and watch the horses work on the gallops.",
+        "Follow each runner from entry to declaration, with updates before and after the race.",
+        "Apply for complimentary owners’ badges when the club has a runner. Numbers are limited and access to owners’ facilities depends on availability."
+      ],
+      "url": "https://www.richardfaheyeborracingclub.com/membership",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
     }
   ]
 }
