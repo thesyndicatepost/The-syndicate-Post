@@ -14,6 +14,12 @@
       return response.json();
     })
     .then(({adverts}) => {
+      adverts = adverts.map(ad => {
+        const offer = ad?.offer;
+        if (!offer || date > offer.until) return ad;
+        const {priceLabel, upfront, ongoing, image} = offer;
+        return {...ad, priceLabel, upfront, ongoing, image};
+      });
       if (detail) {
         const ad = adverts.find(item => valid(item) && item.slug === detail.dataset.slug);
         if (!ad || ad.end < date || ad.start > date) {

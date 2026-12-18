@@ -1,4 +1,4 @@
-(()=>{"use strict";const ids=["slug","horse","operator","trainer","arrangement","upfront","ongoing","description","url","start","end"];const date=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;const valid=a=>{if(!a||!ids.every(k=>typeof a[k]==="string"&&a[k].trim())||! /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(a.slug)||!date(a.start)||!date(a.end)||a.end<a.start)return false;try{const u=new URL(a.url);if(u.protocol!=="https:"||u.username||u.password)return false}catch(e){return false}return !a.image||(/^assets\/[a-zA-Z0-9_./-]+\.(jpg|jpeg|png|webp|avif)$/i.test(a.image)&&!a.image.includes("..")&&typeof a.credit==="string"&&!!a.credit.trim())};const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};const format=s=>new Intl.DateTimeFormat("en-GB",{dateStyle:"medium",timeZone:"UTC"}).format(new Date(s+"T12:00:00Z"));const card=a=>{const c=el("article",undefined,"sh-card");c.append(el("div","Advertisement"+(a.featured?" · Featured":""),"nw-kicker"));if(a.category==='racing-clubs' && a.url.startsWith('https://chat.whatsapp.com/') && Array.isArray(a.benefits)){
+(()=>{"use strict";const ids=["slug","horse","operator","trainer","arrangement","upfront","ongoing","description","url","start","end"];const date=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;const valid=a=>{if(!a||!ids.every(k=>typeof a[k]==="string"&&a[k].trim())||! /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(a.slug)||!date(a.start)||!date(a.end)||a.end<a.start)return false;try{const u=new URL(a.url);if(u.protocol!=="https:"||u.username||u.password)return false}catch(e){return false}return !a.image||(/^assets\/[a-zA-Z0-9_./-]+\.(jpg|jpeg|png|webp|avif)$/i.test(a.image)&&!a.image.includes("..")&&typeof a.credit==="string"&&!!a.credit.trim())};const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};const format=s=>new Intl.DateTimeFormat("en-GB",{dateStyle:"medium",timeZone:"UTC"}).format(new Date(s+"T12:00:00Z"));const card=a=>{const c=el("article",undefined,"sh-card");c.append(el("div","Advertisement"+(a.featured?" · Featured":""),"nw-kicker"));if(a.category==='racing-clubs' && Array.isArray(a.benefits)){
   c.append(el('h2',a.horse),el('p','Trained by '+a.trainer));
   if(a.image){
     const poster=el('a'), img=el('img');
@@ -16,11 +16,18 @@
   list.style.paddingLeft='1.2em';
   for(const benefit of a.benefits) list.append(el('li',benefit));
   c.append(list);
-  const join=el('a','Join the club WhatsApp ↗','sh-btn');
+  const join=el('a',a.url.startsWith('https://chat.whatsapp.com/') ? 'Join the club WhatsApp ↗' : 'Apply on the club website ↗','sh-btn');
   join.href=a.url;
   join.target='_blank';
   join.rel='noopener noreferrer';
   c.append(join);
+  if(a.email && /^[\w.+-]+@[\w.-]+$/.test(a.email)){
+    const line=el('p','Enquiries · '), email=el('a',a.email);
+    email.href='mailto:'+a.email;
+    line.style.cssText='margin-top:14px;overflow-wrap:anywhere';
+    line.append(email);
+    c.append(line);
+  }
   if(a.contact && /^07[0-9]{9}$/.test(String(a.phone).replace(/ /g,''))){
     const line=el('p','Enquiries · '+a.contact+' '), phone=el('a',a.phone);
     phone.href='tel:+44'+a.phone.replace(/ /g,'').slice(1);

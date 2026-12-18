@@ -26,6 +26,36 @@
       "end": "2027-01-16",
       "thumbnail": "assets/pat-morris-racing-logo.webp",
       "priceLabel": "£275 per year"
+    },
+    {
+      "slug": "ruth-carr-racing-club-2027",
+      "category": "racing-clubs",
+      "horse": "Ruth Carr Racing Club 2027",
+      "operator": "Ruth Carr Racing",
+      "trainer": "Ruth Carr",
+      "thumbnail": "assets/ruth-carr-logo.webp",
+      "priceLabel": "From £340 for 2027",
+      "upfront": "£340 single · £575 joint",
+      "arrangement": "2027 membership",
+      "ongoing": "Membership covers the full 2027 calendar year.",
+      "offer": {
+        "until": "2026-12-31",
+        "priceLabel": "From £320 until 31 Dec",
+        "upfront": "£320 single · £545 joint",
+        "ongoing": "Join by 31 December 2026 for the early-bird rate. From 1 January, single membership costs £340 and joint membership costs £575.",
+        "image": "assets/ruth-carr-early-bird-2027.webp"
+      },
+      "credit": "Ruth Carr Racing",
+      "description": "Follow at least two horses in Ruth Carr’s colours throughout 2027. Members can visit Mowbray House to meet the horses, the team and fellow racegoers.",
+      "benefits": [
+        "Photos and videos from the yard",
+        "Previews and reports for each club runner via a private Telegram group",
+        "Entry into draws for racecourse badges and trophies won by club horses"
+      ],
+      "url": "https://ruthcarrracing.co.uk/racing-club/",
+      "email": "info@ruthcarrracing.co.uk",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
     }
   ]
 }
