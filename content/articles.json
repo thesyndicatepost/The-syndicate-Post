@@ -2,6 +2,67 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-17-december-2026",
+      "title": "Homebred success for Opulence as British syndicates set sights on Dubai",
+      "category": "Winning Connections",
+      "date": "2026-12-18",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Nine syndicate winners across Britain on Thursday, with Listed races at Uttoxeter and Ascot and two British syndicate runners at Meydan on Friday.",
+      "body": [
+        {
+          "heading": "Thursday’s syndicate winners",
+          "paragraphs": [
+            "11.10 Lingfield · Eighty Eight · The Horse Watchers 12 & Value Racing · Trainer: James Owen · Jockey: Finlay Bassett",
+            "12.04 Catterick · Cave Article · Coral Racing Club · Trainer: Christian Williams · Jockey: J J Murphy-Knight",
+            "12.21 Ffos Las · Emerald Tir · Clontyseer Racing · Trainer: Ryan Hatch · Jockey: Toby McCain-Mitchell",
+            "12.45 Exeter · Star Walking · Noel Fehily Racing Syndicate · Trainer: Harry Fry · Jockey: Jonathan Burke",
+            "1.40 Lingfield · Mr Freedom · The Affordable (3) Partnership · Trainer: Sheena West · Jockey: Charles Bishop",
+            "3.15 Exeter · Livingonaprayer · Foxtrot Racing & Jon Beese · Trainer: Jamie Snowden · Jockey: Gavin Sheehan",
+            "5.00 Chelmsford · Terry O · Milldean Racing Syndicate · Trainer: Jim & Suzi Best · Jockey: Tom Eaves",
+            "5.30 Chelmsford · Frankenstyne · Opulence Thoroughbreds · Trainer: Jack Channon · Jockey: George Bass",
+            "8.00 Chelmsford · Rebel Path · Diomed Racing & Partner · Trainer: Stuart Williams · Jockey: Olivia Haines"
+          ]
+        },
+        {
+          "heading": "",
+          "paragraphs": [
+            "There was particular cause for celebration at Opulence Thoroughbreds on Thursday evening as homebred Frankenstyne produced an impressive display at Chelmsford, rounding off a productive day for shared ownership across Britain.",
+            "The Jack Channon-trained juvenile ran out a convincing four-and-three-quarter-length winner under George Bass, providing a significant milestone for the syndicate’s breeding operation.",
+            "A son of New Bay out of Something Enticing, Frankenstyne was bred by Opulence and raised at Galloway Stud before graduating into their racing string. Few victories are likely to have given those involved greater satisfaction.",
+            "Elsewhere, Ryan Hatch saddled a 9/1 winner for Clontyseer Racing as Emerald Tir struck at Ffos Las under Toby McCain-Mitchell, while Star Walking edged a thrilling finish at Exeter for the Noel Fehily Racing Syndicate, Harry Fry and Jonathan Burke.",
+            "Foxtrot Racing and Jon Beese also enjoyed success at the Devon track through Livingonaprayer, trained by Jamie Snowden and ridden by Gavin Sheehan."
+          ]
+        },
+        {
+          "heading": "Listed ambitions for Fehily",
+          "paragraphs": [
+            "The Noel Fehily Racing Syndicate have plenty to look forward to on Friday, with three runners across Uttoxeter and Ascot, including two with Listed ambitions.",
+            "Jackie Hobbs (12.35 Uttoxeter) steps up in distance for Harry Derham and Paul O’Brien in the Listed Doncaster Mansion House Mares’ Hurdle, having finished fifth at last season’s Cheltenham Festival.",
+            "Insurrection (12.45 Ascot) represents Nick Scholfield, with conditional jockey Nathan Andrews claiming 10lb, before attention turns to Power Steering (3.30 Ascot) in the Listed bumper.",
+            "The €100,000 purchase made a winning British debut over course and distance last month for Harry Fry and Jonathan Burke, beating subsequent winner Persian Art. He faces a considerably sterner examination this afternoon."
+          ]
+        },
+        {
+          "heading": "From Yorkshire to Meydan",
+          "paragraphs": [
+            "Further afield, two British syndicates will be represented on one of the most competitive evenings of the Dubai Racing Carnival so far this season.",
+            "Roudee Racing’s Grey Cuban (4.25 Meydan) takes his chance in the Group 2 Al Rashidiya, worth AED 850,000. Trained by Hugo Palmer and ridden by Kevin Stott, the five-year-old was successful at York in October and now finds himself competing on the international stage.",
+            "An hour and ten minutes later, Quest Thoroughbreds’ Asgard’s Captain (5.35 Meydan) bids to complete a remarkable international hat-trick in the Dubai Racing Club Classic.",
+            "Dylan Cunha’s six-year-old arrives following victories at Ascot and Kincsem Park in Hungary, with French champion jockey Pierre-Charles Boudot taking the ride in the AED 300,000 contest.",
+            "From a December afternoon at Uttoxeter to an evening under the floodlights at Meydan, Friday offers a timely reminder of just how far a share in a racehorse can take you.",
+            "All race times are UK time."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-17-december-2026-jumps.webp",
+        "alt": "National Hunt winners on 17 December 2026. Racing silks for Cave Article, Emerald Tir, Star Walking and Livingonaprayer.",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-17-december-2026"
+    },
+    {
       "slug": "craig-talbot-10-questions",
       "title": "10 Questions: Craig Talbot of URSA Major Racing",
       "category": "Interviews",
