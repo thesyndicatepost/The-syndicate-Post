@@ -751,6 +751,104 @@
       "url": "https://www.ownaracehorse.co.uk/horseprofile.php?hid=2718",
       "start": "2026-12-18",
       "end": "2027-01-16"
+    },
+    {
+      "slug": "emris-racing-ellie",
+      "category": "national-hunt",
+      "horse": "Just Passing Bye (Ellie)",
+      "trainer": "Fergal O’Brien",
+      "operator": "Emris Racing",
+      "thumbnail": "assets/emris-logo.webp",
+      "profileImage": "assets/emris-ellie.webp",
+      "priceLabel": "1% lease · £35 per month",
+      "description": "Ellie is a daughter of Passing Glance out of Flutter Bye, from the family of Grand National winner Numbersixvalverde. A visit to Ravenswell Farm in Gloucestershire gives members a chance to see this GBB-registered filly at work with Fergal O’Brien’s team.",
+      "arrangement": "Racing syndicate",
+      "upfront": "See lease and capital terms",
+      "ongoing": "1% for £35, 5% for £165 or 10% for £320 per month.",
+      "sections": [
+        "Lease options",
+        "1% for £35, 5% for £165 or 10% for £320 per month.",
+        "Capital option",
+        "5% costs £500 upfront plus £165 per month."
+      ],
+      "url": "https://www.emrisracing.com/ellie",
+      "email": "info@emrisracing.com",
+      "phone": "07714 940076",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
+    },
+    {
+      "slug": "emris-racing-freya",
+      "category": "national-hunt",
+      "horse": "Silverhill Freya (Freya)",
+      "trainer": "Tom Lacey",
+      "operator": "Emris Racing",
+      "thumbnail": "assets/emris-logo.webp",
+      "profileImage": "assets/emris-freya.webp",
+      "priceLabel": "1% lease · £34 per month",
+      "description": "A grey filly with a French jumping pedigree, Freya is by Beaumec De Houelle out of Playa Du Charmil. Her half-sibling finished second at Grade 3 level. Members can follow her progress at Tom Lacey’s Cottage Field Stables in Herefordshire.",
+      "arrangement": "Racing syndicate",
+      "upfront": "See lease and capital terms",
+      "ongoing": "A 1% lease costs £34 per month. Contact Emris directly about capital share availability.",
+      "sections": [
+        "Lease option",
+        "A 1% lease costs £34 per month. Contact Emris directly about capital share availability."
+      ],
+      "url": "https://www.emrisracing.com/freya",
+      "email": "info@emrisracing.com",
+      "phone": "07714 940076",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
+    },
+    {
+      "slug": "emris-racing-maisie",
+      "category": "national-hunt",
+      "horse": "Maisie (Blue Bresil × Magic Maze)",
+      "trainer": "Nicky Henderson",
+      "operator": "Emris Racing",
+      "thumbnail": "assets/emris-logo.webp",
+      "profileImage": "assets/emris-maisie.webp",
+      "priceLabel": "2.5% lease · £95 per month",
+      "description": "If you follow the mares’ jumping programme, you may remember Grade 2 winner Magic Daze. Maisie is her half-sister, one of the latest from a family that has already given their dam Magic Maze five winners from six runners. This daughter of Blue Bresil joins Nicky Henderson.",
+      "arrangement": "Racing syndicate",
+      "upfront": "See lease and capital terms",
+      "ongoing": "2.5% costs £95 per month or 5% costs £190 per month.",
+      "sections": [
+        "Lease options",
+        "2.5% costs £95 per month or 5% costs £190 per month.",
+        "Capital options",
+        "2.5% costs £650 upfront plus £95 per month. For 5%, 10% or 25%, the upfront prices are £1,300, £2,600 and £6,500 respectively, with monthly fees of £190, £380 and £950. Monthly charges on capital shares begin when Maisie enters full training."
+      ],
+      "url": "https://www.emrisracing.com/maisie",
+      "email": "info@emrisracing.com",
+      "phone": "07714 940076",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
+    },
+    {
+      "slug": "emris-racing-paul",
+      "category": "national-hunt",
+      "horse": "Paul (Logician × J’y Vole)",
+      "trainer": "To be confirmed",
+      "operator": "Emris Racing",
+      "thumbnail": "assets/emris-logo.webp",
+      "profileImage": "assets/emris-paul.webp",
+      "priceLabel": "5% lease · £58 per month initially, rising to about £180",
+      "description": "Paul’s story starts at Charlock Stud near Silverstone. By St Leger winner Logician out of Grade 1 winner J’y Vole, this chestnut gelding gives members the chance to follow a young jumper through his early schooling, long before his first appearance on a racecard.",
+      "arrangement": "Premium Education Syndicate",
+      "upfront": "See lease and capital terms",
+      "ongoing": "A 5% lease costs £58 a month during his education, rising to approximately £180 a month in full training. Emris expects him to race no earlier than the 2028/29 season.",
+      "sections": [
+        "Premium Education Syndicate",
+        "A 5% lease costs £58 a month during his education, rising to approximately £180 a month in full training. Emris expects him to race no earlier than the 2028/29 season.",
+        "Following Paul",
+        "Members receive schooling reports and WhatsApp updates and can visit the yard. Emris has yet to appoint a race trainer."
+      ],
+      "url": "https://www.emrisracing.com/paul",
+      "email": "info@emrisracing.com",
+      "phone": "07714 940076",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
     }
   ]
 }

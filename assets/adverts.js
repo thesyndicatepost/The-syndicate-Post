@@ -71,6 +71,20 @@
     img.style.cssText='width:100%;max-width:180px;height:auto;aspect-ratio:auto;border-radius:0;display:block;margin-bottom:12px';
     return img;
   }
+  function profileCard(ad) {
+    const c=el('article',undefined,'sh-card');
+    const image=el('img');image.src=ad.profileImage;image.alt=ad.horse;image.style.width='100%';
+    const photo=el('a');photo.href=image.src;photo.target='_blank';photo.rel='noopener noreferrer';photo.append(image);
+    const logo=el('img');logo.src=ad.thumbnail;logo.alt=ad.operator;logo.style.cssText='display:block;width:160px;max-width:100%;background:white;padding:8px;border-radius:4px;margin-bottom:14px';
+    c.append(photo,el('p','Photo · '+ad.operator,'sh-note'),logo,el('div',ad.arrangement,'nw-kicker'),el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
+    for(let i=0;i<ad.sections.length;i+=2)c.append(el('strong',ad.sections[i]),el('p',ad.sections[i+1]));
+    if(ad.arrangement==='Racing syndicate') c.append(el('strong','Following your horse'),el('p','Members can arrange yard visits and receive reports before and after races. Raceday badges are limited, with priority for shares of 5% or more and a ballot if needed.'));
+    const actions=el('div',undefined,'sh-actions');
+    for(const [label,url] of [['View at '+ad.operator+' ↗',ad.url],[ad.email,'mailto:'+ad.email+'?subject='+encodeURIComponent(ad.horse+' enquiry')],[ad.phone,'tel:'+ad.phone.replace(/ /g,'')]]){
+      const link=el('a',label);link.href=url;if(url===ad.url){link.className='sh-btn';link.target='_blank';link.rel='noopener noreferrer'}actions.append(link);
+    }
+    c.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));return c;
+  }
   function seasonalCard(ad) {
     const c=el('article',undefined,'sh-card');
     const image=el('img');image.src=ad.seasonImage;image.alt=ad.horse;image.style.width='100%';
@@ -144,7 +158,7 @@
           detail.textContent = 'This listing is no longer available.';
           return;
         }
-        const article = ad.seasonImage ? seasonalCard(ad) : ad.gallery && (ad.brandImage || ad.peakListing) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
+        const article = ad.profileImage ? profileCard(ad) : ad.seasonImage ? seasonalCard(ad) : ad.gallery && (ad.brandImage || ad.peakListing) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
         article.querySelector('h2').replaceWith(el('h1', ad.horse));
         const poster = article.querySelector('img')?.parentElement;
         if (!ad.gallery && poster?.tagName === 'A') {
@@ -209,7 +223,7 @@
           if (ad.photo) {
             horsePhoto(logo,ad);
             logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
-          } else if(ad.seasonImage){logo.src=ad.seasonImage;logo.style.cssText='aspect-ratio:1;object-fit:cover';} else if(ad.peakListing){logo.src='assets/peak-haydock.webp';logo.style.cssText='aspect-ratio:1;object-fit:cover';} else logo.src = ad.thumbnail;
+          } else if(ad.profileImage || ad.seasonImage){logo.src=ad.profileImage || ad.seasonImage;logo.style.cssText='aspect-ratio:1;object-fit:cover';} else if(ad.peakListing){logo.src='assets/peak-haydock.webp';logo.style.cssText='aspect-ratio:1;object-fit:cover';} else logo.src = ad.thumbnail;
           const info = el('div');
           info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
           if (ad.photo) info.append(el('small',ad.ongoing+(ad.remaining == null ? (ad.monthlyFrom ? ' from '+new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric'}) : '') : ' · '+ad.remaining+'% left')));
@@ -229,6 +243,7 @@
         if (/^assets\/[a-z0-9-]+\.webp$/.test(first.thumbnail) || yardImage(first.thumbnail)) {
           const logo = el('img');
           logo.src = first.thumbnail;
+          if(first.profileImage)logo.style.cssText='width:26%;aspect-ratio:auto;border-radius:4px;background:white;padding:4px';
           logo.alt = '';
           summary.append(logo);
         }
@@ -238,7 +253,8 @@
         const count = horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
         if(first.brandImage) info.append(wcrLogo());
         info.append(el('span', first.operator, 'sh-group-name'), el('span', count));
-        if(first.seasonImage) info.append(el('span','Seasonal club shares from £'+Math.min(...prices)));
+        if(first.profileImage) info.append(el('span','Leases from £34 per month'));
+        else if(first.seasonImage) info.append(el('span','Seasonal club shares from £'+Math.min(...prices)));
         else if(first.peakListing) info.append(el('span',first.priceLabel));
         else if (prices.every(Number.isFinite)) {
           info.append(el('span', 'Shares from £' + Math.min(...prices).toLocaleString('en-GB') + ' upfront'));
