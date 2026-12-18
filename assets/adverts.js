@@ -106,33 +106,75 @@
       }
       const alphabet = new Intl.Collator('en-GB', {sensitivity: 'base', numeric: true});
       const sortName = ad => ad.horse.trim().replace(/^the\s+/i, '');
+      function previewCard(ad) {
+        if (/^assets\/[a-z0-9-]+\.webp$/.test(ad.thumbnail)) {
+          const preview = el('article', undefined, 'sh-card');
+          const link = el('a', undefined, 'sh-preview');
+          link.href = '/shares/' + ad.slug;
+          const logo = el('img');
+          logo.alt = '';
+          if (ad.photo) {
+            horsePhoto(logo,ad);
+            logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
+          } else logo.src = ad.thumbnail;
+          const info = el('div');
+          info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
+          if (ad.photo) info.append(el('small',ad.ongoing+' · '+ad.remaining+'% left'));
+          link.append(logo, info, el('span', 'View full listing →', 'sh-btn'));
+          preview.append(link);
+          return preview;
+        }
+        const article = card(ad);
+        article.querySelector('h2').replaceWith(el('h3', ad.horse));
+        return article;
+      }
+
+      function syndicatePanel(horses) {
+        const group = el('details', undefined, 'sh-syndicate');
+        const summary = el('summary');
+        const first = horses[0];
+        if (/^assets\/[a-z0-9-]+\.webp$/.test(first.thumbnail)) {
+          const logo = el('img');
+          logo.src = first.thumbnail;
+          logo.alt = '';
+          summary.append(logo);
+        }
+        const info = el('span', undefined, 'sh-group-info');
+        const prices = horses.map(ad => /^£[\d,]+(?:\.\d{1,2})?$/.test(ad.upfront.trim())
+          ? Number(ad.upfront.replace(/[£,]/g, '')) : NaN);
+        const count = horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
+        info.append(el('span', first.operator, 'sh-group-name'), el('span', count));
+        if (prices.every(Number.isFinite)) {
+          info.append(el('span', 'Shares from £' + Math.min(...prices).toLocaleString('en-GB') + ' upfront'));
+        }
+        const toggle = el('span', 'Click to view available horses', 'sh-group-action');
+        group.addEventListener('toggle', () => {
+          toggle.textContent = group.open ? 'Hide horses' : 'Click to view available horses';
+        });
+        info.append(toggle);
+        summary.append(info);
+        group.append(summary, ...horses.map(previewCard));
+        return group;
+      }
+
+      const operatorName = name => name.trim().replace(/^the\s+/i, '');
       for (const section of sections) {
         const ads = groups.get(section.id);
         ads.sort((a, b) => alphabet.compare(sortName(a), sortName(b)) || a.slug.localeCompare(b.slug));
         const list = section.querySelector('.sh-list');
-        list.replaceChildren(...ads.map(ad => {
-          if (/^assets\/[a-z0-9-]+\.webp$/.test(ad.thumbnail)) {
-            const preview = el('article', undefined, 'sh-card');
-            const link = el('a', undefined, 'sh-preview');
-            link.href = '/shares/' + ad.slug;
-            const logo = el('img');
-            logo.alt = '';
-            if (ad.photo) {
-              horsePhoto(logo,ad);
-              logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
-            } else logo.src = ad.thumbnail;
-            const info = el('div');
-            info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
-            if (ad.photo) info.append(el('small',ad.ongoing+' · '+ad.remaining+'% left'));
-            link.append(logo, info, el('span', 'View full listing →', 'sh-btn'));
-            if (ad.photo) preview.append(el('div', ad.operator, 'nw-kicker'));
-            preview.append(link);
-            return preview;
+        if (section.id === 'racing-clubs') {
+          list.replaceChildren(...ads.map(previewCard));
+        } else {
+          const syndicates = new Map();
+          for (const ad of ads) {
+            const key = ad.operator.trim().toLowerCase();
+            if (!syndicates.has(key)) syndicates.set(key, []);
+            syndicates.get(key).push(ad);
           }
-          const article = card(ad);
-          article.querySelector('h2').replaceWith(el('h3', ad.horse));
-          return article;
-        }));
+          const ordered = [...syndicates.values()].sort((a,b) =>
+            alphabet.compare(operatorName(a[0].operator), operatorName(b[0].operator)));
+          list.replaceChildren(...ordered.map(syndicatePanel));
+        }
         if (!ads.length) list.append(el('p', 'No current adverts', 'sh-note'));
       }
     })
