@@ -252,6 +252,60 @@
       "credit": "Bryan Smart Racing",
       "start": "2026-12-18",
       "end": "2027-01-16"
+    },
+    {
+      "operator": "Wise Choice Racing",
+      "trainer": "Dan Horsford",
+      "start": "2026-12-18",
+      "end": "2027-01-16",
+      "detailPage": true,
+      "slug": "wise-choice-racing-mini-marj",
+      "category": "flat",
+      "horse": "Mini Marj",
+      "arrangement": "1%, 2.5% or 5% permanent ownership",
+      "upfront": "£350",
+      "priceLabel": "From £350 + £45/month",
+      "ongoing": "1%: £350 upfront + £45/month; 2.5%: £875 upfront + £100/month; 5%: £1,750 upfront + £200/month.",
+      "description": "A 2024 bay filly by Ulysses out of Degree (Dubawi), eligible for GBB Plus. The syndicate advertises 60% remaining. She is bred to progress over further distances.",
+      "url": "https://wisechoiceracing.co.uk/our-horses"
+    },
+    {
+      "operator": "Wise Choice Racing",
+      "trainer": "Dan Horsford",
+      "start": "2026-12-18",
+      "end": "2027-01-16",
+      "detailPage": true,
+      "slug": "wise-choice-racing-mohaather-x-tattenhams",
+      "category": "flat",
+      "horse": "Mohaather × Tattenhams",
+      "arrangement": "2.5% share for a fixed 12-month term",
+      "upfront": "£1,450",
+      "priceLabel": "£1,450 for 2.5%",
+      "ongoing": "No additional monthly fees. All purchase, training and racing costs for the term are included; instalments may be arranged on request.",
+      "description": "A 2025 bay filly, fully GBB eligible, being prepared for her juvenile season. The plan is to sell her at the October 2027 horses-in-training sale, with members receiving their portion of proceeds and any prize money or bonuses. The operator advertises 30 shares, with members invited to suggest names.",
+      "url": "https://wisechoiceracing.co.uk/our-horses"
+    },
+    {
+      "operator": "Wise Choice Racing",
+      "trainer": "Dan Horsford",
+      "start": "2026-12-18",
+      "end": "2027-01-16",
+      "detailPage": true,
+      "slug": "wise-choice-racing-club",
+      "category": "racing-clubs",
+      "horse": "Wise Choice Racing Club",
+      "arrangement": "12-month membership",
+      "upfront": "£99",
+      "priceLabel": "£99 per year",
+      "ongoing": "One annual fee; no equity ownership or entitlement to winnings or sale proceeds.",
+      "description": "Follow the stable's runners through a year of membership without buying a share in a horse.",
+      "benefits": [
+        "Welcome pack with branded merchandise",
+        "Email and WhatsApp news",
+        "A visit to the training yard",
+        "One complimentary racecourse admission"
+      ],
+      "url": "https://wisechoiceracing.co.uk/racing-club"
     }
   ]
 }

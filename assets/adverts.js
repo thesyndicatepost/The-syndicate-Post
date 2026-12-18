@@ -121,6 +121,17 @@
       const alphabet = new Intl.Collator('en-GB', {sensitivity: 'base', numeric: true});
       const sortName = ad => ad.horse.trim().replace(/^the\s+/i, '');
       function previewCard(ad) {
+        if (ad.detailPage && !ad.thumbnail) {
+          const preview = el('article', undefined, 'sh-card');
+          const link = el('a', undefined, 'sh-preview');
+          link.style.gridTemplateColumns = '1fr';
+          link.href = '/shares/' + ad.slug;
+          const info = el('div');
+          info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.priceLabel || ad.upfront));
+          link.append(info, el('span', 'View full listing →', 'sh-btn'));
+          preview.append(link);
+          return preview;
+        }
         if (/^assets\/[a-z0-9-]+\.webp$/.test(ad.thumbnail) || yardImage(ad.thumbnail)) {
           const preview = el('article', undefined, 'sh-card');
           const link = el('a', undefined, 'sh-preview');
