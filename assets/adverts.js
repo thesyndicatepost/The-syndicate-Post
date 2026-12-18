@@ -71,19 +71,25 @@
     img.style.cssText='width:100%;max-width:180px;height:auto;aspect-ratio:auto;border-radius:0;display:block;margin-bottom:12px';
     return img;
   }
-  function wcrCard(ad) {
+  function galleryCard(ad) {
     const c=el('article',undefined,'sh-card');
     const media=el('aside',undefined,'poster');
     for(const [id,caption] of ad.gallery){
       const img=el('img');
-      img.src='assets/wcr-'+id+'.jpg'; img.alt=caption;
+      img.src=ad.peakListing ? 'assets/peak-'+id+'.webp' : 'assets/wcr-'+id+'.jpg'; img.alt=caption;
       img.style.cssText='width:100%;height:auto;display:block;max-height:480px;object-fit:contain;background:#151515';
+      if(ad.peakListing) img.style.cssText='display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 47%';
       const link=el('a'); link.href=img.src; link.target='_blank'; link.rel='noopener noreferrer';
-      link.append(img); media.append(link,el('p',caption+' · Wise Choice Racing','sh-note'));
+      link.append(img); media.append(link,el('p',caption+' · '+ad.operator,'sh-note'));
     }
     if (ad.gallery.length) c.append(media);
-    c.append(wcrLogo(),el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
-    if(ad.options){
+    const badge=ad.peakListing ? el('img') : wcrLogo();
+    if(ad.peakListing){badge.src=ad.thumbnail;badge.alt=ad.operator;badge.style.cssText='width:86px;border-radius:50%';}
+    c.append(badge,el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
+    if(ad.peakListing){
+      c.append(el('strong',ad.priceLabel),el('p',ad.ongoing),el('strong','Winter and spring plans'),el('p',ad.plan),el('strong','What members receive'));
+      const list=el('ul');for(const entry of ad.benefits)list.append(el('li',entry));c.append(list);
+    }else if(ad.options){
       c.append(el('strong',ad.arrangement));
       const table=el('table'); table.style.cssText='width:100%;border-collapse:collapse;margin:12px 0 20px;text-align:left';
       for(const [i,row] of [['Share','Upfront','Monthly'],...ad.options].entries()){
@@ -97,7 +103,7 @@
       c.append(el('strong',ad.upfront+' · '+ad.arrangement),el('p',ad.ongoing));
       const ul=el('ul');ul.style.paddingLeft='18px';for(const item of ad.benefits)ul.append(el('li',item));c.append(ul);
     }
-    const go=el('a',ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗','sh-btn');
+    const go=el('a',ad.peakListing?'Contact Peak Racing ↗':ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗','sh-btn');
     go.href=ad.url;go.target='_blank';go.rel='noopener noreferrer';
     const email=el('a',ad.email);email.style.overflowWrap='anywhere';email.href='mailto:'+ad.email+'?subject='+encodeURIComponent(ad.horse+' enquiry');
     const actions=el('div',undefined,'sh-actions');actions.append(go,email);
@@ -122,7 +128,7 @@
           detail.textContent = 'This listing is no longer available.';
           return;
         }
-        const article = ad.brandImage && ad.gallery ? wcrCard(ad) : ad.photo ? horseCard(ad) : card(ad);
+        const article = ad.gallery && (ad.brandImage || ad.peakListing) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
         article.querySelector('h2').replaceWith(el('h1', ad.horse));
         const poster = article.querySelector('img')?.parentElement;
         if (!ad.gallery && poster?.tagName === 'A') {
@@ -187,7 +193,7 @@
           if (ad.photo) {
             horsePhoto(logo,ad);
             logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
-          } else logo.src = ad.thumbnail;
+          } else if(ad.peakListing){logo.src='assets/peak-haydock.webp';logo.style.cssText='aspect-ratio:1;object-fit:cover';} else logo.src = ad.thumbnail;
           const info = el('div');
           info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
           if (ad.photo) info.append(el('small',ad.ongoing+(ad.remaining == null ? (ad.monthlyFrom ? ' from '+new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric'}) : '') : ' · '+ad.remaining+'% left')));
@@ -216,7 +222,8 @@
         const count = horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
         if(first.brandImage) info.append(wcrLogo());
         info.append(el('span', first.operator, 'sh-group-name'), el('span', count));
-        if (prices.every(Number.isFinite)) {
+        if(first.peakListing) info.append(el('span',first.priceLabel));
+        else if (prices.every(Number.isFinite)) {
           info.append(el('span', 'Shares from £' + Math.min(...prices).toLocaleString('en-GB') + ' upfront'));
         }
         const toggle = el('span', 'Click to view available horses', 'sh-group-action');

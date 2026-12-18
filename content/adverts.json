@@ -367,6 +367,40 @@
       "email": "hello@wisechoiceracing.co.uk",
       "brandImage": "assets/wcr-logo.jpg",
       "gallery": []
+    },
+    {
+      "slug": "peak-racing-some-good-men-gone",
+      "category": "national-hunt",
+      "operator": "Peak Racing",
+      "horse": "Some Good Men Gone (FR)",
+      "trainer": "Jessica Bedi",
+      "thumbnail": "assets/peak-logo.webp",
+      "peakListing": true,
+      "gallery": [
+        [
+          "haydock",
+          "Some Good Men Gone at Haydock Park"
+        ],
+        [
+          "paddock",
+          "Some Good Men Gone in the parade ring"
+        ]
+      ],
+      "priceLabel": "£21 per 1% · Larger shares available",
+      "arrangement": "Shares from 1%",
+      "upfront": "Confirm with Peak Racing",
+      "ongoing": "Ask Peak Racing how often the £21 is payable, whether there is a joining fee and which costs the share covers. Confirm the lease terms before joining.",
+      "description": "Some Good Men Gone is a French-bred bay gelding by Almanzor out of Imperatrice, a daughter of Kitten’s Joy. On the Flat in Ireland, he finished second of 16 at Naas in August 2025, beaten two and three-quarter lengths by Ob La Di.",
+      "plan": "Since joining Jessica Bedi, he has made two starts over hurdles at Wetherby and a third at Haydock Park in December. Peak Racing plans to target handicaps through the winter and spring.",
+      "benefits": [
+        "Regular updates in the owners’ WhatsApp group",
+        "Several yard visits during the year to see him in training",
+        "The chance to follow his preparation and cheer him on at the races"
+      ],
+      "email": "peakracing01@gmail.com",
+      "url": "https://www.peak-racing.co.uk/contact",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
     }
   ]
 }
