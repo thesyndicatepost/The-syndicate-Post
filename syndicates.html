@@ -6,6 +6,8 @@
 .sd-offers ul{margin:0;padding:0;list-style:none}
 .sd-offers li+li{border-top:1px solid var(--line)}
 .sd-offers a{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;text-decoration:none;font-weight:600}
+.sd-horse-label{display:flex;flex-wrap:wrap;align-items:baseline;gap:1px 8px;min-width:0;overflow-wrap:anywhere}
+.sd-horse-trainer{color:var(--muted,#c3c3c3);font-size:.88em;font-weight:400}
 .sd-offers a:hover{text-decoration:underline}
 .sd-offers a:after{content:'↗';flex:none}
 </style></head><body><header><div class="nw-header"><div class="nw-wrap"><a href="index.html"><img src="assets/tsp-logo.webp" width="224" height="224" alt="The Syndicate Post"></a><nav class="nw-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="news.html">News &amp; features</a><a href="syndicates.html" aria-current="page">Syndicates</a><a href="shares.html">Shares available</a><a href="winners.html">Winning Connections</a><a href="ownership-guides.html">Ownership Guides</a><a href="advertise.html">Advertise</a><a href="newsletter.html">Newsletter</a></nav><div class="tsp-social tsp-social--header" role="group" aria-label="Follow The Syndicate Post"><a href="https://www.facebook.com/share/19CLEv2ge3/" target="_blank" rel="noopener noreferrer" aria-label="Follow The Syndicate Post on Facebook (opens in a new tab)" title="Facebook"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 8h3V4h-3c-3.2 0-5 1.9-5 5v3H6v4h3v8h4v-8h3l1-4h-4V9c0-.7.3-1 1-1Z" transform="translate(1 -2)"/></svg></a><a href="https://www.instagram.com/thesyndicatepostuk/" target="_blank" rel="noopener noreferrer" aria-label="Follow The Syndicate Post on Instagram (opens in a new tab)" title="Instagram"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.15" fill="currentColor"/></svg></a><a href="https://x.com/sydicatepostuk" target="_blank" rel="noopener noreferrer" aria-label="Follow The Syndicate Post on X (opens in a new tab)" title="X"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.5L5.5 22H2.3l7.2-8.3L1.8 2h6.5l4.5 6.9L18.9 2ZM17.8 20h1.7L7.4 3.9H5.5L17.8 20Z"/></svg></a></div></div></div></header>
@@ -225,6 +227,11 @@
       const list = el('ul');
       for (const ad of offers) {
         const item = el('li'), link = el('a',ad.horse);
+        if (panel.dataset.operator === 'URSA Major Racing' && ad.category !== 'racing-clubs' && ad.trainer) {
+          const label = el('span', undefined, 'sd-horse-label');
+          label.append(el('span', ad.horse), el('span', '(' + ad.trainer + ')', 'sd-horse-trainer'));
+          link.replaceChildren(label);
+        }
         link.href = '/shares/' + ad.slug;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
