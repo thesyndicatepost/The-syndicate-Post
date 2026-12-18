@@ -61,9 +61,11 @@
         seen.add(ad.slug);
         groups.get(key).push(ad);
       }
+      const alphabet = new Intl.Collator('en-GB', {sensitivity: 'base', numeric: true});
+      const sortName = ad => ad.horse.trim().replace(/^the\s+/i, '');
       for (const section of sections) {
         const ads = groups.get(section.id);
-        ads.sort((a,b) => Number(!!b.featured) - Number(!!a.featured) || b.start.localeCompare(a.start));
+        ads.sort((a, b) => alphabet.compare(sortName(a), sortName(b)) || a.slug.localeCompare(b.slug));
         const list = section.querySelector('.sh-list');
         list.replaceChildren(...ads.map(ad => {
           if (/^assets\/[a-z0-9-]+\.webp$/.test(ad.thumbnail)) {
