@@ -366,16 +366,7 @@
       "url": "https://wisechoiceracing.co.uk/racing-club",
       "email": "hello@wisechoiceracing.co.uk",
       "brandImage": "assets/wcr-logo.jpg",
-      "gallery": [
-        [
-          "club",
-          "Wise Choice Racing mug and colours pin"
-        ],
-        [
-          "silks",
-          "Wise Choice Racing colours"
-        ]
-      ]
+      "gallery": []
     }
   ]
 }

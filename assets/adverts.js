@@ -81,7 +81,8 @@
       const link=el('a'); link.href=img.src; link.target='_blank'; link.rel='noopener noreferrer';
       link.append(img); media.append(link,el('p',caption+' · Wise Choice Racing','sh-note'));
     }
-    c.append(media,wcrLogo(),el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
+    if (ad.gallery.length) c.append(media);
+    c.append(wcrLogo(),el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
     if(ad.options){
       c.append(el('strong',ad.arrangement));
       const table=el('table'); table.style.cssText='width:100%;border-collapse:collapse;margin:12px 0 20px;text-align:left';
