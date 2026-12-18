@@ -8,6 +8,49 @@
   }).formatToParts(new Date());
   const date = ['year', 'month', 'day'].map(key => today.find(p => p.type === key).value).join('-');
 
+  function horsePhoto(img, ad) {
+    img.addEventListener('error', () => { img.src = ad.thumbnail; }, {once:true});
+    img.referrerPolicy = 'no-referrer';
+    img.src = ad.photo.startsWith('https://images.squarespace-cdn.com/content/v1/67bdbbe31238397fcefdbc4f/') ? ad.photo : ad.thumbnail;
+  }
+  function horseCard(ad) {
+    const article = el('article', undefined, 'sh-card');
+    const image = el('img');
+    image.alt = ad.horse;
+    image.style.width = '100%';
+    horsePhoto(image, ad);
+    const profile = el('a');
+    profile.href = ad.url;
+    profile.target = '_blank';
+    profile.rel = 'noopener noreferrer';
+    profile.append(image);
+    const badge = el('img');
+    badge.src = ad.thumbnail;
+    badge.alt = '';
+    badge.style.cssText = 'width:44px;vertical-align:middle;margin-right:10px';
+    const brand = el('div', 'Advertisement · ' + ad.operator, 'nw-kicker');
+    brand.prepend(badge);
+    const age = Number(date.slice(0,4)) - ad.foaled;
+    const terms = ad.monthlyFrom ? ' from ' + new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'long'}) : ' · Confirm the first payment date with Craig';
+    article.append(profile, el('p','Photo · '+ad.operator,'sh-note'), brand, el('h2', ad.horse),
+      el('p','Trained by '+ad.trainer), el('p', ad.sex+' · Age '+age+' · Foaled '+ad.foaled+' · '+ad.pedigree),
+      el('p',ad.description),el('strong',ad.arrangement+' · '+ad.remaining+'% remaining'),
+      el('p',ad.upfront+' upfront · '+ad.ongoing+terms),el('p','Larger shares available on request.','sh-note'));
+    const actions = el('div',undefined,'sh-actions');
+    actions.style.marginBottom='18px';
+    const email=el('a','Enquire with Craig Talbot','sh-btn');
+    email.href='mailto:craig-talbot1@hotmail.co.uk?subject='+encodeURIComponent('Share enquiry – '+ad.horse);
+    const phone=el('a','07703 724132');
+    phone.href='tel:+447703724132';
+    const official=el('a','Official horse profile ↗');
+    official.href=ad.url;
+    official.target='_blank';
+    official.rel='noopener noreferrer';
+    actions.append(email,phone,official);
+    article.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));
+    return article;
+  }
+
   fetch('content/adverts.json', {cache: 'no-cache'})
     .then(response => {
       if (!response.ok) throw Error();
@@ -22,11 +65,11 @@
       });
       if (detail) {
         const ad = adverts.find(item => valid(item) && item.slug === detail.dataset.slug);
-        if (!ad || ad.end < date || ad.start > date) {
+        if (!ad || ad.unavailable || ad.remaining === 0 || ad.end < date || ad.start > date) {
           detail.textContent = 'This listing is no longer available.';
           return;
         }
-        const article = card(ad);
+        const article = ad.photo ? horseCard(ad) : card(ad);
         article.querySelector('h2').replaceWith(el('h1', ad.horse));
         const poster = article.querySelector('img')?.parentElement;
         if (poster?.tagName === 'A') {
@@ -51,7 +94,7 @@
       const groups = new Map(Array.from(sections, section => [section.id, []]));
       const seen = new Set();
       for (const ad of adverts) {
-        if (!valid(ad) || ad.start > date || date > ad.end || seen.has(ad.slug)) continue;
+        if (!valid(ad) || ad.unavailable || ad.remaining === 0 || ad.start > date || date > ad.end || seen.has(ad.slug)) continue;
         // Set category to flat, national-hunt or racing-clubs in content/adverts.json.
         const key = String(ad.category || '').trim().toLowerCase().replace(/\s+/g, '-');
         if (!groups.has(key)) {
@@ -74,11 +117,15 @@
             link.href = '/shares/' + ad.slug;
             const logo = el('img');
             logo.alt = '';
-            logo.src = ad.thumbnail;
+            if (ad.photo) {
+              horsePhoto(logo,ad);
+              logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
+            } else logo.src = ad.thumbnail;
             const info = el('div');
-            info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.priceLabel || ad.upfront));
+            info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
+            if (ad.photo) info.append(el('small',ad.ongoing+' · '+ad.remaining+'% left'));
             link.append(logo, info, el('span', 'View full listing →', 'sh-btn'));
-            preview.append(el('div', 'Advertisement', 'nw-kicker'), link);
+            preview.append(el('div', ad.photo ? 'Advertisement · '+ad.operator : 'Advertisement', 'nw-kicker'), link);
             return preview;
           }
           const article = card(ad);
