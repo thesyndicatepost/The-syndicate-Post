@@ -28,7 +28,7 @@
     badge.src = ad.thumbnail;
     badge.alt = '';
     badge.style.cssText = 'width:44px;vertical-align:middle;margin-right:10px';
-    const brand = el('div', 'Advertisement · ' + ad.operator, 'nw-kicker');
+    const brand = el('div', ad.operator, 'nw-kicker');
     brand.prepend(badge);
     const age = Number(date.slice(0,4)) - ad.foaled;
     const terms = ad.monthlyFrom ? ' from ' + new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'long'}) : ' · Confirm the first payment date with Craig';
@@ -125,7 +125,8 @@
             info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
             if (ad.photo) info.append(el('small',ad.ongoing+' · '+ad.remaining+'% left'));
             link.append(logo, info, el('span', 'View full listing →', 'sh-btn'));
-            preview.append(el('div', ad.photo ? 'Advertisement · '+ad.operator : 'Advertisement', 'nw-kicker'), link);
+            if (ad.photo) preview.append(el('div', ad.operator, 'nw-kicker'));
+            preview.append(link);
             return preview;
           }
           const article = card(ad);
