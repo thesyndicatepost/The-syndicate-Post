@@ -1,4 +1,29 @@
 {
   "version": 1,
-  "adverts": []
+  "adverts": [
+    {
+      "category": "racing-clubs",
+      "slug": "pat-morris-racing-club-2027",
+      "horse": "The Pat Morris Racing Club 2027",
+      "operator": "Pat Morris Racing",
+      "trainer": "Patrick Morris",
+      "arrangement": "12 months from 1 January 2027",
+      "upfront": "£275",
+      "ongoing": "One-off annual fee for new members",
+      "description": "Cavalry Call, Tasever and Lady Delila all won in 2026. The club plans to add more horses in 2027.",
+      "benefits": [
+        "Regular WhatsApp updates",
+        "Yard visits by arrangement",
+        "Opportunities for owners’ and trainers’ badges",
+        "Lease share opportunities"
+      ],
+      "contact": "Conor Morris",
+      "phone": "07502 930306",
+      "url": "https://chat.whatsapp.com/KDBuMf5M0T2DWkyMVIetpn",
+      "image": "assets/pat-morris-racing-club-2027.webp",
+      "credit": "Pat Morris Racing",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
+    }
+  ]
 }
