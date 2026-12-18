@@ -849,6 +849,32 @@
       "phone": "07714 940076",
       "start": "2026-12-18",
       "end": "2027-01-16"
+    },
+    {
+      "slug": "five-star-racing-club-2027",
+      "horse": "Five Star Racing Club 2027",
+      "operator": "Five Star Racing Club",
+      "category": "racing-clubs",
+      "trainer": "Katie Scott (Arabica Queen)",
+      "thumbnail": "assets/five-star-racing-club.webp",
+      "priceLabel": "From £360 for 2027",
+      "upfront": "From £360",
+      "arrangement": "2027 Flat season",
+      "ongoing": "Pay in full or spread the same total over an initial payment and eight monthly instalments from March to October. The percentages below apply to prize money after raceday costs. No payout is guaranteed.",
+      "description": "After nine wins in its first season, including Naana’s Shadow’s Group 3 victory at ParisLongchamp, Five Star has a new filly to cheer on. Arabica Queen won at Newbury and Leicester at two and joins Katie Scott for 2027. Members will be first to hear about the two further horses expected around February.",
+      "benefits": [
+        "Bronze · £360 for 0.1% of prize money from each horse. Pay £200 initially, then £20 a month. Includes entry to the owners’ badge ballot.",
+        "Silver · £1,449 for 1% from each horse. Pay £689 initially, then £95 a month. Includes second priority for badges and ballot entry.",
+        "Single Horse · £2,499 for 5% from one chosen horse only. Pay £1,099 initially, then £175 a month. Priority badge access applies to that horse.",
+        "Inner Circle · £6,499 for 5% from each horse. Pay £2,899 initially, then £450 a month. Includes priority for badges and yard visits, plus a private event invitation.",
+        "Every tier includes updates, previews and replays for all three horses in the Members’ Lounge. Stable visits and raceday access depend on availability."
+      ],
+      "url": "https://fivestarracingclub.com/become-a-member/#join",
+      "email": "enquiries@fivestarracingclub.com",
+      "contact": "Jack",
+      "phone": "07376 263442",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
     }
   ]
 }
