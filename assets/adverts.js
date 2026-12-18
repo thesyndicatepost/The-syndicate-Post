@@ -8,10 +8,11 @@
   }).formatToParts(new Date());
   const date = ['year', 'month', 'day'].map(key => today.find(p => p.type === key).value).join('-');
 
+  const yardImage = value => typeof value === 'string' && value.startsWith('https://www.bryansmart-racing.com/wp-content/uploads/');
   function horsePhoto(img, ad) {
     img.addEventListener('error', () => { img.src = ad.thumbnail; }, {once:true});
     img.referrerPolicy = 'no-referrer';
-    img.src = ad.photo.startsWith('https://images.squarespace-cdn.com/content/v1/67bdbbe31238397fcefdbc4f/') ? ad.photo : ad.thumbnail;
+    img.src = yardImage(ad.photo) || ad.photo.startsWith('https://images.squarespace-cdn.com/content/v1/67bdbbe31238397fcefdbc4f/') ? ad.photo : ad.thumbnail;
   }
   function horseCard(ad) {
     const article = el('article', undefined, 'sh-card');
@@ -32,21 +33,34 @@
     brand.prepend(badge);
     const age = Number(date.slice(0,4)) - ad.foaled;
     const terms = ad.monthlyFrom ? ' from ' + new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'long'}) : ' · Confirm the first payment date with Craig';
-    article.append(profile, el('p','Photo · '+ad.operator,'sh-note'), brand, el('h2', ad.horse),
+    article.append(profile, el('p','Photo · '+(ad.credit || ad.operator),'sh-note'), brand, el('h2', ad.horse),
       el('p','Trained by '+ad.trainer), el('p', ad.sex+' · Age '+age+' · Foaled '+ad.foaled+' · '+ad.pedigree),
-      el('p',ad.description),el('strong',ad.arrangement+' · '+ad.remaining+'% remaining'),
+      el('p',ad.description));
+    if (ad.tiers) {
+      const money = n => '£' + n.toLocaleString('en-GB');
+      article.append(el('strong','Ownership options'), el('p','The upfront price covers purchase, transport, vet and farrier fees, insurance, breaking and training up to the start of March 2027.'));
+      for (const [share, cost, monthly] of ad.tiers) {
+        article.append(el('strong',share+'% · '+money(cost)+' upfront'),
+          el('p',money(monthly)+' a month for ten months or '+money(monthly*10)+' in full by 1 March 2027.'));
+      }
+      article.append(el('p','Training and racing fees cover March to December 2027. Each 5% share includes one owner’s badge. Ask the yard about availability and other share sizes.'));
+    } else article.append(el('strong',ad.arrangement+' · '+ad.remaining+'% remaining'),
       el('p',ad.upfront+' upfront · '+ad.ongoing+terms),el('p','Larger shares available on request.','sh-note'));
     const actions = el('div',undefined,'sh-actions');
     actions.style.marginBottom='18px';
-    const email=el('a','Enquire with Craig Talbot','sh-btn');
-    email.href='mailto:craig-talbot1@hotmail.co.uk?subject='+encodeURIComponent('Share enquiry – '+ad.horse);
-    const phone=el('a','07703 724132');
-    phone.href='tel:+447703724132';
+    const email=el('a','Enquire with '+(ad.email ? ad.trainer+' Racing' : 'Craig Talbot'),'sh-btn');
+    email.href='mailto:'+(ad.email || 'craig-talbot1@hotmail.co.uk')+'?subject='+encodeURIComponent('Share enquiry – '+ad.horse);
+    actions.append(email);
+    for (const [name,number] of ad.phones || [['','07703 724132']]) {
+      const phone=el('a',(name+' '+number).trim());
+      phone.href='tel:+44'+number.replace(/ /g,'').slice(1);
+      actions.append(phone);
+    }
     const official=el('a','Official horse profile ↗');
     official.href=ad.url;
     official.target='_blank';
     official.rel='noopener noreferrer';
-    actions.append(email,phone,official);
+    actions.append(official);
     article.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));
     return article;
   }
@@ -107,7 +121,7 @@
       const alphabet = new Intl.Collator('en-GB', {sensitivity: 'base', numeric: true});
       const sortName = ad => ad.horse.trim().replace(/^the\s+/i, '');
       function previewCard(ad) {
-        if (/^assets\/[a-z0-9-]+\.webp$/.test(ad.thumbnail)) {
+        if (/^assets\/[a-z0-9-]+\.webp$/.test(ad.thumbnail) || yardImage(ad.thumbnail)) {
           const preview = el('article', undefined, 'sh-card');
           const link = el('a', undefined, 'sh-preview');
           link.href = '/shares/' + ad.slug;
@@ -119,7 +133,7 @@
           } else logo.src = ad.thumbnail;
           const info = el('div');
           info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
-          if (ad.photo) info.append(el('small',ad.ongoing+' · '+ad.remaining+'% left'));
+          if (ad.photo) info.append(el('small',ad.ongoing+(ad.remaining == null ? (ad.monthlyFrom ? ' from '+new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric'}) : '') : ' · '+ad.remaining+'% left')));
           link.append(logo, info, el('span', 'View full listing →', 'sh-btn'));
           preview.append(link);
           return preview;
@@ -133,7 +147,7 @@
         const group = el('details', undefined, 'sh-syndicate');
         const summary = el('summary');
         const first = horses[0];
-        if (/^assets\/[a-z0-9-]+\.webp$/.test(first.thumbnail)) {
+        if (/^assets\/[a-z0-9-]+\.webp$/.test(first.thumbnail) || yardImage(first.thumbnail)) {
           const logo = el('img');
           logo.src = first.thumbnail;
           logo.alt = '';

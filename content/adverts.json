@@ -203,6 +203,55 @@
       "thumbnail": "assets/ursa-major-logo.webp",
       "start": "2026-12-18",
       "end": "2027-01-16"
+    },
+    {
+      "slug": "the-smart-set-soldiers-call-x-lady-marigold",
+      "category": "flat",
+      "operator": "The Smart Set",
+      "horse": "Soldier’s Call × Lady Marigold",
+      "trainer": "Bryan Smart",
+      "foaled": 2025,
+      "sex": "Chestnut filly",
+      "pedigree": "Soldier’s Call × Lady Marigold (Intense Focus)",
+      "description": "Bryan Smart picked this filly to succeed High Opinion in The Smart Set. Her sire won the Flying Childers at two and her dam also won a sprint as a juvenile. Smart expects her to start over five or six furlongs in 2027.",
+      "arrangement": "5% ownership share",
+      "upfront": "£600",
+      "ongoing": "£135 per month",
+      "monthlyFrom": "2027-03-01",
+      "tiers": [
+        [
+          5,
+          600,
+          135
+        ],
+        [
+          10,
+          1200,
+          270
+        ],
+        [
+          20,
+          2400,
+          540
+        ]
+      ],
+      "email": "office@bryansmart-racing.com",
+      "phones": [
+        [
+          "Beth",
+          "07979 383038"
+        ],
+        [
+          "Bryan",
+          "07748 634797"
+        ]
+      ],
+      "url": "https://www.bryansmart-racing.com/horse-in-training/soldiers-call-x-lady-marigold/",
+      "photo": "https://www.bryansmart-racing.com/wp-content/uploads/2026/11/IMG_1855.jpg",
+      "thumbnail": "https://www.bryansmart-racing.com/wp-content/uploads/2025/02/silks-smartset-w110-1-w110.png",
+      "credit": "Bryan Smart Racing",
+      "start": "2026-12-18",
+      "end": "2027-01-16"
     }
   ]
 }
