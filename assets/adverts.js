@@ -1,6 +1,7 @@
 (() => {
   const sections = document.querySelectorAll('.sh-categories section');
-  if (!sections.length) return;
+  const detail = document.getElementById('listing');
+  if (!sections.length && !detail) return;
   const {valid, card, el} = window.TSPAdverts;
   const today = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
@@ -13,6 +14,34 @@
       return response.json();
     })
     .then(({adverts}) => {
+      if (detail) {
+        const ad = adverts.find(item => valid(item) && item.slug === detail.dataset.slug);
+        if (!ad || ad.end < date || ad.start > date) {
+          detail.textContent = 'This listing is no longer available.';
+          return;
+        }
+        const article = card(ad);
+        article.querySelector('h2').replaceWith(el('h1', ad.horse));
+        const poster = article.querySelector('img')?.parentElement;
+        if (poster?.tagName === 'A') {
+          const figure = el('figure', undefined, 'poster');
+          const credit = poster.nextElementSibling;
+          figure.append(poster, credit);
+          article.prepend(figure);
+        }
+        const share = el('div', 'Share', 'share-links');
+        const link = encodeURIComponent(location.origin + '/shares/' + ad.slug);
+        for (const [label, prefix] of [['Facebook','https://www.facebook.com/sharer/sharer.php?u='],['X','https://twitter.com/intent/tweet?url='],['WhatsApp','https://wa.me/?text=']]) {
+          const button = el('a', label);
+          button.href = prefix + link;
+          button.target = '_blank';
+          button.rel = 'noopener noreferrer';
+          share.append(button);
+        }
+        article.append(share);
+        detail.replaceChildren(article);
+        return;
+      }
       const groups = new Map(Array.from(sections, section => [section.id, []]));
       const seen = new Set();
       for (const ad of adverts) {
@@ -31,6 +60,19 @@
         ads.sort((a,b) => Number(!!b.featured) - Number(!!a.featured) || b.start.localeCompare(a.start));
         const list = section.querySelector('.sh-list');
         list.replaceChildren(...ads.map(ad => {
+          if (/^assets\/[a-z0-9-]+\.webp$/.test(ad.thumbnail)) {
+            const preview = el('article', undefined, 'sh-card');
+            const link = el('a', undefined, 'sh-preview');
+            link.href = '/shares/' + ad.slug;
+            const logo = el('img');
+            logo.alt = '';
+            logo.src = ad.thumbnail;
+            const info = el('div');
+            info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.priceLabel || ad.upfront));
+            link.append(logo, info, el('span', 'View full listing →', 'sh-btn'));
+            preview.append(el('div', 'Advertisement', 'nw-kicker'), link);
+            return preview;
+          }
           const article = card(ad);
           article.querySelector('h2').replaceWith(el('h3', ad.horse));
           return article;
@@ -38,6 +80,9 @@
         if (!ads.length) list.append(el('p', 'No current adverts', 'sh-note'));
       }
     })
-    .catch(() => sections.forEach(section => section.querySelector('.sh-list')
-      .replaceChildren(el('p', 'Couldn’t load adverts. Please try again later.', 'sh-note'))));
+    .catch(() => {
+      if (detail) detail.textContent = 'Couldn’t load this listing. Please try again later.';
+      sections.forEach(section => section.querySelector('.sh-list')
+      .replaceChildren(el('p', 'Couldn’t load adverts. Please try again later.', 'sh-note')));
+    });
 })();

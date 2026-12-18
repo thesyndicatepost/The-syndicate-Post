@@ -23,7 +23,9 @@
       "image": "assets/pat-morris-racing-club-2027.webp",
       "credit": "Pat Morris Racing",
       "start": "2026-12-18",
-      "end": "2027-01-16"
+      "end": "2027-01-16",
+      "thumbnail": "assets/pat-morris-racing-logo.webp",
+      "priceLabel": "£275 per year"
     }
   ]
 }
