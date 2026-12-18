@@ -71,6 +71,22 @@
     img.style.cssText='width:100%;max-width:180px;height:auto;aspect-ratio:auto;border-radius:0;display:block;margin-bottom:12px';
     return img;
   }
+  function seasonalCard(ad) {
+    const c=el('article',undefined,'sh-card');
+    const image=el('img');image.src=ad.seasonImage;image.alt=ad.horse;image.style.width='100%';
+    const photo=el('a');photo.href=image.src;photo.target='_blank';photo.rel='noopener noreferrer';photo.append(image);
+    const fmt=s=>new Date(s+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'});
+    const season=(date>ad.seasonStart?'Season in progress · Ends '+fmt(ad.seasonEnd):fmt(ad.seasonStart)+' – '+fmt(ad.seasonEnd));
+    c.append(photo,el('p','Photo · Ownaracehorse','sh-note'),el('div',ad.operator,'nw-kicker'),el('h2',ad.horse),el('p','Trained by '+ad.trainer),el('p',ad.description),el('strong',ad.priceLabel),el('p',season),el('p',ad.ongoing),el('p','Each horse has its own racing club. One seasonal share qualifies for a proportion of any prize money. Members can follow updates, visit the yard and apply for raceday badges. Complimentary badges are limited.'));
+    const link=el('a','View '+ad.horse+' at Ownaracehorse ↗','sh-btn');link.href=ad.url;link.target='_blank';link.rel='noopener noreferrer';link.style.whiteSpace='normal';c.append(link);
+    if(ad.bundle){
+      const north=ad.bundle===2716;
+      const p=el('p',north?'The Northern Mix includes 0.30% each in Ebchester and Hoshiko and 0.25% in Beatrice. ':'The Southern Mix includes 0.25% each in Miss Pretty, Edge Of Desire and Hello Cotai. ');
+      p.style.marginTop='20px';
+      const deal=el('a',north?'Northern Mix · £550 ↗':'Southern Mix · £580 ↗');deal.href='https://www.ownaracehorse.co.uk/horseprofile.php?hid='+ad.bundle;deal.target='_blank';deal.rel='noopener noreferrer';p.append(deal);c.append(p);
+    }
+    c.append(el('p','Advert ends '+fmt(ad.end),'sh-note'));return c;
+  }
   function galleryCard(ad) {
     const c=el('article',undefined,'sh-card');
     const media=el('aside',undefined,'poster');
@@ -128,7 +144,7 @@
           detail.textContent = 'This listing is no longer available.';
           return;
         }
-        const article = ad.gallery && (ad.brandImage || ad.peakListing) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
+        const article = ad.seasonImage ? seasonalCard(ad) : ad.gallery && (ad.brandImage || ad.peakListing) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
         article.querySelector('h2').replaceWith(el('h1', ad.horse));
         const poster = article.querySelector('img')?.parentElement;
         if (!ad.gallery && poster?.tagName === 'A') {
@@ -193,7 +209,7 @@
           if (ad.photo) {
             horsePhoto(logo,ad);
             logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
-          } else if(ad.peakListing){logo.src='assets/peak-haydock.webp';logo.style.cssText='aspect-ratio:1;object-fit:cover';} else logo.src = ad.thumbnail;
+          } else if(ad.seasonImage){logo.src=ad.seasonImage;logo.style.cssText='aspect-ratio:1;object-fit:cover';} else if(ad.peakListing){logo.src='assets/peak-haydock.webp';logo.style.cssText='aspect-ratio:1;object-fit:cover';} else logo.src = ad.thumbnail;
           const info = el('div');
           info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
           if (ad.photo) info.append(el('small',ad.ongoing+(ad.remaining == null ? (ad.monthlyFrom ? ' from '+new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric'}) : '') : ' · '+ad.remaining+'% left')));
@@ -222,7 +238,8 @@
         const count = horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
         if(first.brandImage) info.append(wcrLogo());
         info.append(el('span', first.operator, 'sh-group-name'), el('span', count));
-        if(first.peakListing) info.append(el('span',first.priceLabel));
+        if(first.seasonImage) info.append(el('span','Seasonal club shares from £'+Math.min(...prices)));
+        else if(first.peakListing) info.append(el('span',first.priceLabel));
         else if (prices.every(Number.isFinite)) {
           info.append(el('span', 'Shares from £' + Math.min(...prices).toLocaleString('en-GB') + ' upfront'));
         }
