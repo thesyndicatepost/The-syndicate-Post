@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Development: HTML noindex directives remain active.
+Sitemap: https://thesyndicatepost.co.uk/sitemap.xml
