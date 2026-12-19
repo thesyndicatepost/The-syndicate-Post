@@ -2,6 +2,49 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-18-december-2026",
+      "title": "Jackie Hobbs lands Listed honours as Fehily syndicate enjoys another successful afternoon",
+      "category": "Winning Connections",
+      "date": "2026-12-19",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Jackie Hobbs provided the standout moment on a day that produced eight winners for shared ownership across four British racecourses.",
+      "body": [
+        {
+          "heading": "Friday’s syndicate winners · 18 December 2026",
+          "paragraphs": [
+            "11:35 Uttoxeter · Rainbow Tara · Paddy Brennan Racing Syndicate · Trainer: Dan Skelton · Jockey: Harry Skelton",
+            "12:35 Uttoxeter · Jackie Hobbs · Noel Fehily Racing Syndicate · Trainer: Harry Derham · Jockey: Paul O’Brien",
+            "13:58 Southwell · Felix Gem · HP Racing · Trainer: Eve Johnson Houghton · Jockey: Callum Hutchinson",
+            "14:20 Ascot · Dig Deep · The Dig Deep Syndicate · Trainer: Ben Pauling · Jockey: Ben Jones",
+            "14:55 Ascot · The Hardest Geezer · Gals And Geezers · Trainer: Philip Hobbs & Johnson White · Jockey: Jack Stenhouse",
+            "16:40 Southwell · Packetofbiscuits · A Pot To Pete In Syndicate · Trainer: John Mackie · Jockey: Tyler Heard",
+            "17:30 Newcastle · Generous Rascal · Quest Thoroughbreds · Trainer: Dylan Cunha · Jockey: Robert Havlin",
+            "19:30 Newcastle · Paddy’s Day · Ontoawinner 1 · Trainer: Nigel Tinkler · Jockey: Alex Jary"
+          ]
+        },
+        {
+          "heading": "Listed success at Uttoxeter",
+          "paragraphs": [
+            "Just 24 hours after Star Walking secured victory at Exeter under Jonathan Burke, the Noel Fehily Racing Syndicate were celebrating again as Jackie Hobbs landed the Listed Doncaster Mansion House Mares’ Hurdle at Uttoxeter.",
+            "Sporting first-time cheekpieces, the Harry Derham-trained six-year-old found plenty under Paul O’Brien after the final flight, pulling two and a half lengths clear of Molto Bene at odds of 15/2.",
+            "A switch to fences could now beckon for the mare, who earned valuable black type in the process.",
+            "There was also success for another former weighing room favourite, with Harry Skelton partnering Rainbow Tara to victory for brother Dan and the Paddy Brennan Racing Syndicate.",
+            "At Ascot, shared ownership enjoyed successive victories within 35 minutes. Ben Jones guided the Ben Pauling-trained Dig Deep to success for The Dig Deep Syndicate before seven-pound claimer Jack Stenhouse partnered The Hardest Geezer to victory for Philip Hobbs and Johnson White, representing Gals And Geezers.",
+            "At Southwell, Callum Hutchinson steered Felix Gem to success for Eve Johnson Houghton and HP Racing, while Tyler Heard delivered an 8/1 winner aboard the John Mackie-trained Packetofbiscuits for A Pot To Pete In Syndicate.",
+            "Meanwhile, Quest Thoroughbreds enjoyed a thrilling success at Newcastle, where Robert Havlin held off Mythical Phoenix by a head aboard Dylan Cunha’s Generous Rascal.",
+            "It was left to Alex Jary to complete a successful afternoon and evening for shared ownership, partnering the Nigel Tinkler-trained Paddy’s Day to a 15/2 victory for Ontoawinner."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-18-december-2026-jumps.webp",
+        "alt": "National Hunt winners on 18 December 2026. Racing silks for Rainbow Tara, Jackie Hobbs, Dig Deep and The Hardest Geezer.",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-18-december-2026"
+    },
+    {
       "slug": "winning-connections-17-december-2026",
       "title": "Homebred success for Opulence as British syndicates set sights on Dubai",
       "category": "Winning Connections",
