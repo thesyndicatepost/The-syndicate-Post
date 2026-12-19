@@ -41,7 +41,7 @@ def plan(before):
     changed = set(subprocess.check_output(
         ['git', 'diff', '--no-renames', '--name-only', before, 'HEAD'], text=True
     ).splitlines())
-    if KEY_FILE in changed:
+    if KEY_FILE in changed or '.github/workflows/indexnow.yml' in changed:
         return pages, set(), checks
     urls = {url for url, path in pages.items() if path in changed or url not in old}
     for name, prefix, sections in [
@@ -66,11 +66,13 @@ def plan(before):
 def live(pair):
     url, expected = pair
     try:
-        req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache'})
+        req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'User-Agent': 'TheSyndicatePost/1.0 (+https://thesyndicatepost.co.uk/)'})
         with urllib.request.urlopen(req, timeout=10) as response:
             if expected is None:
                 return response.url != url
             body = response.read()
+            if url.endswith('.txt') or url == ROOT:
+                print('Key' if url.endswith('.txt') else 'Homepage', response.status, len(body), 'redirect', response.url != url, flush=True)
             if response.url != url or response.status != 200:
                 return False
             if url.endswith('.txt'):
@@ -83,8 +85,12 @@ def live(pair):
             title = re.search(rb'<title>.*?</title>', expected, re.S)
             return bool(title and title[0] in body and url.encode() in body)
     except urllib.error.HTTPError as error:
+        if url.endswith('.txt') or url == ROOT:
+            print('Key' if url.endswith('.txt') else 'Homepage', error.code, error.headers.get('Server'), error.read(150).decode(errors='replace'), flush=True)
         return expected is None and error.code in (404, 410)
-    except (OSError, ValueError):
+    except (OSError, ValueError) as error:
+        if url.endswith('.txt') or url == ROOT:
+            print('Check failed:', type(error).__name__, str(error.reason if hasattr(error, 'reason') else error)[:90], flush=True)
         return False
 
 
@@ -101,8 +107,10 @@ def main():
         return
     pending = {ROOT + p: content for p, content in checks.items()}
     pending.update(dict.fromkeys(removed))
-    for delay in [15, 15, 25, 40, 60, 90, 90]:
+    for delay in [5, 10, 20, 30, 40]:
         time.sleep(delay)
+        if ROOT + KEY_FILE in pending and not live((ROOT + KEY_FILE, KEY.encode())):
+            continue
         with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
             ready = list(pool.map(live, pending.items()))
         pending = {url: pending[url] for url, ok in zip(pending, ready) if not ok}

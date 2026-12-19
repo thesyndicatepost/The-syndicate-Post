@@ -19,7 +19,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Check deployment and notify IndexNow
+      - name: Verify production and notify IndexNow
         env:
           BEFORE: ${{ github.event.before }}
         run: python3 .github/indexnow.py
