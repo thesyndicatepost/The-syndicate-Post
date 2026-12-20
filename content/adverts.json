@@ -1,5 +1,19 @@
 {
   "version": 1,
+  "profiles": {
+    "Dynasty Racing": "dynasty-racing",
+    "Emris Racing": "emris-racing",
+    "Five Star Racing Club": "five-star-racing-club",
+    "Ownaracehorse": "ownaracehorse",
+    "Pat Morris Racing": "pat-morris-racing-club",
+    "Peak Racing": "peak-racing",
+    "Richard Fahey Ebor Racing Club": "richard-fahey-ebor-racing-club",
+    "Robin Hood Racing": "robin-hood-racing",
+    "Ruth Carr Racing": "ruth-carr-racing-club",
+    "The Smart Set": "the-smart-set",
+    "URSA Major Racing": "ursa-major-racing",
+    "Wise Choice Racing": "wise-choice-racing"
+  },
   "adverts": [
     {
       "category": "racing-clubs",

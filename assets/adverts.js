@@ -1,7 +1,8 @@
 (() => {
   const sections = document.querySelectorAll('.sh-categories section');
   const detail = document.getElementById('listing');
-  if (!sections.length && !detail) return;
+  const profile = document.getElementById('profile-listings');
+  if (!sections.length && !detail && !profile) return;
   const {valid, card, el} = window.TSPAdverts;
   const today = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
@@ -162,26 +163,78 @@
     c.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));
     return c;
   }
+  function showProfileOffers(ads) {
+    const groups = [
+      ['flat','Flat'], ['national-hunt','National Hunt'], ['racing-clubs','Racing clubs']
+    ];
+    const fragment = document.createDocumentFragment();
+    for (const [type,title] of groups) {
+      const matches = ads.filter(ad => ad.operator === profile.dataset.operator && ad.category === type)
+        .sort((a,b) => (a.clubName || a.horse).localeCompare(b.clubName || b.horse,'en-GB'));
+      if (!matches.length) continue;
+      const list = el('div',undefined,'sp-offers');
+      for (const ad of matches) {
+        const link = el('a',undefined,'sp-offer');
+        link.href = '/shares/'+ad.slug;
+        const trainer = ad.trainer === 'To be confirmed' ? 'Trainer to be confirmed' : ad.trainer;
+        const label = ad.clubName ? ad.horse+' · '+trainer : trainer;
+        let price = ad.priceLabel || ad.upfront;
+        if (ad.offer && ad.category === 'racing-clubs') price = ad.upfront;
+        if (ad.photo) price = ad.arrangement+' · '+ad.upfront+' upfront · '+ad.ongoing;
+        if (ad.options && ad.localGallery) price += ' · '+ad.ongoing;
+        if (ad.actionLabel && !ad.clubName) price = ad.arrangement+' · '+price+(ad.christmasUntil ? '' : ' · '+ad.ongoing);
+        link.append(el('b',ad.clubName || ad.horse),el('small',label),el('span',price));
+        if (ad.offer && date <= ad.offer.until) link.append(el('small',ad.ongoing));
+        if (christmasActive(ad)) link.append(el('small','Christmas offer · Join for one month'));
+        list.append(link);
+      }
+      fragment.append(el('h3',title),list);
+    }
+    if (!fragment.childElementCount) fragment.append(el('p','There are no current listings for this operator.'));
+    profile.replaceChildren(fragment);
+  }
+
   fetch('content/adverts.json', {cache: 'no-cache'})
     .then(response => {
       if (!response.ok) throw Error();
       return response.json();
     })
-    .then(({adverts}) => {
+    .then(({adverts, profiles = {}}) => {
+      function profileLink(ad) {
+        const slug = profiles[ad.operator];
+        if (!slug || !/^[a-z0-9-]+$/.test(slug)) return null;
+        const link = el('a',ad.operator+' profile →','sh-profile');
+        link.href = '/syndicates/'+slug;
+        link.style.cssText = 'display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;padding:10px 0;font-size:15px;font-weight:650';
+        return link;
+      }
       adverts = adverts.map(ad => {
         const offer = ad?.offer;
         if (!offer || date > offer.until) return ad;
         const {priceLabel, upfront, ongoing, image} = offer;
         return {...ad, priceLabel, upfront, ongoing, image};
       });
+      const seen = new Set();
+      adverts = adverts.filter(ad => {
+        if (!valid(ad) || ad.unavailable || ad.remaining === 0 || ad.start > date || date > ad.end || seen.has(ad.slug)) return false;
+        seen.add(ad.slug);
+        return true;
+      });
+      if (profile) {
+        showProfileOffers(adverts);
+        return;
+      }
       if (detail) {
-        const ad = adverts.find(item => valid(item) && item.slug === detail.dataset.slug);
-        if (!ad || ad.unavailable || ad.remaining === 0 || ad.end < date || ad.start > date) {
+        const ad = adverts.find(item => item.slug === detail.dataset.slug);
+        if (!ad) {
           detail.textContent = 'This listing is no longer available.';
           return;
         }
         const article = ad.profileImage ? profileCard(ad) : ad.seasonImage ? seasonalCard(ad) : ad.gallery && (ad.brandImage || ad.peakListing || ad.localGallery) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
-        article.querySelector('h2').replaceWith(el('h1', ad.horse));
+        const title = el('h1',ad.horse);
+        article.querySelector('h2').replaceWith(title);
+        const operator = profileLink(ad);
+        if (operator) title.after(operator);
         const poster = article.querySelector('img')?.parentElement;
         if (!ad.gallery && poster?.tagName === 'A') {
           const figure = el('figure', undefined, 'poster');
@@ -203,16 +256,13 @@
         return;
       }
       const groups = new Map(Array.from(sections, section => [section.id, []]));
-      const seen = new Set();
       for (const ad of adverts) {
-        if (!valid(ad) || ad.unavailable || ad.remaining === 0 || ad.start > date || date > ad.end || seen.has(ad.slug)) continue;
         // Set category to flat, national-hunt or racing-clubs in content/adverts.json.
         const key = String(ad.category || '').trim().toLowerCase().replace(/\s+/g, '-');
         if (!groups.has(key)) {
           console.warn('Missing or invalid advert category', ad.slug);
           continue;
         }
-        seen.add(ad.slug);
         groups.get(key).push(ad);
       }
       const alphabet = new Intl.Collator('en-GB', {sensitivity: 'base', numeric: true});
@@ -320,7 +370,10 @@
         });
         info.append(toggle);
         summary.append(info);
-        group.append(summary, ...horses.map(previewCard));
+        group.append(summary);
+        const operator = profileLink(first);
+        if (operator) group.append(operator);
+        group.append(...horses.map(previewCard));
         return group;
       }
 
@@ -330,7 +383,12 @@
         ads.sort((a, b) => alphabet.compare(sortName(a), sortName(b)) || a.slug.localeCompare(b.slug));
         const list = section.querySelector('.sh-list');
         if (section.id === 'racing-clubs') {
-          list.replaceChildren(...ads.map(previewCard));
+          list.replaceChildren(...ads.map(ad => {
+            const item = previewCard(ad);
+            const operator = profileLink(ad);
+            if (operator) item.append(operator);
+            return item;
+          }));
         } else {
           const syndicates = new Map();
           for (const ad of ads) {
@@ -346,6 +404,7 @@
       }
     })
     .catch(() => {
+      if (profile) profile.prepend(el('p','Current listings could not be loaded. Please try again later.'));
       if (detail) detail.textContent = 'Couldn’t load this listing. Please try again later.';
       sections.forEach(section => section.querySelector('.sh-list')
       .replaceChildren(el('p', 'Couldn’t load adverts. Please try again later.', 'sh-note')));
