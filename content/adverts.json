@@ -7,6 +7,7 @@
     "Ownaracehorse": "ownaracehorse",
     "Pat Morris Racing": "pat-morris-racing-club",
     "Peak Racing": "peak-racing",
+    "Rebecca Menzies Racing Club": "rebecca-menzies-racing-club",
     "Richard Fahey Ebor Racing Club": "richard-fahey-ebor-racing-club",
     "Robin Hood Racing": "robin-hood-racing",
     "Ruth Carr Racing": "ruth-carr-racing-club",
@@ -1201,6 +1202,30 @@
       "actionLabel": "View at Dynasty Racing ↗",
       "christmasUntil": "2026-12-25",
       "clubName": "Castle Farm Racing Club"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "rebecca-menzies-racing-club",
+      "horse": "Rebecca Menzies Racing Club",
+      "operator": "Rebecca Menzies Racing Club",
+      "trainer": "Rebecca Menzies",
+      "thumbnail": "assets/rebecca-menzies-racing-club.webp",
+      "priceLabel": "£150 for 12 months",
+      "upfront": "£150",
+      "arrangement": "12 months of club membership",
+      "ongoing": "One payment covers the year, including training and veterinary costs. Membership gives no ownership stake in the horses or entitlement to prize money or sale proceeds.",
+      "description": "From six-time club winner One Of Our Own to the early days of a young jumps filly, a year with Rebecca Menzies gives members horses to follow on the Flat and over jumps.",
+      "benefits": [
+        "Follow One Of Our Own, Jolanta and a filly by Jack Hobbs out of Centasia. The club line-up can change during the year.",
+        "Visit Howe Hills Stables twice a year to meet the horses and team.",
+        "Receive a welcome pack and weekly emails with training news and race plans, plus photos and videos from the yard.",
+        "Enter the ballot for owners’ badges when a club horse runs. Places depend on availability.",
+        "Hear how each race unfolded from Rebecca, her team and the jockeys."
+      ],
+      "url": "https://rebeccamenziesracing.co.uk/racing-club",
+      "email": "racingadmin@rebeccamenziesracing.co.uk",
+      "start": "2026-12-20",
+      "end": "2027-01-18"
     }
   ]
 }
