@@ -101,6 +101,14 @@
     }
     c.append(el('p','Advert ends '+fmt(ad.end),'sh-note'));return c;
   }
+  function operatorLogo(ad, size) {
+    const img=el('img');
+    img.src=ad.operatorLogo;
+    img.alt=ad.operator;
+    img.style.cssText='display:block;width:'+size+';height:auto;aspect-ratio:1;object-fit:cover;object-position:left center;border-radius:6px;background:white';
+    return img;
+  }
+
   function galleryCard(ad) {
     const c=el('article',undefined,'sh-card');
     const media=el('aside',undefined,'poster');
@@ -113,7 +121,7 @@
       link.append(img); media.append(link,el('p',caption+' · '+ad.operator,'sh-note'));
     }
     if (ad.gallery.length) c.append(media);
-    const badge=ad.localGallery ? el('div',ad.operator,'nw-kicker') : ad.peakListing ? el('img') : wcrLogo();
+    const badge=ad.operatorLogo ? operatorLogo(ad,'109px') : ad.localGallery ? el('div',ad.operator,'nw-kicker') : ad.peakListing ? el('img') : wcrLogo();
     if(ad.peakListing){badge.src=ad.thumbnail;badge.alt=ad.operator;badge.style.cssText='width:86px;border-radius:50%';}
     c.append(badge,el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
     if(ad.peakListing){
@@ -250,7 +258,11 @@
         const group = el('details', undefined, 'sh-syndicate');
         const summary = el('summary');
         const first = horses[0];
-        if (/^assets\/[a-z0-9-]+\.webp$/.test(first.thumbnail) || yardImage(first.thumbnail)) {
+        if (first.operatorLogo) {
+          const logo=operatorLogo(first,'clamp(56px,22%,84px)');
+          logo.alt='';
+          summary.append(logo);
+        } else if (/^assets\/[a-z0-9-]+\.webp$/.test(first.thumbnail) || yardImage(first.thumbnail)) {
           const logo = el('img');
           logo.src = first.thumbnail;
           if(first.profileImage)logo.style.cssText='width:26%;aspect-ratio:auto;border-radius:4px;background:white;padding:4px';

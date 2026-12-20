@@ -884,6 +884,7 @@
       "trainer": "Joey Ramsden",
       "thumbnail": "assets/angel-of-heaven.webp",
       "localGallery": true,
+      "operatorLogo": "assets/robin-hood-racing-logo.png",
       "gallery": [
         [
           "angel-of-heaven",
@@ -923,6 +924,7 @@
       "trainer": "Joey Ramsden",
       "thumbnail": "assets/ravishing-beauty.webp",
       "localGallery": true,
+      "operatorLogo": "assets/robin-hood-racing-logo.png",
       "gallery": [
         [
           "ravishing-beauty",
