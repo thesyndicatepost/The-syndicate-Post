@@ -875,6 +875,93 @@
       "phone": "07376 263442",
       "start": "2026-12-18",
       "end": "2027-01-16"
+    },
+    {
+      "category": "flat",
+      "slug": "robin-hood-racing-angel-of-heaven",
+      "horse": "Angel Of Heaven",
+      "operator": "Robin Hood Racing",
+      "trainer": "Joey Ramsden",
+      "thumbnail": "assets/angel-of-heaven.webp",
+      "localGallery": true,
+      "gallery": [
+        [
+          "angel-of-heaven",
+          "Angel Of Heaven"
+        ],
+        [
+          "angel-of-heaven-side",
+          "Angel Of Heaven in profile"
+        ]
+      ],
+      "description": "By Harry Angel out of Heaven Sent, this filly is preparing for a return to the track in early January. Robin Hood Racing plans to target races in Nottinghamshire and Yorkshire throughout 2027, giving local owners the chance to follow her close to home.",
+      "arrangement": "Only two 5% shares remaining",
+      "upfront": "£450",
+      "ongoing": "£120 per month",
+      "priceLabel": "£450 per 5% share",
+      "options": [
+        [
+          "5%",
+          "£450",
+          "£120"
+        ]
+      ],
+      "details": [
+        "Monthly fees cover training, stabling, routine vet and farrier care, race entries, transport to the course and jockey fees.",
+        "Owners can watch the horses work at yard open mornings and follow their progress through WhatsApp updates and videos from the gallops."
+      ],
+      "url": "https://www.robinhoodracing.co.uk/benefits-fees/",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
+      "availability": "Only 2 shares remaining"
+    },
+    {
+      "category": "flat",
+      "slug": "robin-hood-racing-ravishing-beauty",
+      "horse": "Ravishing Beauty",
+      "operator": "Robin Hood Racing",
+      "trainer": "Joey Ramsden",
+      "thumbnail": "assets/ravishing-beauty.webp",
+      "localGallery": true,
+      "gallery": [
+        [
+          "ravishing-beauty",
+          "Ravishing Beauty"
+        ],
+        [
+          "ravishing-beauty-yard",
+          "Ravishing Beauty at the yard"
+        ]
+      ],
+      "description": "A powerful bay mare by Camelot out of Shaden, Ravishing Beauty already has three wins to her name. She’ll join Angel Of Heaven at Joey Ramsden’s yard near Newark for the 2027 campaign.",
+      "arrangement": "Shares available from 2.5%",
+      "upfront": "£150",
+      "ongoing": "From £60 per month",
+      "priceLabel": "From £150 for 2.5%",
+      "options": [
+        [
+          "2.5%",
+          "£150",
+          "£60"
+        ],
+        [
+          "5%",
+          "£300",
+          "£120"
+        ],
+        [
+          "10%",
+          "£600",
+          "£220"
+        ]
+      ],
+      "details": [
+        "Monthly fees cover training, stabling, routine vet and farrier care, race entries, transport to the course and jockey fees.",
+        "Owners can watch the horses work at yard open mornings and follow their progress through WhatsApp updates and videos from the gallops."
+      ],
+      "url": "https://www.robinhoodracing.co.uk/benefits-fees/",
+      "start": "2026-12-20",
+      "end": "2027-01-18"
     }
   ]
 }

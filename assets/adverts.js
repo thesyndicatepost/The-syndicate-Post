@@ -106,14 +106,14 @@
     const media=el('aside',undefined,'poster');
     for(const [id,caption] of ad.gallery){
       const img=el('img');
-      img.src=ad.peakListing ? 'assets/peak-'+id+'.webp' : 'assets/wcr-'+id+'.jpg'; img.alt=caption;
+      img.src=ad.localGallery ? 'assets/'+id+'.webp' : ad.peakListing ? 'assets/peak-'+id+'.webp' : 'assets/wcr-'+id+'.jpg'; img.alt=caption;
       img.style.cssText='width:100%;height:auto;display:block;max-height:480px;object-fit:contain;background:#151515';
       if(ad.peakListing) img.style.cssText='display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 47%';
       const link=el('a'); link.href=img.src; link.target='_blank'; link.rel='noopener noreferrer';
       link.append(img); media.append(link,el('p',caption+' · '+ad.operator,'sh-note'));
     }
     if (ad.gallery.length) c.append(media);
-    const badge=ad.peakListing ? el('img') : wcrLogo();
+    const badge=ad.localGallery ? el('div',ad.operator,'nw-kicker') : ad.peakListing ? el('img') : wcrLogo();
     if(ad.peakListing){badge.src=ad.thumbnail;badge.alt=ad.operator;badge.style.cssText='width:86px;border-radius:50%';}
     c.append(badge,el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
     if(ad.peakListing){
@@ -133,10 +133,10 @@
       c.append(el('strong',ad.upfront+' · '+ad.arrangement),el('p',ad.ongoing));
       const ul=el('ul');ul.style.paddingLeft='18px';for(const item of ad.benefits)ul.append(el('li',item));c.append(ul);
     }
-    const go=el('a',ad.peakListing?'Contact Peak Racing ↗':ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗','sh-btn');
+    const go=el('a',ad.peakListing?'Contact Peak Racing ↗':ad.localGallery?'View Robin Hood Racing fees ↗':ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗','sh-btn');
     go.href=ad.url;go.target='_blank';go.rel='noopener noreferrer';
     const email=el('a',ad.email);email.style.overflowWrap='anywhere';email.href='mailto:'+ad.email+'?subject='+encodeURIComponent(ad.horse+' enquiry');
-    const actions=el('div',undefined,'sh-actions');actions.append(go,email);
+    const actions=el('div',undefined,'sh-actions');actions.append(go);if(ad.email)actions.append(email);
     c.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));
     return c;
   }
@@ -158,7 +158,7 @@
           detail.textContent = 'This listing is no longer available.';
           return;
         }
-        const article = ad.profileImage ? profileCard(ad) : ad.seasonImage ? seasonalCard(ad) : ad.gallery && (ad.brandImage || ad.peakListing) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
+        const article = ad.profileImage ? profileCard(ad) : ad.seasonImage ? seasonalCard(ad) : ad.gallery && (ad.brandImage || ad.peakListing || ad.localGallery) ? galleryCard(ad) : ad.photo ? horseCard(ad) : card(ad);
         article.querySelector('h2').replaceWith(el('h1', ad.horse));
         const poster = article.querySelector('img')?.parentElement;
         if (!ad.gallery && poster?.tagName === 'A') {
@@ -227,7 +227,17 @@
           const info = el('div');
           info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
           if (ad.photo) info.append(el('small',ad.ongoing+(ad.remaining == null ? (ad.monthlyFrom ? ' from '+new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric'}) : '') : ' · '+ad.remaining+'% left')));
-          link.append(logo, info, el('span', 'View full listing →', 'sh-btn'));
+          if(ad.localGallery) info.append(el('small',ad.ongoing));
+          if(ad.availability){
+            const photo=el('span');
+            photo.style.cssText='position:relative;display:block';
+            const label=el('span',ad.availability);
+            label.style.cssText='position:absolute;inset:auto 0 0;background:#191915;color:#ffe19a;font:bold 12px/1.2 sans-serif;text-align:center;padding:4px 0;border-radius:0 0 5px 5px';
+            logo.style.display='block';
+            photo.append(logo,label);
+            link.append(photo);
+          }else link.append(logo);
+          link.append(info, el('span', 'View full listing →', 'sh-btn'));
           preview.append(link);
           return preview;
         }
