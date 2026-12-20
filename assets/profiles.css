@@ -45,7 +45,13 @@
 .sp-available{padding-top:22px;margin-top:26px;border-top:2px solid var(--gold)}
 .sp-available h3{font:700 13px/1.4 system-ui;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:24px 0 10px}
 .sp-offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.sp-offer{position:relative;background:var(--surface);padding:16px 38px 16px 18px;text-decoration:none;color:var(--ink);border-left:3px solid var(--button);display:flex;flex-direction:column;gap:4px;line-height:1.45}
+.sp-offer{position:relative;background:var(--surface);padding:14px 34px 14px 14px;text-decoration:none;color:var(--ink);border-left:3px solid var(--button);display:flex;align-items:center;gap:16px;line-height:1.45}
+.sp-offer-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+.sp-thumb{display:block;width:clamp(86px,10vw,120px);height:auto;aspect-ratio:6/5;flex:none;object-fit:cover;border-radius:4px}
+.sp-club-mark{object-fit:contain;background:white;padding:5px}
+@media(max-width:940px){.sp-offer{gap:12px;padding:12px}.sp-offer-copy b{margin-right:21px;text-wrap:balance}.sp-offer .sp-offer-copy span{font-size:14px;text-wrap:balance}.sp-offers .sp-offer:after{right:9px;top:11px}.sp-offer .sp-offer-copy b{font-size:21px}}
+@media(max-width:700px){.sp-thumb{width:clamp(80px,23vw,114px)}}
+@media(max-width:370px){.sp-thumb{width:72px}.sp-offer{padding:10px 10px 10px 9px;gap:10px}.sp-offer .sp-offer-copy b{font-size:19px}.sp-offer .sp-offer-copy span{font-size:14px}}
 .sp-offer:after{content:'→';position:absolute;right:14px;top:15px;color:var(--gold)}
 .sp-offer b{font:23px/1.18 var(--serif)}
 .sp-offer small{font-size:14px;color:var(--muted)}

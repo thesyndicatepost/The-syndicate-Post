@@ -163,6 +163,34 @@
     c.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));
     return c;
   }
+  function addListingPhoto(link, ad) {
+    const image = el('img');
+    image.alt = ''; // The adjacent listing already names the horse or club.
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.width = 288;
+    image.height = 240;
+    image.className = 'sp-thumb';
+    const src = ad.listingThumbnail || ad.profileImage || ad.seasonImage;
+    if (src) {
+      image.src = src;
+    } else if (ad.photo) {
+      horsePhoto(image, ad);
+    } else if (ad.gallery?.length) {
+      const id = ad.gallery[0][0];
+      image.src = ad.localGallery ? 'assets/'+id+'.webp' : ad.peakListing ? 'assets/peak-'+id+'.webp' : 'assets/wcr-'+id+'.jpg';
+    } else if (ad.category === 'racing-clubs' && (ad.thumbnail || ad.brandImage)) {
+      image.src = ad.thumbnail || ad.brandImage;
+      image.classList.add('sp-club-mark');
+    } else {
+      return;
+    }
+    image.addEventListener('error', () => {
+      if (image.naturalWidth === 0) image.remove();
+    }, {once:true});
+    link.prepend(image);
+  }
+
   function showProfileOffers(ads) {
     const groups = [
       ['flat','Flat'], ['national-hunt','National Hunt'], ['racing-clubs','Racing clubs']
@@ -186,6 +214,10 @@
         link.append(el('b',ad.clubName || ad.horse),el('small',label),el('span',price));
         if (ad.offer && date <= ad.offer.until) link.append(el('small',ad.ongoing));
         if (christmasActive(ad)) link.append(el('small','Christmas offer · Join for one month'));
+        const copy = el('div',undefined,'sp-offer-copy');
+        copy.append(...link.childNodes);
+        link.append(copy);
+        addListingPhoto(link,ad);
         list.append(link);
       }
       fragment.append(el('h3',title),list);

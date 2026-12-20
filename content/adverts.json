@@ -73,6 +73,7 @@
     },
     {
       "slug": "ursa-major-kodi-bear-x-musicora",
+      "listingThumbnail": "assets/horse-thumbs/ursa-major-kodi-bear-x-musicora.webp",
       "horse": "Kodi Bear × Musicora",
       "trainer": "Iain Jardine",
       "category": "flat",
@@ -94,6 +95,7 @@
     },
     {
       "slug": "ursa-major-mr-cool",
+      "listingThumbnail": "assets/horse-thumbs/ursa-major-mr-cool.webp",
       "horse": "Mr Cool",
       "trainer": "Katie Scott",
       "category": "flat",
@@ -115,6 +117,7 @@
     },
     {
       "slug": "ursa-major-nakamura",
+      "listingThumbnail": "assets/horse-thumbs/ursa-major-nakamura.webp",
       "horse": "Nakamura",
       "trainer": "Sam England",
       "category": "flat",
@@ -136,6 +139,7 @@
     },
     {
       "slug": "ursa-major-naval-command",
+      "listingThumbnail": "assets/horse-thumbs/ursa-major-naval-command.webp",
       "horse": "Naval Command",
       "trainer": "Rebecca Menzies",
       "category": "flat",
@@ -157,6 +161,7 @@
     },
     {
       "slug": "ursa-major-new-bay-x-misty-ayr",
+      "listingThumbnail": "assets/horse-thumbs/ursa-major-new-bay-x-misty-ayr.webp",
       "horse": "New Bay × Misty Ayr",
       "trainer": "Craig Lidster",
       "category": "flat",
@@ -178,6 +183,7 @@
     },
     {
       "slug": "ursa-major-supremacy-x-rome-imperial",
+      "listingThumbnail": "assets/horse-thumbs/ursa-major-supremacy-x-rome-imperial.webp",
       "horse": "Supremacy × Rome Imperial",
       "trainer": "Mick & David Easterby",
       "category": "flat",
@@ -199,6 +205,7 @@
     },
     {
       "slug": "ursa-major-tattie-bogle",
+      "listingThumbnail": "assets/horse-thumbs/ursa-major-tattie-bogle.webp",
       "horse": "Tattie Bogle",
       "trainer": "Michael Dods",
       "category": "flat",
@@ -220,6 +227,7 @@
     },
     {
       "slug": "the-smart-set-soldiers-call-x-lady-marigold",
+      "listingThumbnail": "assets/horse-thumbs/the-smart-set-soldiers-call-x-lady-marigold.webp",
       "category": "flat",
       "operator": "The Smart Set",
       "horse": "Soldier’s Call × Lady Marigold",
@@ -274,6 +282,7 @@
       "end": "2027-01-16",
       "detailPage": true,
       "slug": "wise-choice-racing-mini-marj",
+      "listingThumbnail": "assets/horse-thumbs/wise-choice-racing-mini-marj.webp",
       "category": "flat",
       "horse": "Mini Marj",
       "arrangement": "1%, 2.5% or 5% permanent ownership",
@@ -324,6 +333,7 @@
       "end": "2027-01-16",
       "detailPage": true,
       "slug": "wise-choice-racing-mohaather-x-tattenhams",
+      "listingThumbnail": "assets/horse-thumbs/wise-choice-racing-mohaather-x-tattenhams.webp",
       "category": "flat",
       "horse": "Mohaather × Tattenhams",
       "arrangement": "2.5% share for a fixed 12-month term",
@@ -384,6 +394,7 @@
     },
     {
       "slug": "peak-racing-some-good-men-gone",
+      "listingThumbnail": "assets/horse-thumbs/peak-racing-some-good-men-gone.webp",
       "category": "national-hunt",
       "operator": "Peak Racing",
       "horse": "Some Good Men Gone (FR)",
@@ -439,6 +450,7 @@
     },
     {
       "slug": "ownaracehorse-ebchester",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-ebchester.webp",
       "horse": "Ebchester",
       "trainer": "Susan Corbett",
       "operator": "Ownaracehorse",
@@ -459,6 +471,7 @@
     },
     {
       "slug": "ownaracehorse-cuillin-ridge",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-cuillin-ridge.webp",
       "horse": "Cuillin Ridge",
       "trainer": "Susan Corbett",
       "operator": "Ownaracehorse",
@@ -478,6 +491,7 @@
     },
     {
       "slug": "ownaracehorse-indefensible",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-indefensible.webp",
       "horse": "Indefensible",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -497,6 +511,7 @@
     },
     {
       "slug": "ownaracehorse-daisy-roots",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-daisy-roots.webp",
       "horse": "Daisy Roots",
       "trainer": "Jim Boyle",
       "operator": "Ownaracehorse",
@@ -516,6 +531,7 @@
     },
     {
       "slug": "ownaracehorse-keldeo",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-keldeo.webp",
       "horse": "Keldeo",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -535,6 +551,7 @@
     },
     {
       "slug": "ownaracehorse-ice-cold-alex",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-ice-cold-alex.webp",
       "horse": "Ice Cold Alex",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -554,6 +571,7 @@
     },
     {
       "slug": "ownaracehorse-hello-cotai",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-hello-cotai.webp",
       "horse": "Hello Cotai",
       "trainer": "Jim Boyle",
       "operator": "Ownaracehorse",
@@ -574,6 +592,7 @@
     },
     {
       "slug": "ownaracehorse-enemy-action",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-enemy-action.webp",
       "horse": "Enemy Action",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -593,6 +612,7 @@
     },
     {
       "slug": "ownaracehorse-christmas-fantasy",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-christmas-fantasy.webp",
       "horse": "Christmas Fantasy",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -612,6 +632,7 @@
     },
     {
       "slug": "ownaracehorse-lets-go-hugo-aw",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-lets-go-hugo-aw.webp",
       "horse": "Lets Go Hugo (AW)",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -631,6 +652,7 @@
     },
     {
       "slug": "ownaracehorse-miss-pretty",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-miss-pretty.webp",
       "horse": "Miss Pretty",
       "trainer": "Max Comley",
       "operator": "Ownaracehorse",
@@ -651,6 +673,7 @@
     },
     {
       "slug": "ownaracehorse-hoshiko",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-hoshiko.webp",
       "horse": "Hoshiko",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -671,6 +694,7 @@
     },
     {
       "slug": "ownaracehorse-yesitsme",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-yesitsme.webp",
       "horse": "Yesitsme",
       "trainer": "Max Comley",
       "operator": "Ownaracehorse",
@@ -690,6 +714,7 @@
     },
     {
       "slug": "ownaracehorse-doctor-mac",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-doctor-mac.webp",
       "horse": "Doctor Mac",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -709,6 +734,7 @@
     },
     {
       "slug": "ownaracehorse-beatrice",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-beatrice.webp",
       "horse": "Beatrice",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -729,6 +755,7 @@
     },
     {
       "slug": "ownaracehorse-edge-of-desire",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-edge-of-desire.webp",
       "horse": "Edge Of Desire",
       "trainer": "Max Comley",
       "operator": "Ownaracehorse",
@@ -749,6 +776,7 @@
     },
     {
       "slug": "ownaracehorse-max-of-stars",
+      "listingThumbnail": "assets/horse-thumbs/ownaracehorse-max-of-stars.webp",
       "horse": "Max Of Stars",
       "trainer": "Ollie Pears",
       "operator": "Ownaracehorse",
@@ -768,6 +796,7 @@
     },
     {
       "slug": "emris-racing-ellie",
+      "listingThumbnail": "assets/horse-thumbs/emris-racing-ellie.webp",
       "category": "national-hunt",
       "horse": "Just Passing Bye (Ellie)",
       "trainer": "Fergal O’Brien",
@@ -793,6 +822,7 @@
     },
     {
       "slug": "emris-racing-freya",
+      "listingThumbnail": "assets/horse-thumbs/emris-racing-freya.webp",
       "category": "national-hunt",
       "horse": "Silverhill Freya (Freya)",
       "trainer": "Tom Lacey",
@@ -816,6 +846,7 @@
     },
     {
       "slug": "emris-racing-maisie",
+      "listingThumbnail": "assets/horse-thumbs/emris-racing-maisie.webp",
       "category": "national-hunt",
       "horse": "Maisie (Blue Bresil × Magic Maze)",
       "trainer": "Nicky Henderson",
@@ -841,6 +872,7 @@
     },
     {
       "slug": "emris-racing-paul",
+      "listingThumbnail": "assets/horse-thumbs/emris-racing-paul.webp",
       "category": "national-hunt",
       "horse": "Paul (Logician × J’y Vole)",
       "trainer": "To be confirmed",
@@ -893,6 +925,7 @@
     {
       "category": "flat",
       "slug": "robin-hood-racing-angel-of-heaven",
+      "listingThumbnail": "assets/horse-thumbs/robin-hood-racing-angel-of-heaven.webp",
       "horse": "Angel Of Heaven",
       "operator": "Robin Hood Racing",
       "trainer": "Joey Ramsden",
@@ -933,6 +966,7 @@
     {
       "category": "flat",
       "slug": "robin-hood-racing-ravishing-beauty",
+      "listingThumbnail": "assets/horse-thumbs/robin-hood-racing-ravishing-beauty.webp",
       "horse": "Ravishing Beauty",
       "operator": "Robin Hood Racing",
       "trainer": "Joey Ramsden",
@@ -982,6 +1016,7 @@
     {
       "category": "flat",
       "slug": "dynasty-racing-champagne-swagger",
+      "listingThumbnail": "assets/horse-thumbs/dynasty-racing-champagne-swagger.webp",
       "horse": "Champagne Swagger",
       "operator": "Dynasty Racing",
       "trainer": "Oli Rix",
@@ -1012,6 +1047,7 @@
     {
       "category": "national-hunt",
       "slug": "dynasty-racing-mikindaguy",
+      "listingThumbnail": "assets/horse-thumbs/dynasty-racing-mikindaguy.webp",
       "horse": "Mikindaguy",
       "operator": "Dynasty Racing",
       "trainer": "Emma Lavelle",
@@ -1042,6 +1078,7 @@
     {
       "category": "national-hunt",
       "slug": "dynasty-racing-kayleigh",
+      "listingThumbnail": "assets/horse-thumbs/dynasty-racing-kayleigh.webp",
       "horse": "Kayleigh",
       "operator": "Dynasty Racing",
       "trainer": "Rob Stephens",
@@ -1071,6 +1108,7 @@
     {
       "category": "national-hunt",
       "slug": "dynasty-racing-lady-blackmore",
+      "listingThumbnail": "assets/horse-thumbs/dynasty-racing-lady-blackmore.webp",
       "horse": "Lady Blackmore",
       "operator": "Dynasty Racing",
       "trainer": "Alastair Ralph",
@@ -1101,6 +1139,7 @@
     {
       "category": "racing-clubs",
       "slug": "dynasty-racing-bongo-man",
+      "listingThumbnail": "assets/horse-thumbs/dynasty-racing-bongo-man.webp",
       "horse": "Bongo Man",
       "operator": "Dynasty Racing",
       "trainer": "Billy Aprahamian",
@@ -1133,6 +1172,7 @@
     {
       "category": "racing-clubs",
       "slug": "dynasty-racing-w-b-easy",
+      "listingThumbnail": "assets/horse-thumbs/dynasty-racing-w-b-easy.webp",
       "horse": "W B Easy",
       "operator": "Dynasty Racing",
       "trainer": "Rob Stephens",
