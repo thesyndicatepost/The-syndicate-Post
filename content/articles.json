@@ -2,6 +2,59 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-19-december-2026",
+      "title": "Boombox delivers Listed success for OLBG Racing as HP Racing celebrates weekend double",
+      "category": "Winning Connections",
+      "date": "2026-12-20",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Boombox provided OLBG Racing with a memorable afternoon at Haydock on Saturday, landing the Listed Abram Mares’ Novices’ Hurdle on a day that produced seven winners for shared ownership.",
+      "body": [
+        {
+          "heading": "Saturday’s syndicate winners · 19 December 2026",
+          "paragraphs": [
+            "11:50 Hereford · Stars Align · HP Racing · Trainer: Nicky Henderson · Jockey: Robbie Dunne",
+            "12:25 Hereford · Could Be You · RS Racing (Syndicates) · Trainer: Neil Mulholland · Jockey: Dylan Johnston",
+            "14:00 Haydock · Boombox · OLBG Racing · Trainer: Harry Derham · Jockey: Paul O’Brien",
+            "15:19 Wolverhampton · South Shore · The Legendary Moore Syndicate · Trainer: Robert Cowell · Jockey: Marco Ghiani",
+            "16:45 Newcastle · Fully Stocked · Pompey Ventures 11 · Trainer: Jennie Candlish · Jockey: Sean D Bowen",
+            "17:45 Newcastle · Chapman’s Peak · The Trip To Syndicate and Partners · Trainer: Ed Dunlop · Jockey: Rowan Scott",
+            "18:45 Newcastle · Lumenbourg · URSA Major Racing Ltd and Partner · Trainer: Katie Scott · Jockey: Rhys Elliott"
+          ]
+        },
+        {
+          "heading": "Listed honours at Haydock",
+          "paragraphs": [
+            "The progressive five-year-old, trained by Harry Derham, made all under Paul O’Brien before seeing off the challenge of Lune Brillante by three and a quarter lengths, collecting more than £25,000 in winning prize money.",
+            "Having finished third in Listed company at Newbury, Boombox could now be set for a further step up in class, with February’s Grade Two Jane Seymour Novices’ Hurdle at Sandown under consideration."
+          ]
+        },
+        {
+          "heading": "Stars Align for HP Racing",
+          "paragraphs": [
+            "It proved a particularly rewarding 24 hours for Harry Dunlop’s HP Racing, who followed up Friday’s success with Felix Gem at Southwell with victory over hurdles at Hereford.",
+            "Returning from an eleven-month absence following knee problems, Stars Align maintained her unbeaten record under Robbie Dunne for Nicky Henderson.",
+            "Just 35 minutes later, Dylan Johnston partnered Could Be You to victory for RS Racing and Neil Mulholland, who had celebrated his 1,000th training success the previous afternoon."
+          ]
+        },
+        {
+          "heading": "Newcastle treble for shared ownership",
+          "paragraphs": [
+            "On the all-weather, Marco Ghiani steered the Robert Cowell-trained South Shore to victory at Wolverhampton for The Legendary Moore Syndicate.",
+            "Newcastle then provided three further winners, beginning with Fully Stocked, who justified favouritism under Sean D Bowen for Jennie Candlish and Pompey Ventures.",
+            "Rowan Scott delivered a narrow victory aboard Ed Dunlop’s Chapman’s Peak for The Trip To Syndicate and Partners, getting the better of Ganthorpe by a head.",
+            "It was left to URSA Major Racing to complete another successful day for shared ownership, with Rhys Elliott guiding the Katie Scott-trained Lumenbourg to a half-length victory over Woolridge, continuing a productive December for Craig Talbot’s operation."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-19-december-2026-jumps.webp",
+        "alt": "National Hunt winners on 19 December 2026. Racing silks for Stars Align, Could Be You and Boombox.",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-19-december-2026"
+    },
+    {
       "slug": "winning-connections-18-december-2026",
       "title": "Jackie Hobbs lands Listed honours as Fehily syndicate enjoys another successful afternoon",
       "category": "Winning Connections",
