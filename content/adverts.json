@@ -964,6 +964,189 @@
       "url": "https://www.robinhoodracing.co.uk/benefits-fees/",
       "start": "2026-12-20",
       "end": "2027-01-18"
+    },
+    {
+      "category": "flat",
+      "slug": "dynasty-racing-champagne-swagger",
+      "horse": "Champagne Swagger",
+      "operator": "Dynasty Racing",
+      "trainer": "Oli Rix",
+      "thumbnail": "assets/dynasty-racing-champagne-swagger.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/dynasty-racing-logo.webp",
+      "gallery": [
+        [
+          "dynasty-racing-champagne-swagger",
+          "Champagne Swagger"
+        ]
+      ],
+      "description": "A daughter of Hello Youmzain out of Novelty, Champagne Swagger is a strong bay filly who has been given time to fill her frame. Follow her progress on the Flat with Oli Rix in Newmarket.",
+      "arrangement": "5% lease share",
+      "upfront": "£170 per month",
+      "priceLabel": "£170 per month",
+      "ongoing": "Standard lease ends 28 February 2027.",
+      "details": [
+        "The lease includes a share of prize money and two racecourse passes when she runs. Members can also visit the yard and follow her training and race plans through the Racing Manager app."
+      ],
+      "url": "https://www.dynastyracing.co.uk/product-page/champagne-swagger-2024-bf-by-helloyoumzain-out-of-novelty-5-lease-syndicate",
+      "email": "kevin@dynastyracing.co.uk",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
+      "actionLabel": "View at Dynasty Racing ↗",
+      "christmasUntil": "2026-12-25"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "dynasty-racing-mikindaguy",
+      "horse": "Mikindaguy",
+      "operator": "Dynasty Racing",
+      "trainer": "Emma Lavelle",
+      "thumbnail": "assets/dynasty-racing-mikindaguy.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/dynasty-racing-logo.webp",
+      "gallery": [
+        [
+          "dynasty-racing-mikindaguy",
+          "Mikindaguy"
+        ]
+      ],
+      "description": "Emma Lavelle and Barry Fenton bred and raised this son of Masterstroke out of Swatow. With bumpers on the agenda, members can follow a young jumper learning his trade at the yard where he grew up.",
+      "arrangement": "8.33% lease share",
+      "upfront": "£190 per month",
+      "priceLabel": "£190 per month",
+      "ongoing": "Standard lease ends 31 August 2027.",
+      "details": [
+        "The syndicate has 12 places. Members receive updates from Emma, access to the owners’ WhatsApp group and a framed photograph of Mikindaguy."
+      ],
+      "url": "https://www.dynastyracing.co.uk/product-page/emma-lavelle-unnamed-2022-bay-gelding-by-masterstroke-out-of-swato",
+      "email": "kevin@dynastyracing.co.uk",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
+      "actionLabel": "View at Dynasty Racing ↗",
+      "christmasUntil": "2026-12-25"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "dynasty-racing-kayleigh",
+      "horse": "Kayleigh",
+      "operator": "Dynasty Racing",
+      "trainer": "Rob Stephens",
+      "thumbnail": "assets/dynasty-racing-kayleigh.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/dynasty-racing-logo.webp",
+      "gallery": [
+        [
+          "dynasty-racing-kayleigh",
+          "Kayleigh"
+        ]
+      ],
+      "description": "For anyone who enjoys following a staying chaser in the making, Kayleigh is a grey mare to watch. By Jukebox Jury out of Lily Of The Moor, she has already placed in a Listed bumper. Rob Stephens has the longer trips over fences in mind for her.",
+      "arrangement": "8.33% equity share",
+      "upfront": "£3,300",
+      "priceLabel": "£3,300 upfront",
+      "ongoing": "Plus £236 per month for 24 months.",
+      "details": [
+        "The monthly fee covers training and racing costs. Each share includes two owners’ badges when Kayleigh runs, yard visits and a share of prize money."
+      ],
+      "url": "https://www.dynastyracing.co.uk/product-page/copy-of-lady-blackmore-833-ownership-share",
+      "email": "kevin@dynastyracing.co.uk",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
+      "actionLabel": "View at Dynasty Racing ↗"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "dynasty-racing-lady-blackmore",
+      "horse": "Lady Blackmore",
+      "operator": "Dynasty Racing",
+      "trainer": "Alastair Ralph",
+      "thumbnail": "assets/dynasty-racing-lady-blackmore.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/dynasty-racing-logo.webp",
+      "gallery": [
+        [
+          "dynasty-racing-lady-blackmore",
+          "Lady Blackmore"
+        ]
+      ],
+      "description": "Lady Blackmore is a daughter of Bathyrhon out of Pennsylvanie. After a grounding in novice hurdles, the plan at Alastair Ralph’s Shropshire yard is to step her up in trip in handicaps, with chasing in mind further ahead.",
+      "arrangement": "8.33% equity share",
+      "upfront": "£4,975",
+      "priceLabel": "£4,975 upfront",
+      "ongoing": "Plus £245 per month.",
+      "details": [
+        "Training and racing costs are included in the monthly fee. Owners receive updates from Alastair, invitations to stable mornings and two owners’ badges when Lady Blackmore runs.",
+        "Dynasty’s usual syndicate term is 12 months unless otherwise stated. Confirm the ownership agreement with Dynasty before buying."
+      ],
+      "url": "https://www.dynastyracing.co.uk/product-page/lady-blackmore-833-ownership-share",
+      "email": "kevin@dynastyracing.co.uk",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
+      "actionLabel": "View at Dynasty Racing ↗"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "dynasty-racing-bongo-man",
+      "horse": "Bongo Man",
+      "operator": "Dynasty Racing",
+      "trainer": "Billy Aprahamian",
+      "thumbnail": "assets/dynasty-racing-bongo-man.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/dynasty-racing-logo.webp",
+      "gallery": [
+        [
+          "dynasty-racing-bongo-man",
+          "Bongo Man"
+        ]
+      ],
+      "description": "With just 36 places, the Jolly Good Fun Racing Club gives members a chance to get to know each other as they follow Bongo Man over jumps. Billy Aprahamian trains him at The Gallops near Towcester.",
+      "arrangement": "Club membership",
+      "upfront": "£99 per month",
+      "priceLabel": "£99 per month",
+      "ongoing": "Jolly Good Fun Racing Club",
+      "details": [
+        "Members can visit the yard, join social outings and follow Bongo Man from entries and declarations through to the team’s post-race report.",
+        "The usual membership term is 12 months."
+      ],
+      "url": "https://www.dynastyracing.co.uk/product-page/bongo-man-join-the-jolly-good-fun-racing-club-billy-aprahamian-monthly",
+      "email": "kevin@dynastyracing.co.uk",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
+      "actionLabel": "View at Dynasty Racing ↗",
+      "christmasUntil": "2026-12-25",
+      "clubName": "Jolly Good Fun Racing Club"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "dynasty-racing-w-b-easy",
+      "horse": "W B Easy",
+      "operator": "Dynasty Racing",
+      "trainer": "Rob Stephens",
+      "thumbnail": "assets/dynasty-racing-w-b-easy.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/dynasty-racing-logo.webp",
+      "gallery": [
+        [
+          "dynasty-racing-w-b-easy",
+          "W B Easy"
+        ]
+      ],
+      "description": "Follow W B Easy, a son of Yeats with experience over hurdles and fences, from Rob and Rosie Stephens’ family yard in Penhow, just down the road from Chepstow Racecourse.",
+      "arrangement": "Club membership",
+      "upfront": "£99 per month",
+      "priceLabel": "£99 per month",
+      "ongoing": "Castle Farm Racing Club",
+      "details": [
+        "Club mornings give members a chance to meet the team at Castle Farm. Members also receive updates on W B Easy and can apply for raceday badges, subject to availability.",
+        "The usual membership term is 12 months."
+      ],
+      "url": "https://www.dynastyracing.co.uk/product-page/castle-farm-racing-club-nh-club-horse-wb-easy-in-training-with-rob-stephens",
+      "email": "kevin@dynastyracing.co.uk",
+      "start": "2026-12-20",
+      "end": "2027-01-18",
+      "actionLabel": "View at Dynasty Racing ↗",
+      "christmasUntil": "2026-12-25",
+      "clubName": "Castle Farm Racing Club"
     }
   ]
 }

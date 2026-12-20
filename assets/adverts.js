@@ -109,6 +109,13 @@
     return img;
   }
 
+  const christmasActive = ad => ad.christmasUntil && date <= ad.christmasUntil;
+  function christmasBanner(text) {
+    const banner=el('span',text);
+    banner.style.cssText='display:block;padding:7px 10px;background:var(--button);color:var(--brand-black);font-size:14px;font-weight:700;line-height:1.35;border-radius:4px;margin:8px 0';
+    return banner;
+  }
+
   function galleryCard(ad) {
     const c=el('article',undefined,'sh-card');
     const media=el('aside',undefined,'poster');
@@ -124,7 +131,14 @@
     const badge=ad.operatorLogo ? operatorLogo(ad,'109px') : ad.localGallery ? el('div',ad.operator,'nw-kicker') : ad.peakListing ? el('img') : wcrLogo();
     if(ad.peakListing){badge.src=ad.thumbnail;badge.alt=ad.operator;badge.style.cssText='width:86px;border-radius:50%';}
     c.append(badge,el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
-    if(ad.peakListing){
+    if(ad.actionLabel && ad.localGallery){
+      c.append(el('strong',ad.arrangement+' · '+ad.priceLabel),el('p',ad.ongoing));
+      if(christmasActive(ad)){
+        c.append(christmasBanner('Christmas offer · Join for one month'),
+          el('p','Choose a single month with Dynasty Racing. The offer covers lease shares and racing clubs only. Equity purchases are excluded.'));
+      }
+      for(const line of ad.details)c.append(el('p',line));
+    }else if(ad.peakListing){
       c.append(el('strong',ad.priceLabel),el('p',ad.ongoing),el('strong','Winter and spring plans'),el('p',ad.plan),el('strong','What members receive'));
       const list=el('ul');for(const entry of ad.benefits)list.append(el('li',entry));c.append(list);
     }else if(ad.options){
@@ -141,7 +155,7 @@
       c.append(el('strong',ad.upfront+' · '+ad.arrangement),el('p',ad.ongoing));
       const ul=el('ul');ul.style.paddingLeft='18px';for(const item of ad.benefits)ul.append(el('li',item));c.append(ul);
     }
-    const go=el('a',ad.peakListing?'Contact Peak Racing ↗':ad.localGallery?'View Robin Hood Racing fees ↗':ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗','sh-btn');
+    const go=el('a',ad.actionLabel || (ad.peakListing?'Contact Peak Racing ↗':ad.localGallery?'View Robin Hood Racing fees ↗':ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗'),'sh-btn');
     go.href=ad.url;go.target='_blank';go.rel='noopener noreferrer';
     const email=el('a',ad.email);email.style.overflowWrap='anywhere';email.href='mailto:'+ad.email+'?subject='+encodeURIComponent(ad.horse+' enquiry');
     const actions=el('div',undefined,'sh-actions');actions.append(go);if(ad.email)actions.append(email);
@@ -235,7 +249,21 @@
           const info = el('div');
           info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
           if (ad.photo) info.append(el('small',ad.ongoing+(ad.remaining == null ? (ad.monthlyFrom ? ' from '+new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric'}) : '') : ' · '+ad.remaining+'% left')));
-          if(ad.localGallery) info.append(el('small',ad.ongoing));
+          if(ad.clubName){
+            const brand=operatorLogo(ad,'64px');
+            brand.style.margin='8px auto 0';
+            const images=el('span');
+            images.append(logo,brand);
+            link.append(images);
+            info.querySelector('h3').textContent=ad.clubName;
+            info.querySelector('small').textContent=ad.horse+' · '+ad.trainer;
+          }else if(ad.localGallery) info.append(el('small',ad.ongoing));
+          if(ad.clubName && christmasActive(ad)) {
+            const offer=christmasBanner('Christmas offer · Join for one month');
+            offer.style.gridColumn='1/-1';
+            link.prepend(offer);
+          }
+          if(!ad.clubName && christmasActive(ad)) info.append(el('small','One-month lease available for Christmas'));
           if(ad.availability){
             const photo=el('span');
             photo.style.cssText='position:relative;display:block';
@@ -244,7 +272,7 @@
             logo.style.display='block';
             photo.append(logo,label);
             link.append(photo);
-          }else link.append(logo);
+          }else if(!ad.clubName) link.append(logo);
           link.append(info, el('span', 'View full listing →', 'sh-btn'));
           preview.append(link);
           return preview;
@@ -280,6 +308,11 @@
         else if(first.peakListing) info.append(el('span',first.priceLabel));
         else if (prices.every(Number.isFinite)) {
           info.append(el('span', 'Shares from £' + Math.min(...prices).toLocaleString('en-GB') + ' upfront'));
+        }
+        const eligible=horses.filter(christmasActive);
+        if(eligible.length){
+          const scope=eligible.length===horses.length ? 'Lease for a month' : eligible.map(ad=>ad.horse).join(', ')+' only';
+          info.append(christmasBanner('Christmas offer · '+scope));
         }
         const toggle = el('span', 'Click to view available horses', 'sh-group-action');
         group.addEventListener('toggle', () => {
