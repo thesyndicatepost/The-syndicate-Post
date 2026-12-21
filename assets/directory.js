@@ -35,6 +35,8 @@
       active.add(profiles[ad.operator]);
     }
     const featured = document.getElementById('featured-syndicates');
+    // Keep editorially featured profiles visible even when prices are enquiry-only.
+    for (const item of featured.querySelectorAll('article[data-featured-pinned]')) active.add(item.id);
     const inactive = [...featured.querySelectorAll('article')].filter(item => !active.has(item.id));
     if (!inactive.length) return;
 
