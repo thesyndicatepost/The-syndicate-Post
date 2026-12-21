@@ -21,6 +21,7 @@
     "Richard Fahey Ebor Racing Club": "richard-fahey-ebor-racing-club",
     "Robin Hood Racing": "robin-hood-racing",
     "Ruth Carr Racing": "ruth-carr-racing-club",
+    "Simonell Racing Club": "simonell-racing-club",
     "The Barmy Army": "the-barmy-army",
     "The Smart Set": "the-smart-set",
     "The Yorkshire 9": "the-yorkshire-9",
@@ -2868,6 +2869,29 @@
       ],
       "url": "https://www.edunlop.com/racing-club.html",
       "email": "rebecca@eddunlopracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "simonell-racing-club",
+      "horse": "Simonell Racing 2",
+      "operator": "Simonell Racing Club",
+      "trainer": "Daisy Hitchins",
+      "thumbnail": "assets/simonell-racing-club.webp",
+      "priceLabel": "£200 a month for both horses",
+      "upfront": "£200 a month for both horses",
+      "arrangement": "10% lease participation in each horse",
+      "ongoing": "There is no joining fee. The monthly payment includes training and veterinary bills.",
+      "description": "Daisy Hitchins trains U Asking Me and If Dora Could at Tall Trees Stud Farm near Sherborne. A single Simonell Racing 2 membership covers both horses. On 21 December 2026, Simonell advertised eight of ten places available. Check current availability with the team.",
+      "benefits": [
+        "Each membership receives 7.5% of any prize money left after racing deductions.",
+        "Simonell retains ownership. Members have no equity in the horses or entitlement to sale proceeds.",
+        "Members can visit the yard and receive owners’ badges when the syndicate has a runner.",
+        "The members’ app carries declarations, pre-race notes and news from the yard.",
+        "The horses can change during membership. Ask Simonell about the minimum term and how to leave before joining."
+      ],
+      "url": "https://www.simonellracing.co.uk/#ownership",
       "start": "2026-12-21",
       "end": "2027-01-19"
     }
