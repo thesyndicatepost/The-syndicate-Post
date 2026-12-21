@@ -304,7 +304,7 @@
           const preview = el('article', undefined, 'sh-card');
           const link = el('a', undefined, 'sh-preview');
           link.style.gridTemplateColumns = '1fr';
-          if(ad.gallery){
+          if(ad.gallery?.length){
             if(ad.category==='racing-clubs') link.append(wcrLogo());
             else {
               const img=el('img');img.src='assets/wcr-'+ad.gallery[0][0]+'.jpg';img.alt=ad.gallery[0][1];
@@ -382,7 +382,7 @@
         const info = el('span', undefined, 'sh-group-info');
         const prices = horses.map(ad => /^£[\d,]+(?:\.\d{1,2})?$/.test(ad.upfront.trim())
           ? Number(ad.upfront.replace(/[£,]/g, '')) : NaN);
-        const count = horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
+        const count = horses.some(ad => ad.availability === 'Availability on enquiry') ? horses.length + ' listings · confirm availability' : horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
         if(first.brandImage) info.append(wcrLogo());
         info.append(el('span', first.operator, 'sh-group-name'), el('span', count));
         if(first.profileImage) info.append(el('span','Leases from £34 per month'));
