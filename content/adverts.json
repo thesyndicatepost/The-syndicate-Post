@@ -1,6 +1,7 @@
 {
   "version": 1,
   "profiles": {
+    "Crest Racing": "crest-racing",
     "Dynasty Racing": "dynasty-racing",
     "Emris Racing": "emris-racing",
     "Five Star Racing Club": "five-star-racing-club",
@@ -8,17 +9,18 @@
     "Pat Morris Racing": "pat-morris-racing-club",
     "Peak Racing": "peak-racing",
     "Quest Thoroughbreds": "quest-thoroughbreds",
+    "Racing To Profit Syndicate": "racing-to-profit-syndicate",
     "RB Racing": "rb-syndicates",
     "Rebecca Menzies Racing Club": "rebecca-menzies-racing-club",
     "Richard Fahey Ebor Racing Club": "richard-fahey-ebor-racing-club",
     "Robin Hood Racing": "robin-hood-racing",
     "Ruth Carr Racing": "ruth-carr-racing-club",
+    "The Barmy Army": "the-barmy-army",
     "The Smart Set": "the-smart-set",
+    "The Yorkshire 9": "the-yorkshire-9",
     "URSA Major Racing": "ursa-major-racing",
     "Vesper Solis Racing": "vesper-solis-racing",
-    "Wise Choice Racing": "wise-choice-racing",
-    "The Barmy Army": "the-barmy-army",
-    "The Yorkshire 9": "the-yorkshire-9"
+    "Wise Choice Racing": "wise-choice-racing"
   },
   "adverts": [
     {
@@ -1420,6 +1422,95 @@
       "actionLabel": "View Nightspell shares ↗",
       "start": "2026-12-21",
       "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "crest-racing-beauty-generation",
+      "horse": "Beauty Generation",
+      "operator": "Crest Racing",
+      "trainer": "Ross Burdon",
+      "thumbnail": "assets/crest-beauty-generation.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/crest-racing-logo.webp",
+      "gallery": [
+        [
+          "crest-beauty-generation",
+          "Beauty Generation"
+        ]
+      ],
+      "description": "This five-year-old gelding by Ulysses out of Banana Split has already won for Ross Burdon, getting his head in front at Nottingham in July. He also partnered his trainer to victory in the Henry Cecil Open Weekend charity race. Crest Racing lists shares as available; contact the syndicate to find out which shares remain and the costs involved.",
+      "arrangement": "Ownership shares",
+      "upfront": "Price on enquiry",
+      "ongoing": "Ask Crest Racing for monthly fees and ownership terms.",
+      "priceLabel": "Enquire for share prices",
+      "details": [
+        "Crest Racing advertises stable visits and opportunities for owners' badges, subject to allocation.",
+        "The share price, size and ongoing fees are not published on the horse's page. Confirm availability and all written terms with Crest Racing."
+      ],
+      "url": "https://cresthorseracing.co.uk/our-horses",
+      "actionLabel": "Enquire about Beauty Generation ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19",
+      "email": "info@cresthorseracing.co.uk"
+    },
+    {
+      "category": "flat",
+      "slug": "racing-to-profit-ubetterseethis",
+      "horse": "Ubetterseethis",
+      "operator": "Racing To Profit Syndicate",
+      "trainer": "Ross Burdon",
+      "thumbnail": "assets/rtp-ubetterseethis.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/rtp-syndicate-logo.webp",
+      "gallery": [
+        [
+          "rtp-ubetterseethis",
+          "Ubetterseethis"
+        ]
+      ],
+      "description": "A three-year-old gelding by Ubettabelieveit out of Sightseeing, Ubetterseethis was a winner at Chester as a juvenile and showed promise when third on his first start for Ross Burdon at Wolverhampton on 12 December. The syndicate bought him at the autumn horses-in-training sale and hopes he can build on that experience in 2027.",
+      "arrangement": "Ownership shares",
+      "upfront": "£279",
+      "ongoing": "£41.99 a month per 1% from 1 January 2027",
+      "priceLabel": "£279 for 1%",
+      "options": [
+        [
+          "1%",
+          "£279",
+          "£41.99"
+        ],
+        [
+          "2.5%",
+          "£699",
+          "£104.99"
+        ],
+        [
+          "5%",
+          "£1,399",
+          "£209.98"
+        ],
+        [
+          "7.5%",
+          "£2,099",
+          "£294.97"
+        ],
+        [
+          "10%",
+          "£2,799",
+          "£379.96"
+        ]
+      ],
+      "remaining": 25,
+      "details": [
+        "The published capital price includes fees up to 1 January 2027. Monthly fees are due from 1 January; confirm terms for later joiners directly with the syndicate.",
+        "The syndicate advertises regular updates via WhatsApp and The Racing Manager, stable visits, owners' badge opportunities and a proportionate share of any prize money and sale proceeds, subject to the written agreement.",
+        "25% was advertised as available on 21 December 2026. Confirm current availability and all terms before joining."
+      ],
+      "url": "https://rtpsyndicate.co.uk/horses/ubetterseethis/",
+      "actionLabel": "View Ubetterseethis shares ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19",
+      "email": "info@rtpsyndicate.co.uk"
     }
   ]
 }
