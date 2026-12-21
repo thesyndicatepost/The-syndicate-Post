@@ -1,6 +1,7 @@
 {
   "version": 1,
   "profiles": {
+    "BDR Syndicates": "bdr-syndicates",
     "Brian Ellison Racing Club": "brian-ellison-racing-club",
     "Crest Racing": "crest-racing",
     "Dynasty Racing": "dynasty-racing",
@@ -2041,6 +2042,123 @@
       "url": "https://www.joetickleracing.co.uk/racing-club",
       "contact": "Joe Tickle",
       "phone": "07791 651 771",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "bdr-syndicates-nathaniel-x-katiola",
+      "horse": "Nathaniel × Katiola",
+      "operator": "BDR Syndicates",
+      "trainer": "James Owen",
+      "thumbnail": "assets/bdr-64.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/bdr-syndicates-logo.webp",
+      "gallery": [
+        [
+          "bdr-64",
+          "Nathaniel × Katiola"
+        ]
+      ],
+      "description": "Dan Astbury and James Owen bought this daughter of Nathaniel for 22,000 guineas at the Tattersalls October Yearling Sale. The 2025 filly is out of Katiola, a daughter of Oratorio, and is set to join Owen in Newmarket.",
+      "arrangement": "25% shares",
+      "priceLabel": "Price on enquiry",
+      "upfront": "Price on enquiry",
+      "ongoing": "Ask Colin Burr about monthly costs",
+      "details": [
+        "BDR is offering quarter shares. Ask Colin for the purchase price, what the monthly fee covers and when payments begin."
+      ],
+      "url": "https://www.bdrsyndicates.com/horse.php?id=64",
+      "actionLabel": "View horse at BDR ↗",
+      "email": "colin@bdrsyndicates.com",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "bdr-syndicates-lawsky",
+      "horse": "Lawsky",
+      "operator": "BDR Syndicates",
+      "trainer": "James Owen",
+      "thumbnail": "assets/bdr-52.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/bdr-syndicates-logo.webp",
+      "gallery": [
+        [
+          "bdr-52",
+          "Lawsky"
+        ]
+      ],
+      "description": "Lawsky was the first horse to bring BDR and James Owen together. The son of Sea The Moon made his debut in a Listed bumper at Newbury and has since gained experience over hurdles, including at Huntingdon.",
+      "arrangement": "Shares available",
+      "priceLabel": "Price on enquiry",
+      "upfront": "Price on enquiry",
+      "ongoing": "Ask Colin Burr about monthly costs",
+      "details": [
+        "Contact Colin for the share sizes on offer and an update on Lawsky’s next target. BDR has yet to publish current fees on his horse page."
+      ],
+      "url": "https://www.bdrsyndicates.com/horse.php?id=52",
+      "actionLabel": "View horse at BDR ↗",
+      "email": "colin@bdrsyndicates.com",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "bdr-syndicates-order-of-st-george-x-josie-abbing",
+      "horse": "Order Of St George × Josie Abbing",
+      "operator": "BDR Syndicates",
+      "trainer": "David Killahena & Graeme McPherson",
+      "thumbnail": "assets/bdr-51.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/bdr-syndicates-logo.webp",
+      "gallery": [
+        [
+          "bdr-51",
+          "Order Of St George × Josie Abbing"
+        ]
+      ],
+      "description": "Josie Abbing won in the BDR colours and now her son by Gold Cup winner Order Of St George gives owners a chance to follow the next generation. Bred in Ireland by Frank Motherway, he comes from the family of Irish Gold Cup winner Bellshill.",
+      "arrangement": "One 10% share advertised",
+      "priceLabel": "Price on enquiry",
+      "upfront": "Price on enquiry",
+      "ongoing": "Ask Colin Burr about monthly costs",
+      "details": [
+        "K&M Racing lists him among the horses at its Gloucestershire yard. Contact Colin to confirm the remaining share, the training plans and the full costs."
+      ],
+      "url": "https://www.bdrsyndicates.com/horse.php?id=51",
+      "actionLabel": "View horse at BDR ↗",
+      "email": "colin@bdrsyndicates.com",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "bdr-syndicates-walzertakt-x-mystic-sky",
+      "horse": "Walzertakt × Mystic Sky",
+      "operator": "BDR Syndicates",
+      "trainer": "Ben Case",
+      "thumbnail": "assets/bdr-57.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/bdr-syndicates-logo.webp",
+      "gallery": [
+        [
+          "bdr-57",
+          "Walzertakt × Mystic Sky"
+        ]
+      ],
+      "description": "This 2024 gelding is a nephew of Billy Boi Blue, a four-time winner for BDR. Bought at the Goffs Foal Sale, he has been backed and ridden away, with Ben Case set to train him.",
+      "arrangement": "10% and 25% shares",
+      "priceLabel": "£5,000 for 25%",
+      "upfront": "£5,000 for 25%",
+      "ongoing": "£312 a month for 25% before full training",
+      "details": [
+        "The monthly charge is expected to rise when he enters full training in 2027. Ask Colin for the revised rate and for a separate quote for 10%.",
+        "BDR also advertises outright ownership at £20,000. Syndicate owners can visit the yard, watch work on the gallops and share in prize money in proportion to their stake."
+      ],
+      "url": "https://www.bdrsyndicates.com/horse.php?id=57",
+      "actionLabel": "View horse at BDR ↗",
+      "email": "colin@bdrsyndicates.com",
       "start": "2026-12-21",
       "end": "2027-01-19"
     }
