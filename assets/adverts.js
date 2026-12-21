@@ -132,7 +132,7 @@
     const badge=ad.operatorLogo ? operatorLogo(ad,'109px') : ad.localGallery ? el('div',ad.operator,'nw-kicker') : ad.peakListing ? el('img') : wcrLogo();
     if(ad.peakListing){badge.src=ad.thumbnail;badge.alt=ad.operator;badge.style.cssText='width:86px;border-radius:50%';}
     c.append(badge,el('h2',ad.horse),el('p','Trainer · '+ad.trainer),el('p',ad.description));
-    if(ad.actionLabel && ad.localGallery){
+    if(ad.actionLabel && ad.localGallery && !ad.options){
       c.append(el('strong',ad.arrangement+' · '+ad.priceLabel),el('p',ad.ongoing));
       if(christmasActive(ad)){
         c.append(christmasBanner('Christmas offer · Join for one month'),
@@ -150,7 +150,7 @@
         for(const value of row){const cell=el(i?'td':'th',value);cell.style.cssText='padding:8px 2px;border-bottom:1px solid #555';tr.append(cell)}
         table.append(tr);
       }
-      const wrap=el('div');wrap.style.cssText='overflow:auto;max-width:100%';wrap.append(table);c.append(wrap);
+      const wrap=el('div');wrap.style.cssText='overflow:auto;width:100%;max-width:100%';wrap.append(table);c.append(wrap);
       for(const line of ad.details)c.append(el('p',line));
     }else{
       c.append(el('strong',ad.upfront+' · '+ad.arrangement),el('p',ad.ongoing));
@@ -197,7 +197,7 @@
     ];
     const fragment = document.createDocumentFragment();
     for (const [type,title] of groups) {
-      const matches = ads.filter(ad => ad.operator === profile.dataset.operator && ad.category === type)
+      const matches = ads.filter(ad => ad.category === type && (profile.dataset.trainer ? ad.trainer === profile.dataset.trainer && ad.operator !== profile.dataset.operator : ad.operator === profile.dataset.operator))
         .sort((a,b) => (a.clubName || a.horse).localeCompare(b.clubName || b.horse,'en-GB'));
       if (!matches.length) continue;
       const list = el('div',undefined,'sp-offers');
@@ -205,12 +205,12 @@
         const link = el('a',undefined,'sp-offer');
         link.href = '/shares/'+ad.slug;
         const trainer = ad.trainer === 'To be confirmed' ? 'Trainer to be confirmed' : ad.trainer;
-        const label = ad.clubName ? ad.horse+' · '+trainer : trainer;
+        const label = profile.dataset.trainer ? ad.operator : ad.clubName ? ad.horse+' · '+trainer : trainer;
         let price = ad.priceLabel || ad.upfront;
         if (ad.offer && ad.category === 'racing-clubs') price = ad.upfront;
         if (ad.photo) price = ad.arrangement+' · '+ad.upfront+' upfront · '+ad.ongoing;
         if (ad.options && ad.localGallery) price += ' · '+ad.ongoing;
-        if (ad.actionLabel && !ad.clubName) price = ad.arrangement+' · '+price+(ad.christmasUntil ? '' : ' · '+ad.ongoing);
+        if (ad.actionLabel && !ad.clubName && !ad.options) price = ad.arrangement+' · '+price+(ad.christmasUntil ? '' : ' · '+ad.ongoing);
         link.append(el('b',ad.clubName || ad.horse),el('small',label),el('span',price));
         if (ad.offer && date <= ad.offer.until) link.append(el('small',ad.ongoing));
         if (christmasActive(ad)) link.append(el('small','Christmas offer · Join for one month'));
@@ -222,7 +222,7 @@
       }
       fragment.append(el('h3',title),list);
     }
-    if (!fragment.childElementCount) fragment.append(el('p','There are no current listings for this operator.'));
+    if (!fragment.childElementCount) fragment.append(el('p',profile.dataset.trainer ? 'There are no other current listings for this yard.' : 'There are no current listings for this operator.'));
     profile.replaceChildren(fragment);
   }
 

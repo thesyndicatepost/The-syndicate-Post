@@ -7,12 +7,15 @@
     "Ownaracehorse": "ownaracehorse",
     "Pat Morris Racing": "pat-morris-racing-club",
     "Peak Racing": "peak-racing",
+    "Quest Thoroughbreds": "quest-thoroughbreds",
+    "RB Racing": "rb-syndicates",
     "Rebecca Menzies Racing Club": "rebecca-menzies-racing-club",
     "Richard Fahey Ebor Racing Club": "richard-fahey-ebor-racing-club",
     "Robin Hood Racing": "robin-hood-racing",
     "Ruth Carr Racing": "ruth-carr-racing-club",
     "The Smart Set": "the-smart-set",
     "URSA Major Racing": "ursa-major-racing",
+    "Vesper Solis Racing": "vesper-solis-racing",
     "Wise Choice Racing": "wise-choice-racing",
     "The Barmy Army": "the-barmy-army",
     "The Yorkshire 9": "the-yorkshire-9"
@@ -1270,6 +1273,151 @@
       ],
       "url": "https://www.instagram.com/theyorkshire9racing/",
       "email": "hayley@mickyhammondracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "quest-thoroughbreds-dust-cover",
+      "horse": "Dust Cover",
+      "operator": "Quest Thoroughbreds",
+      "trainer": "Ross Burdon",
+      "thumbnail": "assets/quest-dust-cover.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/quest-thoroughbreds-logo.webp",
+      "gallery": [
+        [
+          "quest-dust-cover",
+          "Dust Cover"
+        ]
+      ],
+      "description": "Dust Cover made a winning start in the Quest silks at Kempton on 18 November 2026. Bred by the Royal Family, the bay gelding by Showcasing out of Dusty Dream had already won three times on the all-weather for Ross Burdon before joining Quest for 8,000 guineas.",
+      "arrangement": "Monthly fees start in March 2027",
+      "upfront": "£750",
+      "ongoing": "£104.10 a month per 2.5% from March 2027",
+      "priceLabel": "£750 for 2.5%",
+      "options": [
+        [
+          "2.5%",
+          "£750",
+          "£104.10"
+        ],
+        [
+          "5%",
+          "£1,500",
+          "£208.20"
+        ],
+        [
+          "10%",
+          "£3,000",
+          "£416.40"
+        ]
+      ],
+      "details": [
+        "The upfront price covers fees until March 2027. Quest handles VAT, so members pay the prices shown.",
+        "Owners can visit Dust Cover in Newmarket, receive updates from the yard and share in prize money. Owners’ badges are available on racedays.",
+        "Quest has advertised limited shares. Ask Jordan Hopkins which sizes are still available."
+      ],
+      "url": "https://www.questtb.co.uk/product/dust-cover/",
+      "actionLabel": "View Dust Cover shares ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19",
+      "email": "jordan@questtb.co.uk"
+    },
+    {
+      "category": "flat",
+      "slug": "vesper-solis-racing-hellcat",
+      "horse": "Hellcat",
+      "operator": "Vesper Solis Racing",
+      "trainer": "Ross Burdon",
+      "thumbnail": "assets/vesper-hellcat.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/vesper-solis-racing-logo.webp",
+      "gallery": [
+        [
+          "vesper-hellcat",
+          "Hellcat"
+        ]
+      ],
+      "description": "Hellcat brings racecourse experience to the Vesper Solis team. The chestnut sprinter, by Mayson out of the Kodiac mare Vixen, finished third at Wolverhampton on her second start for the syndicate. Owners can follow her campaign from a 1% share.",
+      "arrangement": "Ownership shares",
+      "upfront": "£99",
+      "ongoing": "£40 a month for 1%",
+      "priceLabel": "£99 for 1%",
+      "options": [
+        [
+          "1%",
+          "£99",
+          "£40"
+        ],
+        [
+          "2%",
+          "£199",
+          "£80"
+        ],
+        [
+          "3%",
+          "£299",
+          "£120"
+        ],
+        [
+          "5%",
+          "£495",
+          "£180"
+        ]
+      ],
+      "details": [
+        "Monthly fees cover training, routine veterinary and farrier care, race entries, transport and insurance. Owners share in prize money and future sale proceeds.",
+        "Vesper Solis sends photographs, videos and updates from Newmarket. Owners can visit the yard when arranged and request raceday badges, subject to availability."
+      ],
+      "url": "https://www.vespersolisracing.com/hellcat-1",
+      "actionLabel": "View Hellcat shares ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "vesper-solis-racing-nightspell",
+      "horse": "Nightspell",
+      "operator": "Vesper Solis Racing",
+      "trainer": "Ross Burdon",
+      "thumbnail": "assets/vesper-nightspell.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/vesper-solis-racing-logo.webp",
+      "gallery": [
+        [
+          "vesper-nightspell",
+          "Nightspell"
+        ]
+      ],
+      "description": "Nightspell finished fourth over six furlongs at Lingfield on her debut. By 2,000 Guineas winner Kameko out of Magic Meg, the bay filly gives owners a chance to follow how Ross Burdon settles on her best trip as she gains experience.",
+      "arrangement": "Ownership shares",
+      "upfront": "£150",
+      "ongoing": "£55 a month for 1.25%",
+      "priceLabel": "£150 for 1.25%",
+      "options": [
+        [
+          "1.25%",
+          "£150",
+          "£55"
+        ],
+        [
+          "2.5%",
+          "£375",
+          "£90"
+        ],
+        [
+          "5%",
+          "£700",
+          "£170"
+        ]
+      ],
+      "details": [
+        "Monthly fees cover training, routine veterinary and farrier care, race entries, transport and insurance. Owners share in prize money and future sale proceeds.",
+        "Vesper Solis sends photographs, videos and updates from Newmarket. Owners can visit the yard when arranged and request raceday badges, subject to availability."
+      ],
+      "url": "https://www.vespersolisracing.com/nightspell-1",
+      "actionLabel": "View Nightspell shares ↗",
       "start": "2026-12-21",
       "end": "2027-01-19"
     }
