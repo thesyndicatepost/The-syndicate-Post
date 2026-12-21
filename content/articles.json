@@ -2,6 +2,52 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-20-december-2026",
+      "title": "A family affair as Amberelli runs out an emphatic winner for Peel Racing Syndicate",
+      "category": "Winning Connections",
+      "date": "2026-12-21",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Amberelli made it two wins on the bounce at Fakenham on Sunday, giving the Keighley family and Peel Racing Syndicate an early Christmas present.",
+      "body": [
+        {
+          "heading": "Sunday’s syndicate winner · 20 December 2026",
+          "paragraphs": [
+            "12:45 Fakenham · Amberelli · Peel Racing Syndicate · Trainer: Martin Keighley · Jockey: Freddie Keighley (5) · 15/8 · Won by 15 lengths"
+          ]
+        },
+        {
+          "heading": "Amberelli makes all the running from the first",
+          "paragraphs": [
+            "Riding for his father Martin, five-pound conditional Freddie Keighley sent Amberelli into the lead at the first flight of the mares’ novices’ handicap hurdle and never looked back.",
+            "Despite a couple of untidy jumps, the six-year-old drew clear after the penultimate flight and crossed the line 15 lengths ahead of favourite Zaraquelle.",
+            "Having opened her account over hurdles at Uttoxeter in November under Sean Bowen, the mare made light work of a 3lb rise in the handicap and looks certain to attract further attention from the handicapper."
+          ]
+        },
+        {
+          "heading": "Fehily syndicate looking to continue fine form",
+          "paragraphs": [
+            "Attention turns to Huntingdon on Monday, where the Noel Fehily Racing Syndicate will be hoping to build on last week’s successes with Star Walking and Listed winner Jackie Hobbs.",
+            "Irish point-to-point winner Glory Be To Sea, a £70,000 purchase, makes her debut for Olly Murphy in the 12:50 mares’ novices’ hurdle under Sean Bowen.",
+            "Later on the card, Harry Cobden partners the Dan Skelton-trained Frost Moon in the 15:20 handicap hurdle."
+          ]
+        },
+        {
+          "heading": "Cavalry Call bids to go one better",
+          "paragraphs": [
+            "Meanwhile, the Pat Morris Racing Club heads to Wolverhampton with Cavalry Call in the 16:30.",
+            "Beaten just a neck over course and distance six days ago, the five-year-old returns to Dunstall Park with Paddy Bradley taking over from Billy Loughnane."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-20-december-2026-jumps.webp",
+        "alt": "Peel Racing Syndicate’s emerald green and purple silks for Amberelli, winner at Fakenham on 20 December 2026.",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-20-december-2026"
+    },
+    {
       "slug": "jack-campbell-10-questions",
       "title": "10 Questions with Jack Campbell of Five Star Racing Club",
       "category": "Interviews",
