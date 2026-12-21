@@ -5,6 +5,7 @@
     "Brian Ellison Racing Club": "brian-ellison-racing-club",
     "Crest Racing": "crest-racing",
     "Dynasty Racing": "dynasty-racing",
+    "Ed Dunlop Racing": "ed-dunlop-racing",
     "Emris Racing": "emris-racing",
     "Five Star Racing Club": "five-star-racing-club",
     "Hasmonean Racing": "hasmonean-racing",
@@ -2787,6 +2788,116 @@
       ],
       "url": "https://www.middlehamparkracing.net/horses/view,dragon-symbol-ex-kisses-of-fire-filly_3680.htm",
       "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "ed-dunlop-racing-chapmans-peak",
+      "horse": "Chapman’s Peak",
+      "operator": "Ed Dunlop Racing",
+      "trainer": "Ed Dunlop",
+      "thumbnail": "assets/ed-dunlop-50.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/ed-dunlop-racing-club.webp",
+      "gallery": [
+        [
+          "ed-dunlop-50",
+          "Chapman’s Peak"
+        ]
+      ],
+      "description": "Kieran Shoemark brought Chapman’s Peak home in front at Lingfield on 9 December. Ten days later, Rowan Scott got the son of Showcasing up by a head from Ganthorpe at Newcastle. Two all-weather wins in December give prospective owners plenty to look forward to this winter.",
+      "arrangement": "6 shares available",
+      "priceLabel": "£700 for 10%",
+      "upfront": "£700",
+      "ongoing": "Training fees on enquiry",
+      "details": [
+        "On 21 December 2026 the yard listed 6 of 10 shares available. Contact Rebecca to confirm availability, monthly fees and any additional costs."
+      ],
+      "url": "https://www.edunlop.com/horse.html?id=50",
+      "actionLabel": "View horse at Ed Dunlop Racing ↗",
+      "email": "rebecca@eddunlopracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "ed-dunlop-racing-coulsty-x-apple-of-his-eye-colt",
+      "horse": "Coulsty × Apple Of His Eye colt",
+      "operator": "Ed Dunlop Racing",
+      "trainer": "Ed Dunlop",
+      "thumbnail": "assets/ed-dunlop-61.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/ed-dunlop-racing-club.webp",
+      "gallery": [
+        [
+          "ed-dunlop-61",
+          "Coulsty × Apple Of His Eye colt"
+        ]
+      ],
+      "description": "Ed Dunlop picked out this son of Coulsty at the Goffs Premier Yearling Sale. Bred by Ard Erin Stud, the colt has taken well to his early education at La Grange. The price includes his nomination fee for the Goffs sales series.",
+      "arrangement": "3 shares available",
+      "priceLabel": "£3,140 for 25%",
+      "upfront": "£3,140",
+      "ongoing": "Training fees on enquiry",
+      "details": [
+        "On 21 December 2026 the yard listed 3 of 4 shares available. Contact Rebecca to confirm availability, monthly fees and any additional costs."
+      ],
+      "url": "https://www.edunlop.com/horse.html?id=61",
+      "actionLabel": "View horse at Ed Dunlop Racing ↗",
+      "email": "rebecca@eddunlopracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "ed-dunlop-racing-el-caballo-x-natural-choice-colt",
+      "horse": "El Caballo × Natural Choice colt",
+      "operator": "Ed Dunlop Racing",
+      "trainer": "Ed Dunlop",
+      "thumbnail": "assets/ed-dunlop-67.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/ed-dunlop-racing-club.webp",
+      "gallery": [
+        [
+          "ed-dunlop-67",
+          "El Caballo × Natural Choice colt"
+        ]
+      ],
+      "description": "Natural Choice won at two and has already produced two winners. Ed Dunlop sees enough speed in her son by El Caballo for an early start at two, with room to progress at three. The colt cost €9,000 at the Tattersalls Ireland Yearling Sale.",
+      "arrangement": "2 shares available",
+      "priceLabel": "£2,400 for 25%",
+      "upfront": "£2,400",
+      "ongoing": "Training fees on enquiry",
+      "details": [
+        "On 21 December 2026 the yard listed 2 of 4 shares available. Contact Rebecca to confirm availability, monthly fees and any additional costs."
+      ],
+      "url": "https://www.edunlop.com/horse.html?id=67",
+      "actionLabel": "View horse at Ed Dunlop Racing ↗",
+      "email": "rebecca@eddunlopracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "ed-dunlop-racing-club",
+      "horse": "Ed Dunlop Racing Club",
+      "operator": "Ed Dunlop Racing",
+      "trainer": "Ed Dunlop",
+      "thumbnail": "assets/ed-dunlop-racing-club.webp",
+      "priceLabel": "£80 a month or £850 a year",
+      "upfront": "£80 a month or £850 a year",
+      "arrangement": "Individual membership",
+      "ongoing": "Couples pay £128 a month or £1,450 a year. Membership covers training and the horses’ day-to-day costs.",
+      "description": "Zoustar Dreams won three times for the club in 2026 and Chaise Longue joined her on the scoresheet under Robert Havlin at Yarmouth. Members can see the horses at work on the Newmarket gallops and enjoy breakfast with the team at La Grange.",
+      "benefits": [
+        "Members receive a share of prize money.",
+        "Apply for owners’ badges on racedays, with a ballot for popular meetings. Couples can apply for two badges.",
+        "Follow entries, declarations and video updates from the yard.",
+        "Receive a welcome pack and membership certificate."
+      ],
+      "url": "https://www.edunlop.com/racing-club.html",
+      "email": "rebecca@eddunlopracing.co.uk",
       "start": "2026-12-21",
       "end": "2027-01-19"
     }
