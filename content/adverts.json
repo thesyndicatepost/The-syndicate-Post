@@ -1941,6 +1941,7 @@
     {
       "category": "flat",
       "slug": "hasmonean-racing-ardad-x-superego",
+      "operatorLogo": "assets/hasmonean-racing-logo.webp",
       "horse": "Ardad × Superego",
       "operator": "Hasmonean Racing",
       "trainer": "Ross Burdon",
@@ -1984,37 +1985,6 @@
       "actionLabel": "View Ardad × Superego shares ↗",
       "start": "2026-12-21",
       "end": "2027-01-19"
-    },
-    {
-      "category": "flat",
-      "slug": "hasmonean-racing-sioux-nation-x-sophistry",
-      "horse": "Sioux Nation × Sophistry",
-      "operator": "Hasmonean Racing",
-      "trainer": "Tom Clover",
-      "thumbnail": "assets/hasmonean-sioux-sophistry.webp",
-      "localGallery": true,
-      "gallery": [
-        [
-          "hasmonean-sioux-sophistry",
-          "Sioux Nation × Sophistry"
-        ]
-      ],
-      "description": "A 2025 bay filly by Sioux Nation out of Sophistry (Make Believe), acquired for €65,000 at Goffs Orby. A half-sister to Windsor winner Irish Fighter, she joins Tom Clover in Newmarket, who also trains her half-sister Ministry. Hasmonean anticipates a July or August 2027 debut over six or seven furlongs.",
-      "arrangement": "Ownership enquiries",
-      "upfront": "Price on enquiry",
-      "ongoing": "Previously £109 per month per 2.5% from 1 March 2027; confirm terms",
-      "priceLabel": "Enquire · previously £2,195 for 2.5%",
-      "details": [
-        "Shares were recently advertised by Hasmonean Racing, but the current horse page no longer displays the purchase-price table. Confirm that shares remain before joining; the following figures are historical published prices, not a confirmed current offer.",
-        "Previously published: 2.5% £2,195 + £109/month; 5% £4,390 + £209/month; 10% £8,780 + £418/month; 25% £21,950 + £999/month. Monthly payments were stated to begin on 1 March 2027.",
-        "The original offer covered acquisition and training costs to 1 March 2027. Confirm availability, the written agreement and all costs directly with the syndicate.",
-        "Call 07930 956867 to enquire."
-      ],
-      "url": "https://hasmoneanracing.com/horses/sioux-nation-x-sophistry/",
-      "actionLabel": "Enquire about Sioux Nation × Sophistry ↗",
-      "start": "2026-12-21",
-      "end": "2027-01-19",
-      "availability": "Availability on enquiry"
     },
     {
       "category": "racing-clubs",
