@@ -1,6 +1,7 @@
 {
   "version": 1,
   "profiles": {
+    "Brian Ellison Racing Club": "brian-ellison-racing-club",
     "Crest Racing": "crest-racing",
     "Dynasty Racing": "dynasty-racing",
     "Emris Racing": "emris-racing",
@@ -1908,6 +1909,29 @@
       "start": "2026-12-21",
       "end": "2027-01-19",
       "email": "info@rtpsyndicate.co.uk"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "brian-ellison-racing-club",
+      "horse": "Brian Ellison Racing Club",
+      "operator": "Brian Ellison Racing Club",
+      "trainer": "Brian Ellison",
+      "thumbnail": "assets/brian-ellison-racing-club.webp",
+      "priceLabel": "£249.99 for 12 months",
+      "upfront": "£249.99",
+      "arrangement": "12 months of club membership",
+      "ongoing": "One payment covers one member aged 18 or over. Membership gives no ownership stake in the horses or entitlement to prize money or sale proceeds.",
+      "description": "Visit Spring Cottage Stables in Norton, near Malton, and follow Brian and Claire Ellison’s runners on the Flat and over jumps. The club’s black and white diamonds have already been carried to more than 70 wins.",
+      "benefits": [
+        "The club currently lists Freddy Robinson, Morty Robinson, Lord Bishop, Sunday River, Langton Wold, Jambearee and Qila. The line-up can change during the year.",
+        "Arrange a private visit to the yard with Claire, subject to availability.",
+        "Receive entries, declarations and Brian’s thoughts on the runners, with updates by WhatsApp and email.",
+        "Apply for owners’ badges when a club horse runs. Places are limited and the club cannot guarantee a badge."
+      ],
+      "url": "https://www.brianellisonracing.co.uk/join",
+      "email": "club@brianellisonracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
     }
   ]
 }
