@@ -22,6 +22,7 @@
     "Robin Hood Racing": "robin-hood-racing",
     "Ruth Carr Racing": "ruth-carr-racing-club",
     "Simonell Racing Club": "simonell-racing-club",
+    "Susan Corbett Racing": "susan-corbett-racing",
     "The Barmy Army": "the-barmy-army",
     "The Smart Set": "the-smart-set",
     "The Yorkshire 9": "the-yorkshire-9",
@@ -2892,6 +2893,145 @@
         "The horses can change during membership. Ask Simonell about the minimum term and how to leave before joining."
       ],
       "url": "https://www.simonellracing.co.uk/#ownership",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "susan-corbett-racing-paragon",
+      "horse": "Paragon",
+      "operator": "Susan Corbett Racing",
+      "trainer": "Susan Corbett",
+      "thumbnail": "assets/corbett-paragon.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/susan-corbett-racing-logo.webp",
+      "gallery": [
+        [
+          "corbett-paragon",
+          "Paragon"
+        ]
+      ],
+      "description": "A son of Churchill out of Winter Beau, Paragon gives the Goodfellow Syndicate an interest in both codes. Susan Corbett has the Flat and hurdles in mind for the gelding, who joined Girsonfield with six runs over hurdles behind him.",
+      "arrangement": "Goodfellow Syndicate",
+      "priceLabel": "Purchase price on enquiry",
+      "upfront": "Purchase price on enquiry",
+      "ongoing": "£120 a month per share",
+      "details": [
+        "Girsonfield lists a monthly fee of £120 per syndicate share, in addition to the one-off cost of buying the share. Call the yard on 07713 651215 to check the percentage, purchase price and remaining availability.",
+        "Owners can visit the yard, receive a weekly newsletter and apply for raceday tickets. The syndicate distributes any annual surplus after expenses in proportion to shares held."
+      ],
+      "url": "https://susancorbettracing.co.uk/goodfellow-partnership/",
+      "actionLabel": "View Goodfellow Syndicate ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "susan-corbett-racing-ebselysees",
+      "horse": "Ebselysees",
+      "operator": "Susan Corbett Racing",
+      "trainer": "Susan Corbett",
+      "thumbnail": "assets/corbett-ebselysees.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/susan-corbett-racing-logo.webp",
+      "gallery": [
+        [
+          "corbett-ebselysees",
+          "Ebselysees"
+        ]
+      ],
+      "description": "Perth proved a happy hunting ground for Ebselysees in the spring of 2026. Rebekah Duffy rode her to victory there in April and Nathan Moscrop followed up at the same track three weeks later, this time by eight lengths. The daughter of Champs Elysees is known as Spud at home.",
+      "arrangement": "Northern Racing Syndicate",
+      "priceLabel": "Purchase price on enquiry",
+      "upfront": "Purchase price on enquiry",
+      "ongoing": "£120 a month per share",
+      "details": [
+        "Girsonfield lists a monthly fee of £120 per syndicate share, in addition to the one-off cost of buying the share. Call the yard on 07713 651215 to check the percentage, purchase price and remaining availability.",
+        "Owners can visit the yard, receive a weekly newsletter and apply for raceday tickets. The syndicate distributes any annual surplus after expenses in proportion to shares held."
+      ],
+      "url": "https://susancorbettracing.co.uk/elementor-12166/",
+      "actionLabel": "View Northern Racing Syndicate ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "susan-corbett-racing-valette",
+      "horse": "Valette",
+      "operator": "Susan Corbett Racing",
+      "trainer": "Susan Corbett",
+      "thumbnail": "assets/corbett-valette.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/susan-corbett-racing-logo.webp",
+      "gallery": [
+        [
+          "corbett-valette",
+          "Valette"
+        ]
+      ],
+      "description": "A ride at Sedgefield persuaded Nathan Moscrop to recommend Valette to Susan Corbett. The mare is by Juke Box Jury out of Quitara and now carries the colours of the syndicate named after the village where she trains.",
+      "arrangement": "Otterburn Racing Syndicate",
+      "priceLabel": "Purchase price on enquiry",
+      "upfront": "Purchase price on enquiry",
+      "ongoing": "£120 a month per share",
+      "details": [
+        "Girsonfield lists a monthly fee of £120 per syndicate share, in addition to the one-off cost of buying the share. Call the yard on 07713 651215 to check the percentage, purchase price and remaining availability.",
+        "Owners can visit the yard, receive a weekly newsletter and apply for raceday tickets. The syndicate distributes any annual surplus after expenses in proportion to shares held."
+      ],
+      "url": "https://susancorbettracing.co.uk/the-otterburn-racing-club/",
+      "actionLabel": "View Otterburn Racing Syndicate ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "susan-corbett-racing-blue-du-neuf",
+      "horse": "Blue du Neuf",
+      "operator": "Susan Corbett Racing",
+      "trainer": "Susan Corbett",
+      "thumbnail": "assets/corbett-blue-du-neuf.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/susan-corbett-racing-logo.webp",
+      "gallery": [
+        [
+          "corbett-blue-du-neuf",
+          "Blue du Neuf"
+        ]
+      ],
+      "description": "Fifth in a 23-runner maiden hurdle over two miles at Navan, Blue du Neuf showed promise in Ireland before moving to Northumberland. The Girsonfield team see a future over fences for this son of Blue Bresil.",
+      "arrangement": "Race4Fun Syndicate",
+      "priceLabel": "Purchase price on enquiry",
+      "upfront": "Purchase price on enquiry",
+      "ongoing": "£120 a month per share",
+      "details": [
+        "Girsonfield lists a monthly fee of £120 per syndicate share, in addition to the one-off cost of buying the share. Call the yard on 07713 651215 to check the percentage, purchase price and remaining availability.",
+        "Owners can visit the yard, receive a weekly newsletter and apply for raceday tickets. The syndicate distributes any annual surplus after expenses in proportion to shares held."
+      ],
+      "url": "https://susancorbettracing.co.uk/elementor-12161/",
+      "actionLabel": "View Race4Fun Syndicate ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "susan-corbett-racing-eclipse-racing-club",
+      "horse": "Eclipse Racing Club",
+      "operator": "Susan Corbett Racing",
+      "trainer": "Susan Corbett",
+      "thumbnail": "assets/susan-corbett-racing-logo.webp",
+      "priceLabel": "£80 a month for both horses",
+      "upfront": "£80 a month for both horses",
+      "arrangement": "Lease membership",
+      "ongoing": "Eclipse advertises £80 a month for one share covering Zhang Fei and Lunar Contact. The yard’s general club rate is £120 a month for 5%. Confirm the current Eclipse fee and percentage with the yard before joining.",
+      "description": "Eclipse Racing Club pairs Zhang Fei, a winner on the Flat and over hurdles, with Lunar Contact. Yard amateur Rebekah Duffy has won a point-to-point on Lunar Contact and twice finished second on him in hunter chases.",
+      "benefits": [
+        "Members follow both horses through a lease arrangement. The membership carries no ownership of the horses.",
+        "Girsonfield offers yard visits, raceday tickets and a weekly newsletter.",
+        "Call 07713 651215 to check availability and membership terms."
+      ],
+      "url": "https://susancorbettracing.co.uk/eclipse-racing-club/",
+      "contact": "Girsonfield",
+      "phone": "07713 651215",
       "start": "2026-12-21",
       "end": "2027-01-19"
     }
