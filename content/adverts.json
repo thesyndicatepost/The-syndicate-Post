@@ -9,6 +9,7 @@
     "Five Star Racing Club": "five-star-racing-club",
     "Hasmonean Racing": "hasmonean-racing",
     "Joe Tickle Racing Club": "joe-tickle-racing-club",
+    "Middleham Park Racing": "middleham-park-racing",
     "Ownaracehorse": "ownaracehorse",
     "Pat Morris Racing": "pat-morris-racing-club",
     "Peak Racing": "peak-racing",
@@ -2159,6 +2160,633 @@
       "url": "https://www.bdrsyndicates.com/horse.php?id=57",
       "actionLabel": "View horse at BDR ↗",
       "email": "colin@bdrsyndicates.com",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-romotoso",
+      "horse": "Romotoso",
+      "operator": "Middleham Park Racing",
+      "trainer": "William Knight",
+      "thumbnail": "assets/mpr-3703.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3703",
+          "Romotoso"
+        ]
+      ],
+      "description": "William Knight plans to give Romotoso a fresh start in 2027 after she went close on her first three outings. The bay filly qualifies for the Great British Bonus and the team have earmarked early-season maidens and novice races for her return.",
+      "arrangement": "Monthly fees start on 1 January 2027",
+      "priceLabel": "£275 for 1.25%",
+      "upfront": "£275",
+      "ongoing": "£58.75 a month from 1 January 2027",
+      "options": [
+        [
+          "1.25%",
+          "£275",
+          "£58.75"
+        ],
+        [
+          "2.5%",
+          "£550",
+          "£112.50"
+        ],
+        [
+          "5%",
+          "£1,100",
+          "£215"
+        ],
+        [
+          "7.5%",
+          "£1,650",
+          "£322.50"
+        ],
+        [
+          "10%",
+          "£2,200",
+          "£395"
+        ],
+        [
+          "15%",
+          "£3,300",
+          "£590"
+        ],
+        [
+          "25%",
+          "£5,500",
+          "£935"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Raceday badges for 1.25% owners are subject to availability.",
+        "Middleham Park advertised 30% remaining on 21 December 2026. Contact Tom Palin on 07909 915079 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,romotoso_3703.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-charlies-cannon",
+      "horse": "Charlie’s Cannon",
+      "operator": "Middleham Park Racing",
+      "trainer": "David O’Meara",
+      "thumbnail": "assets/mpr-3700.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3700",
+          "Charlie’s Cannon"
+        ]
+      ],
+      "description": "Two wins from his first three starts caught the eye of Middleham Park, who paid 31,000 guineas for this chestnut gelding. David O’Meara takes charge, with handicaps over seven furlongs and a mile at York among the options.",
+      "arrangement": "Monthly fees start on 1 January 2027",
+      "priceLabel": "£975 for 2.5%",
+      "upfront": "£975",
+      "ongoing": "£97.50 a month from 1 January 2027",
+      "options": [
+        [
+          "2.5%",
+          "£975",
+          "£97.50"
+        ],
+        [
+          "5%",
+          "£1,950",
+          "£180"
+        ],
+        [
+          "7.5%",
+          "£2,925",
+          "£270"
+        ],
+        [
+          "10%",
+          "£3,900",
+          "£345"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Middleham Park advertised 10% remaining on 21 December 2026. Contact Tim Palin on 07785 745292 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,charlies-cannon_3700.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-jupiter-ammon",
+      "horse": "Jupiter Ammon",
+      "operator": "Middleham Park Racing",
+      "trainer": "Michael and David Easterby",
+      "thumbnail": "assets/mpr-3675.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3675",
+          "Jupiter Ammon"
+        ]
+      ],
+      "description": "A son of New Bay, Jupiter Ammon has shown his best form on turf over a mile and a quarter to a mile and a half. The Easterbys plan to bring him back in the spring after a winter break, with a switch to jumping also a possibility further down the line.",
+      "arrangement": "Monthly fees start on 1 January 2027",
+      "priceLabel": "£350 for 1.25%",
+      "upfront": "£350",
+      "ongoing": "£55 a month from 1 January 2027",
+      "options": [
+        [
+          "1.25%",
+          "£350",
+          "£55"
+        ],
+        [
+          "2.5%",
+          "£700",
+          "£95"
+        ],
+        [
+          "5%",
+          "£1,400",
+          "£175"
+        ],
+        [
+          "7.5%",
+          "£2,100",
+          "£262.50"
+        ],
+        [
+          "10%",
+          "£2,800",
+          "£335"
+        ],
+        [
+          "15%",
+          "£4,200",
+          "£495"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Raceday badges for 1.25% owners are subject to availability.",
+        "Middleham Park advertised 15% remaining on 21 December 2026. Contact Tim Palin on 07785 745292 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,jupiter-ammon_3675.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "national-hunt",
+      "slug": "middleham-park-racing-kartujano",
+      "horse": "Kartujano",
+      "operator": "Middleham Park Racing",
+      "trainer": "Dan Skelton",
+      "thumbnail": "assets/mpr-3708.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3708",
+          "Kartujano"
+        ]
+      ],
+      "description": "Runner-up on his debut at Peppards Castle, Kartujano made no mistake on his second start between the flags at Dromahane. Middleham Park bought him at Sandown’s Tingle Creek Sale for Dan Skelton, who has bumpers in mind early in 2027. Aintree in the spring is a possible target.",
+      "arrangement": "Monthly fees start on 1 January 2027",
+      "priceLabel": "£2,475 for 2.5%",
+      "upfront": "£2,475",
+      "ongoing": "£107.50 a month from 1 January 2027",
+      "options": [
+        [
+          "2.5%",
+          "£2,475",
+          "£107.50"
+        ],
+        [
+          "5%",
+          "£4,950",
+          "£210"
+        ],
+        [
+          "7.5%",
+          "£7,425",
+          "£315"
+        ],
+        [
+          "10%",
+          "£9,900",
+          "£380"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Middleham Park advertised 12.5% remaining on 21 December 2026. Contact Tom Palin on 07909 915079 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,kartujano_3708.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-el-caballo-x-just-jealous-filly",
+      "horse": "El Caballo × Just Jealous filly",
+      "operator": "Middleham Park Racing",
+      "trainer": "Rod Millman",
+      "thumbnail": "assets/mpr-3709.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3709",
+          "El Caballo × Just Jealous filly"
+        ]
+      ],
+      "description": "Rod Millman stayed an extra day at Tattersalls to secure this bay yearling for 32,000 guineas. One of El Caballo’s first crop, she qualifies for the Great British Bonus and could take in the Redcar Two Year Old Trophy later in the season.",
+      "arrangement": "Monthly fees start on 1 March 2027",
+      "priceLabel": "£1,250 for 2.5%",
+      "upfront": "£1,250",
+      "ongoing": "£107.50 a month from 1 March 2027",
+      "options": [
+        [
+          "2.5%",
+          "£1,250",
+          "£107.50"
+        ],
+        [
+          "5%",
+          "£2,500",
+          "£210"
+        ],
+        [
+          "7.5%",
+          "£3,750",
+          "£315"
+        ],
+        [
+          "10%",
+          "£5,000",
+          "£380"
+        ],
+        [
+          "15%",
+          "£7,500",
+          "£565"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Middleham Park advertised 17.5% remaining on 21 December 2026. Contact Tim Palin on 07785 745292 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,el-caballo-ex-just-jealous-filly_3709.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-lope-y-fernandez-x-lory-colt",
+      "horse": "Lope Y Fernandez × Lory colt",
+      "operator": "Middleham Park Racing",
+      "trainer": "Richard Hannon",
+      "thumbnail": "assets/mpr-3701.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3701",
+          "Lope Y Fernandez × Lory colt"
+        ]
+      ],
+      "description": "This chestnut yearling gives Richard Hannon a couple of valuable sales races to aim at. Bought for £45,000, he qualifies for Newbury’s Super Sprint, with Harry’s Half Million at York another possibility in August.",
+      "arrangement": "Monthly fees start on 1 March 2027",
+      "priceLabel": "£1,800 for 2.5%",
+      "upfront": "£1,800",
+      "ongoing": "£107.50 a month from 1 March 2027",
+      "options": [
+        [
+          "2.5%",
+          "£1,800",
+          "£107.50"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Middleham Park advertised 5% remaining on 21 December 2026. Contact Tim Palin on 07785 745292 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,lope-y-fernandez-ex-lory-colt_3701.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-sergei-prokofiev-x-queenoftheclyde-colt",
+      "horse": "Sergei Prokofiev × Queenoftheclyde colt",
+      "operator": "Middleham Park Racing",
+      "trainer": "Karl Burke",
+      "thumbnail": "assets/mpr-3695.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3695",
+          "Sergei Prokofiev × Queenoftheclyde colt"
+        ]
+      ],
+      "description": "Karl Burke’s bay yearling is a full brother to Song Of The Clyde, a winner of Harry’s Half Million at York for Middleham Park. The team went to 155,000 guineas for the colt and have been particularly taken with his temperament during his early education in Middleham.",
+      "arrangement": "Monthly fees start on 1 March 2027",
+      "priceLabel": "£2,312.50 for 1.25%",
+      "upfront": "£2,312.50",
+      "ongoing": "£55 a month from 1 March 2027",
+      "options": [
+        [
+          "1.25%",
+          "£2,312.50",
+          "£55"
+        ],
+        [
+          "2.5%",
+          "£4,625",
+          "£97.50"
+        ],
+        [
+          "5%",
+          "£9,250",
+          "£180"
+        ],
+        [
+          "7.5%",
+          "£13,875",
+          "£270"
+        ],
+        [
+          "10%",
+          "£18,500",
+          "£345"
+        ],
+        [
+          "15%",
+          "£27,750",
+          "£510"
+        ],
+        [
+          "25%",
+          "£46,250",
+          "£825"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Raceday badges for 1.25% owners are subject to availability.",
+        "Middleham Park advertised 57.5% remaining on 21 December 2026. Contact Tim Palin on 07785 745292 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,sergei-prokofiev-ex-queenoftheclyde-colt_3695.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-churchill-x-stacey-sutton-colt",
+      "horse": "Churchill × Stacey Sutton colt",
+      "operator": "Middleham Park Racing",
+      "trainer": "Charlie Johnston",
+      "thumbnail": "assets/mpr-3698.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3698",
+          "Churchill × Stacey Sutton colt"
+        ]
+      ],
+      "description": "Charlie Johnston and Middleham Park have already enjoyed big days together with Lazy Griff. Their latest prospect is a bay yearling by Churchill, whose early work has seen him just as happy leading a canter as settling in behind.",
+      "arrangement": "Monthly fees start on 1 March 2027",
+      "priceLabel": "£2,700 for 2.5%",
+      "upfront": "£2,700",
+      "ongoing": "£112.50 a month from 1 March 2027",
+      "options": [
+        [
+          "2.5%",
+          "£2,700",
+          "£112.50"
+        ],
+        [
+          "5%",
+          "£5,400",
+          "£215"
+        ],
+        [
+          "7.5%",
+          "£8,100",
+          "£322.50"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Middleham Park advertised 7.5% remaining on 21 December 2026. Contact Tim Palin on 07785 745292 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,churchill-ex-stacey-sutton-colt_3698.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-good-guess-x-newtown-pippin-filly",
+      "horse": "Good Guess × Newtown Pippin filly",
+      "operator": "Middleham Park Racing",
+      "trainer": "Richard Hannon",
+      "thumbnail": "assets/mpr-3683.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3683",
+          "Good Guess × Newtown Pippin filly"
+        ]
+      ],
+      "description": "This bay yearling is a half-sister to Felix Natalis, placed in the Listed Rockingham Stakes at York as a two-year-old. Middleham Park has arranged a chance for owners to see the filly at Richard Hannon’s yard on 27 February 2027.",
+      "arrangement": "Monthly fees start on 1 March 2027",
+      "priceLabel": "£1,500 for 1.25%",
+      "upfront": "£1,500",
+      "ongoing": "£55 a month from 1 March 2027",
+      "options": [
+        [
+          "1.25%",
+          "£1,500",
+          "£55"
+        ],
+        [
+          "2.5%",
+          "£3,000",
+          "£107.50"
+        ],
+        [
+          "5%",
+          "£6,000",
+          "£210"
+        ],
+        [
+          "7.5%",
+          "£9,000",
+          "£315"
+        ],
+        [
+          "10%",
+          "£12,000",
+          "£380"
+        ],
+        [
+          "15%",
+          "£18,000",
+          "£565"
+        ],
+        [
+          "25%",
+          "£30,000",
+          "£885"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Raceday badges for 1.25% owners are subject to availability.",
+        "Middleham Park advertised 50% remaining on 21 December 2026. Contact Tim Palin on 07785 745292 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,good-guess-ex-newtown-pippin-filly_3683.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-showcasing-x-diamond-blaise-filly",
+      "horse": "Showcasing × Diamond Blaise filly",
+      "operator": "Middleham Park Racing",
+      "trainer": "Archie Watson",
+      "thumbnail": "assets/mpr-3707.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3707",
+          "Showcasing × Diamond Blaise filly"
+        ]
+      ],
+      "description": "A full sister to Dubai Jewel, this bay yearling has the Newbury Super Sprint on her list of possible targets. Middleham Park have won the race with Eddie’s Boy and Anthelia, and Archie Watson’s filly also qualifies for the Great British Bonus.",
+      "arrangement": "Monthly fees start on 1 March 2027",
+      "priceLabel": "£600 for 1.25%",
+      "upfront": "£600",
+      "ongoing": "£56.25 a month from 1 March 2027",
+      "options": [
+        [
+          "1.25%",
+          "£600",
+          "£56.25"
+        ],
+        [
+          "2.5%",
+          "£1,200",
+          "£107.50"
+        ],
+        [
+          "5%",
+          "£2,400",
+          "£210"
+        ],
+        [
+          "7.5%",
+          "£3,600",
+          "£315"
+        ],
+        [
+          "10%",
+          "£4,800",
+          "£380"
+        ],
+        [
+          "15%",
+          "£7,200",
+          "£565"
+        ],
+        [
+          "25%",
+          "£12,000",
+          "£885"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Raceday badges for 1.25% owners are subject to availability.",
+        "Middleham Park advertised 25% remaining on 21 December 2026. Contact Tom Palin on 07909 915079 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,showcasing-ex-diamond-blaise-filly_3707.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "flat",
+      "slug": "middleham-park-racing-dragon-symbol-x-kisses-of-fire-filly",
+      "horse": "Dragon Symbol × Kisses of Fire filly",
+      "operator": "Middleham Park Racing",
+      "trainer": "Archie Watson",
+      "thumbnail": "assets/mpr-3680.webp",
+      "localGallery": true,
+      "operatorLogo": "assets/middleham-park-racing-logo.webp",
+      "gallery": [
+        [
+          "mpr-3680",
+          "Dragon Symbol × Kisses of Fire filly"
+        ]
+      ],
+      "description": "Archie Watson’s grey yearling brings together the speed of Dragon Symbol and a dam by Mehmas. Middleham Park picked her up for £26,000 at the Goffs UK Premier Yearling Sale and she qualifies for the Great British Bonus.",
+      "arrangement": "Monthly fees start on 1 March 2027",
+      "priceLabel": "£600 for 1.25%",
+      "upfront": "£600",
+      "ongoing": "£55 a month from 1 March 2027",
+      "options": [
+        [
+          "1.25%",
+          "£600",
+          "£55"
+        ],
+        [
+          "2.5%",
+          "£1,200",
+          "£107.50"
+        ],
+        [
+          "5%",
+          "£2,400",
+          "£210"
+        ],
+        [
+          "7.5%",
+          "£3,600",
+          "£315"
+        ],
+        [
+          "10%",
+          "£4,800",
+          "£380"
+        ]
+      ],
+      "details": [
+        "The upfront cost includes the purchase, agent’s commission, vetting, transport and training until monthly fees begin.",
+        "Raceday badges for 1.25% owners are subject to availability.",
+        "Middleham Park advertised 12.5% remaining on 21 December 2026. Contact Tom Palin on 07909 915079 to check availability."
+      ],
+      "url": "https://www.middlehamparkracing.net/horses/view,dragon-symbol-ex-kisses-of-fire-filly_3680.htm",
+      "actionLabel": "View at Middleham Park Racing ↗",
       "start": "2026-12-21",
       "end": "2027-01-19"
     }
