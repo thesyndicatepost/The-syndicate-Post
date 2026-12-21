@@ -7,6 +7,7 @@
     "Emris Racing": "emris-racing",
     "Five Star Racing Club": "five-star-racing-club",
     "Hasmonean Racing": "hasmonean-racing",
+    "Joe Tickle Racing Club": "joe-tickle-racing-club",
     "Ownaracehorse": "ownaracehorse",
     "Pat Morris Racing": "pat-morris-racing-club",
     "Peak Racing": "peak-racing",
@@ -2011,6 +2012,37 @@
       "start": "2026-12-21",
       "end": "2027-01-19",
       "availability": "Availability on enquiry"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "joe-tickle-racing-club",
+      "horse": "Joe Tickle Racing Club",
+      "operator": "Joe Tickle Racing Club",
+      "trainer": "Joe Tickle",
+      "thumbnail": "assets/joe-tickle-racing-club.webp",
+      "priceLabel": "£50 a month or £500 a year",
+      "upfront": "£50 a month or £500 a year",
+      "arrangement": "Club membership",
+      "ongoing": "Pay monthly in advance or save £100 by paying for a full year upfront. The annual plan renews automatically unless cancelled.",
+      "offer": {
+        "until": "2026-12-31",
+        "priceLabel": "£120 for 3 months until 31 Dec",
+        "upfront": "£120 for 3 months",
+        "ongoing": "Buy by 31 December 2026 for yourself or as a gift. This one-off Christmas membership does not renew. The usual options are £50 a month or £500 a year."
+      },
+      "description": "From a sprinter at Bath to a seasoned chaser heading into point-to-points, Joe Tickle Racing Club gives members six horses to follow from the family yard at Lower Ford in Devon.",
+      "benefits": [
+        "The club currently lists Moonhall Lass, The Padster, Clemco’s Revenge, Sparkling Water, It’s A Mugs Game and School For Scandal.",
+        "Use The Enclosure app for updates from Joe, entries, declarations and race reports.",
+        "Enter the ballot for owners’ badges when a club horse runs. Places are limited.",
+        "Visit the yard to meet the full string and join fellow members at two annual events, including a summer barbecue.",
+        "When a club horse wins, members enter a raffle for part of the prize money. There is no guaranteed payout."
+      ],
+      "url": "https://www.joetickleracing.co.uk/racing-club",
+      "contact": "Joe Tickle",
+      "phone": "07791 651 771",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
     }
   ]
 }
