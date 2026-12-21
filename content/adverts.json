@@ -13,7 +13,9 @@
     "Ruth Carr Racing": "ruth-carr-racing-club",
     "The Smart Set": "the-smart-set",
     "URSA Major Racing": "ursa-major-racing",
-    "Wise Choice Racing": "wise-choice-racing"
+    "Wise Choice Racing": "wise-choice-racing",
+    "The Barmy Army": "the-barmy-army",
+    "The Yorkshire 9": "the-yorkshire-9"
   },
   "adverts": [
     {
@@ -1226,6 +1228,50 @@
       "email": "racingadmin@rebeccamenziesracing.co.uk",
       "start": "2026-12-20",
       "end": "2027-01-18"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "the-barmy-army",
+      "horse": "The Barmy Army",
+      "operator": "The Barmy Army",
+      "trainer": "Micky Hammond & Becky Smith",
+      "thumbnail": "assets/the-barmy-army.webp",
+      "priceLabel": "£80 a month, all in",
+      "upfront": "£80",
+      "arrangement": "All-inclusive monthly fee",
+      "ongoing": "The all-in fee is paid monthly. Ask the racing office about the minimum term before joining.",
+      "description": "Follow Denis The Badger from the gallops at Middleham to the racecourse with The Barmy Army. Members can visit the yard and keep up with his training through the group chat.",
+      "benefits": [
+        "A son of Frontiersman out of Sundays Best, Denis The Badger made his racecourse debut in a bumper at Market Rasen in April 2026. Look out for the pink jacket with dark blue braces and a quartered cap.",
+        "Meet the team at Oakwood Stables in Middleham on an arranged yard visit.",
+        "Follow training news and race plans in the members’ chat."
+      ],
+      "url": "https://www.instagram.com/newacornracing/",
+      "email": "hayley@mickyhammondracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "the-yorkshire-9",
+      "horse": "The Yorkshire 9",
+      "operator": "The Yorkshire 9",
+      "trainer": "Micky Hammond & Becky Smith",
+      "thumbnail": "assets/the-yorkshire-9.webp",
+      "priceLabel": "£99 for 12 months",
+      "upfront": "£99",
+      "arrangement": "12 months of membership",
+      "ongoing": "One payment covers the full year, with no monthly instalments.",
+      "description": "The Yorkshire 9 takes its name from the county’s nine racecourses. Members follow Bodygroove, a Flat winner who has also raced over hurdles in the club’s yellow and light blue colours.",
+      "benefits": [
+        "By Iffraaj out of Groovejet, Bodygroove has taken his Flat experience over jumps. He carried the club’s colours over hurdles at Catterick in December 2026.",
+        "The club aims to visit all nine Yorkshire tracks. Race plans depend on the horse and suitable fixtures.",
+        "Ask the club about its welcome pack, mornings at the yard and raceday arrangements."
+      ],
+      "url": "https://www.instagram.com/theyorkshire9racing/",
+      "email": "hayley@mickyhammondracing.co.uk",
+      "start": "2026-12-21",
+      "end": "2027-01-19"
     }
   ]
 }

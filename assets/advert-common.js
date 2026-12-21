@@ -16,7 +16,7 @@
   list.style.paddingLeft='1.2em';
   for(const benefit of a.benefits) list.append(el('li',benefit));
   c.append(list);
-  const join=el('a',a.url.startsWith('https://chat.whatsapp.com/') ? 'Join the club WhatsApp ↗' : 'Apply on the club website ↗','sh-btn');
+  const join=el('a',a.url.startsWith('https://chat.whatsapp.com/') ? 'Join the club WhatsApp ↗' : a.url.startsWith('https://www.instagram.com/') ? 'Enquire on Instagram ↗' : 'Apply on the club website ↗','sh-btn');
   join.href=a.url;
   join.target='_blank';
   join.rel='noopener noreferrer';
