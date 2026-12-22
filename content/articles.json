@@ -2,6 +2,102 @@
   "version": 1,
   "articles": [
     {
+      "slug": "ross-burdon-mesaafi",
+      "title": "From Frankel to Dubai: The Rise of Ross Burdon",
+      "category": "Interviews",
+      "date": "2026-12-22",
+      "author": "Mark Wilson",
+      "featured": true,
+      "summary": "Speaking to The Syndicate Post from Dubai, Ross Burdon reflects on his journey from Sir Henry Cecil’s Warren Place to Meydan and the syndicated stable star Mesaafi who helped launch his training career.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "When Ross Burdon took the plunge and set up as a trainer, he started with just three horses. Two of them he had bought and syndicated himself. One of those was Mesaafi.",
+            "Speaking to The Syndicate Post from Dubai, Burdon reflects on how the horse that helped launch his training career has taken him and his owners to the international stage. “Mesaafi has been brilliant for us,” he tells us."
+          ]
+        },
+        {
+          "heading": "From Pontefract to Warren Place",
+          "paragraphs": [
+            "Burdon’s love of racing began with trips to Pontefract with his grandad, a man who would spend much of his time watching racing in the bookmakers when it wasn’t available on terrestrial television.",
+            "Like so many youngsters drawn to the sport, he initially wanted to be a jockey. But when it became clear that the dream was not going to materialise, he switched his focus to learning as much as he could and working his way up the ladder.",
+            "Working for Sir Henry Cecil at Warren Place proved a defining experience. It was an extraordinary period in the yard’s history, with the likes of Frankel, Twice Over and Midday among the horses Burdon was able to learn from.",
+            "“He was a huge inspiration to me, softly spoken, never panicked and always, always patient.” — Ross Burdon",
+            "Burdon admits that even those working at Warren Place at the time did not fully appreciate just how special that era was. It left him with an ambition to one day compete regularly at the sport’s biggest meetings."
+          ]
+        },
+        {
+          "heading": "A leap of faith",
+          "paragraphs": [
+            "“Starting up training on my own was a huge leap of faith,” Burdon tells us. He never doubted his own ability, but persuading people to trust a new trainer in such a difficult industry was another matter.",
+            "Of his first three horses, he had purchased two himself at the sales before syndicating them. Had the shares not sold, or the horses failed to deliver on the track, his training career could have been over before it had really begun.",
+            "“Luckily one of them was Mesaafi,” he tells The Syndicate Post."
+          ]
+        },
+        {
+          "heading": "Building a business",
+          "paragraphs": [
+            "What began as a 1% syndicate has brought new owners into the yard. Some have gone on to buy much larger shares in other horses, while a couple have even sent Burdon horses of their own.",
+            "Behind the scenes, his fiancée Hollie is a key part of the operation. As well as working in the yard each morning, she looks after the office, while Burdon regularly rides four or five lots. Their hands-on approach has helped keep staffing costs manageable in the early stages of a new business."
+          ]
+        },
+        {
+          "heading": "Finding value at the sales",
+          "paragraphs": [
+            "“There is no secret formula when it comes to the sales, for every Mesaafi there is a disappointment,” Burdon says. But the yard has enjoyed plenty of success. Dust Cover, bought for 7,500 guineas, has already won four races and been placed three times for the yard. Seventy, Ernie’s Valentine and Waistcoat have all become multiple winners since being picked up at the sales.",
+            "His approach is to identify where there might be scope for improvement: perhaps a change of scenery away from a larger yard, or a horse whose form has not yet reflected its potential."
+          ]
+        },
+        {
+          "heading": "The horse that started it all",
+          "paragraphs": [
+            "Mesaafi has already provided Burdon with a remarkable list of firsts. He was his first runner, at Newmarket’s Craven meeting on the Rowley Mile, and his first winner, in a race televised on ITV as part of the Sky Bet Sunday Series.",
+            "He was also the trainer’s first runner at Ascot, before becoming his first international runner and winner in Dubai.",
+            "“It’s safe to say he has rightly got a special place in my heart and very much the stable star.” — Ross Burdon"
+          ]
+        },
+        {
+          "heading": "A journey shared",
+          "paragraphs": [
+            "Mesaafi has now won seven races for Burdon, but what makes the story particularly satisfying is that the same people who backed the trainer from the start have been able to enjoy the journey with him.",
+            "From memorable days at Ascot to the winners’ enclosure at Meydan, those initial 1% shares have provided their owners with experiences they could only have dreamed of when the syndicate was first formed.",
+            "“It has been brilliant to be able to share his success with people who put their faith in us right from the start.” — Ross Burdon"
+          ]
+        },
+        {
+          "heading": "Looking to the future",
+          "paragraphs": [
+            "Burdon tells us the next milestone could come on New Year’s Day at Meydan, when Mesaafi is likely to become his first Group race runner. It would be another significant step in a training career still in its early stages.",
+            "Looking five years ahead, Burdon hopes to improve the quality and size of his string without growing too quickly. He wants runners at festival meetings and on Saturdays to become the norm rather than the exception.",
+            "“Winning anywhere is great, but the bigger the stage the better it feels!” — Ross Burdon",
+            "The rise of Ross Burdon offers a reminder of what shared racehorse ownership can do. For a new trainer, it can provide the opportunity to build a business. For owners, it can mean being part of a story from its very first chapter.",
+            "Ross tells us RB Racing has a couple of youngsters to syndicate, with details coming soon. For ownership enquiries, get in touch with Ross:",
+            "rossburdonracing@outlook.com"
+          ]
+        },
+        {
+          "heading": "Syndicates in the yard",
+          "paragraphs": [
+            "Explore the syndicates with horses in training with Ross Burdon:",
+            "RB Racing",
+            "Crest Racing",
+            "Hasmonean Racing",
+            "Quest Thoroughbreds",
+            "Racing To Profit Syndicate",
+            "Vesper Solis Racing",
+            "View shares available on The Syndicate Post"
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/ross-burdon-mesaafi.webp",
+        "alt": "Ross Burdon with his stable star Mesaafi at Meydan.",
+        "credit": "Courtesy of Ross Burdon."
+      },
+      "staticPath": "story-ross-burdon-mesaafi"
+    },
+    {
       "slug": "winning-connections-21-december-2026",
       "title": "Magnificent seven for Nobody Told Me as syndicates enjoy another successful Monday",
       "category": "Winning Connections",
