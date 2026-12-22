@@ -8,6 +8,18 @@
     if (female) female.textContent = age < 5 ? 'filly' : 'mare';
   });
 
+  // Direct horse links should work even when the trainer panel starts closed.
+  function revealListing() {
+    const target = document.getElementById(location.hash.slice(1));
+    const yard = target?.closest('details.yard');
+    if (yard && !yard.open) {
+      yard.open = true;
+      target.scrollIntoView({block: 'start'});
+    }
+  }
+  window.addEventListener('hashchange', revealListing);
+  revealListing();
+
   const form = document.getElementById('listing-form');
   const draft = document.getElementById('draft');
   const text = draft.querySelector('textarea');

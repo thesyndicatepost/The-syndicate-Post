@@ -11,10 +11,35 @@
 .opportunities .action:hover,.opportunities button:hover{background:var(--button-hover)}
 .opportunities .types{justify-content:flex-start;gap:2px 26px;margin:24px 0 32px;border-block:1px solid var(--line)}
 .types a{padding:10px 0;font-size:15px}
-.yard,.cards,.other,#listing-form{display:grid;gap:18px}
-.yard{align-items:center;grid-template-columns:1.12fr 1.18fr auto;padding:18px 0 22px;gap:24px;font-size:15px}
-.yard h3{margin:4px 0}
-.yard>p,.pedigree,.note,.other p{color:var(--muted)}
+.cards,.other,#listing-form{display:grid;gap:18px}
+.yard{margin-top:18px;scroll-margin-top:16px}
+.yard summary{display:flex;align-items:center;gap:24px;list-style:none;cursor:pointer;background:var(--surface);padding:18px 20px;border:1px solid var(--line);border-top:3px solid var(--gold);font-size:15px}
+.yard summary::-webkit-details-marker{display:none}
+.yard summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.yard summary img{width:82px;height:auto;border:1px solid var(--line);border-radius:6px}
+.yard-title,.yard-offer{display:grid;gap:3px;line-height:1.4;color:var(--muted)}
+.trainer-name{font:28px/1.1 var(--serif);color:var(--ink)}
+.yard-offer{flex:1;border-left:1px solid var(--line);padding-left:24px}
+.yard-offer strong{color:var(--ink);font-size:16px}
+.yard-toggle{display:flex;align-items:center;gap:14px;color:var(--gold);font-weight:700}
+.yard-toggle:after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+.yard[open] .yard-toggle:after{transform:translateY(3px) rotate(225deg)}
+.yard summary:hover .yard-toggle{text-decoration:underline;text-underline-offset:4px}
+.yard:not([open]) .hide-yard,.yard[open] .show-yard{display:none}
+.yard-profile{display:grid;grid-template-columns:1.85fr 1fr;gap:32px;margin:26px 0}
+.yard-profile p+p{margin-top:12px}
+.yard-profile aside{border-left:1px solid var(--line);padding-left:24px}
+.yard-profile aside a{display:block;width:fit-content;margin-top:10px}
+@media(max-width:960px){
+  .yard summary{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:15px}
+  .yard summary img{width:clamp(62px,18vw,82px)}
+  .yard-offer,.yard-toggle{grid-column:1/-1}
+  .yard-offer{border:0;border-top:1px solid var(--line);padding:12px 0 0}
+  .yard-toggle{justify-content:space-between}
+  .yard-profile{grid-template-columns:minmax(0,1fr);gap:18px;margin:20px 0}
+  .yard-profile aside{border:0;border-top:1px solid var(--line);padding:18px 0 0}
+}
+.pedigree,.note,.other p{color:var(--muted)}
 .shortlist{display:none}
 .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
 .horse{display:flex;flex-direction:column;padding:22px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold)}
@@ -43,9 +68,9 @@
 #draft .action{margin:4px 4px 4px 0}
 #draft #copy{background:white;border-color:var(--gold)}
 @media(max-width:960px){
-  .yard{grid-template-columns:1fr 1fr;gap:12px}
-  .yard>p{grid-column:1/-1;grid-row:2}
-  .shortlist{display:flex;flex-wrap:wrap;gap:6px 15px;font-size:14px;margin-bottom:15px}
+  .yard[open] .yard-offer span{display:none}
+  .shortlist{display:flex;flex-wrap:wrap;gap:0 15px;font-size:14px;margin-top:5px;border-bottom:1px solid var(--line)}
+  .shortlist a{display:inline-flex;align-items:center;min-height:44px}
   .cards{grid-template-columns:1fr}
   .horse .pedigree{min-height:0}
   .horse .result{display:flex;flex-wrap:wrap;gap:5px 14px;align-items:center}
@@ -55,15 +80,12 @@
   .opportunities h2{font-size:28px}
   .opportunities .types{gap:4px 13px;font-size:14px;margin:16px 0 23px}
   .types a{font-size:14px}
-  .other,.yard,#listing-form{grid-template-columns:minmax(0,1fr)}
-  .yard{padding:6px 0 16px}
+  .other,#listing-form{grid-template-columns:minmax(0,1fr)}
   .horse,#listing-form,#draft{padding:16px}
   .horse .result{display:grid;gap:2px}
   .other section+section{padding-top:20px;border-top:1px solid var(--line)}
 }
 
-.yard-brand{display:flex;gap:14px;align-items:center}
-.yard-brand img{width:clamp(68px,7vw,88px);height:auto;flex:none;border:1px solid var(--line);border-radius:6px;background:#fff}
 .horse-photo{display:block;margin:-22px -22px 18px;cursor:zoom-in}
 .horse-photo img{display:block;width:100%;height:auto;aspect-ratio:1.39;object-fit:cover}
 #nanny-park .horse-photo img{object-position:center 23%}
