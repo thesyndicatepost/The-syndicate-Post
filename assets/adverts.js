@@ -287,6 +287,59 @@
         detail.replaceChildren(article);
         return;
       }
+      // Map each trainer once, using the training yard rather than the syndicate office.
+      // Add alternate advert names to the same row. Unknown yards stay in All locations.
+      const yards = new Map();
+      const trainerKey = name => name.trim().toLowerCase().replaceAll('’', "'").replace(/\s+and\s+/g, ' & ');
+      function yard(region, place, ...trainers) {
+        for (const name of trainers) yards.set(trainerKey(name), {region, place});
+      }
+      yard('East Midlands', 'Adstone, Northamptonshire', 'Billy Aprahamian');
+      yard('East Midlands', 'Newark, Nottinghamshire', 'Joey Ramsden');
+      yard('East of England', 'Newmarket, Suffolk', 'Oli Rix', 'Ross Burdon', 'Dylan Cunha',
+        'James Owen', 'William Knight', 'Ed Dunlop');
+      yard('North East', 'Denton, County Durham', 'Michael Dods');
+      yard('North East', 'Mordon, County Durham', 'Rebecca Menzies');
+      yard('North East', 'Otterburn, Northumberland', 'Susan Corbett');
+      yard('North West', 'Prescot, Merseyside', 'Patrick Morris', 'Pat Morris');
+      yard('Scotland', 'Carrutherstown, Dumfries and Galloway', 'Iain Jardine');
+      yard('Scotland', 'Galashiels, Scottish Borders', 'Katie Scott', 'Katie Scott (Arabica Queen)');
+      yard('South East', 'Edgcote, near Banbury, Oxfordshire', 'Ben Case');
+      yard('South East', 'Epsom, Surrey', 'Jim Boyle');
+      yard('South East', 'Lambourn, Berkshire', 'Nicky Henderson');
+      yard('South East', 'Upper Lambourn, Berkshire', 'Archie Watson');
+      yard('South East', 'West Ilsley, Berkshire', 'Jack Channon');
+      yard('South West', 'Near Cheltenham, Gloucestershire', 'Fergal O’Brien');
+      yard('South West', 'Kentisbeare, Devon', 'Rod Millman');
+      yard('South West', 'Longburton, Dorset', 'Daisy Hitchins');
+      yard('South West', 'Near Marlborough, Wiltshire', 'Emma Lavelle', 'Richard Hannon');
+      yard('South West', 'Mosterton, Dorset', 'Anthony Honeyball');
+      yard('South West', 'Rockley, Wiltshire', 'Dan Horsford');
+      yard('South West', 'Stow-on-the-Wold, Gloucestershire', 'David Killahena & Graeme McPherson');
+      yard('South West', 'Sutton Veny, Wiltshire', 'Max Comley');
+      yard('South West', 'Near Tiverton, Devon', 'Joe Tickle');
+      yard('Wales', 'Penhow, Newport', 'Rob Stephens', 'Robert Stephens');
+      yard('West Midlands', 'Alcester, Warwickshire', 'Dan Skelton');
+      yard('West Midlands', 'Billingsley, Shropshire', 'Alastair Ralph');
+      yard('West Midlands', 'Woolhope, Herefordshire', 'Tom Lacey');
+      yard('Yorkshire', 'Guiseley, West Yorkshire', 'Sam England');
+      yard('Yorkshire', 'Kirklevington, North Yorkshire', 'Jessica Bedi');
+      yard('Yorkshire', 'Malton, North Yorkshire', 'Richard & Peter Fahey', 'Ollie Pears');
+      yard('Yorkshire', 'Middleham, North Yorkshire', 'Micky Hammond & Becky Smith', 'Karl Burke', 'Charlie Johnston');
+      yard('Yorkshire', 'Norton, North Yorkshire', 'Craig Lidster', 'Brian Ellison');
+      yard('Yorkshire', 'Sheriff Hutton, North Yorkshire', 'Mick & David Easterby', 'Michael & David Easterby');
+      yard('Yorkshire', 'Stillington, North Yorkshire', 'Ruth Carr');
+      yard('Yorkshire', 'Thirsk, North Yorkshire', 'Bryan & Beth Smart');
+      yard('Yorkshire', 'Upper Helmsley, North Yorkshire', 'David O’Meara');
+
+      const yardFor = ad => yards.get(trainerKey(ad.trainer));
+      function trainerLabel(ad) {
+        if (ad.trainer === 'To be confirmed') return 'Trainer to be confirmed';
+        const prefix = ad.clubName ? ad.horse : 'Trainer';
+        const place = yardFor(ad)?.place;
+        return prefix + ' · ' + ad.trainer + (place ? ' · ' + place : '');
+      }
+
       const groups = new Map(Array.from(sections, section => [section.id, []]));
       for (const ad of adverts) {
         // Set category to flat, national-hunt or racing-clubs in content/adverts.json.
@@ -313,7 +366,7 @@
           }
           link.href = '/shares/' + ad.slug;
           const info = el('div');
-          info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.priceLabel || ad.upfront));
+          info.append(el('h3', ad.horse), el('small', trainerLabel(ad)), el('strong', ad.priceLabel || ad.upfront));
           link.append(info, el('span', 'View full listing →', 'sh-btn'));
           preview.append(link);
           return preview;
@@ -329,7 +382,7 @@
             logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
           } else if(ad.profileImage || ad.seasonImage){logo.src=ad.profileImage || ad.seasonImage;logo.style.cssText='aspect-ratio:1;object-fit:cover';} else if(ad.peakListing){logo.src='assets/peak-haydock.webp';logo.style.cssText='aspect-ratio:1;object-fit:cover';} else logo.src = ad.thumbnail;
           const info = el('div');
-          info.append(el('h3', ad.horse), el('small', 'Trainer · ' + ad.trainer), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
+          info.append(el('h3', ad.horse), el('small', trainerLabel(ad)), el('strong', ad.photo ? ad.upfront+' for '+ad.arrangement.split(' ')[0] : ad.priceLabel || ad.upfront));
           if (ad.photo) info.append(el('small',ad.ongoing+(ad.remaining == null ? (ad.monthlyFrom ? ' from '+new Date(ad.monthlyFrom+'T12:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric'}) : '') : ' · '+ad.remaining+'% left')));
           if(ad.clubName){
             const brand=operatorLogo(ad,'64px');
@@ -338,7 +391,6 @@
             images.append(logo,brand);
             link.append(images);
             info.querySelector('h3').textContent=ad.clubName;
-            info.querySelector('small').textContent=ad.horse+' · '+ad.trainer;
           }else if(ad.localGallery) info.append(el('small',ad.ongoing));
           if(ad.clubName && christmasActive(ad)) {
             const offer=christmasBanner('Christmas offer · Join for one month');
@@ -382,10 +434,14 @@
         const info = el('span', undefined, 'sh-group-info');
         const prices = horses.map(ad => /^£[\d,]+(?:\.\d{1,2})?$/.test(ad.upfront.trim())
           ? Number(ad.upfront.replace(/[£,]/g, '')) : NaN);
-        const count = horses.some(ad => ad.availability === 'Availability on enquiry') ? horses.length + ' listings · confirm availability' : horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
+        const count = horses.some(ad => ad.availability === 'Availability on enquiry') ? horses.length + (horses.length === 1 ? ' listing' : ' listings') + ' · confirm availability' : horses.length === 1 ? '1 horse available' : horses.length + ' horses available';
         if(first.brandImage) info.append(wcrLogo());
         info.append(el('span', first.operator, 'sh-group-name'), el('span', count));
-        if(first.profileImage) info.append(el('span','Leases from £34 per month'));
+        if (first.profileImage) {
+          const leases = horses.map(ad => Number(ad.priceLabel?.match(/£([0-9.]+) per month/)?.[1]));
+          if (horses.length === 1) info.append(el('span', first.priceLabel));
+          else if (leases.every(Number.isFinite)) info.append(el('span', 'Leases from £' + Math.min(...leases) + ' per month'));
+        }
         else if(first.seasonImage) info.append(el('span','Seasonal club shares from £'+Math.min(...prices)));
         else if(first.peakListing) info.append(el('span',first.priceLabel));
         else if (prices.every(Number.isFinite)) {
@@ -410,9 +466,7 @@
       }
 
       const operatorName = name => name.trim().replace(/^the\s+/i, '');
-      for (const section of sections) {
-        const ads = groups.get(section.id);
-        ads.sort((a, b) => alphabet.compare(sortName(a), sortName(b)) || a.slug.localeCompare(b.slug));
+      function renderSection(section, ads) {
         const list = section.querySelector('.sh-list');
         if (section.id === 'racing-clubs') {
           list.replaceChildren(...ads.map(ad => {
@@ -433,6 +487,67 @@
           list.replaceChildren(...ordered.map(syndicatePanel));
         }
         if (!ads.length) list.append(el('p', 'No current adverts', 'sh-note'));
+      }
+
+      const panel = document.querySelector('.sh-filter');
+      const select = panel?.querySelector('select');
+      const clear = panel?.querySelector('button');
+      const counts = new Map();
+      let total = 0;
+      for (const ads of groups.values()) {
+        ads.sort((a, b) => alphabet.compare(sortName(a), sortName(b)) || a.slug.localeCompare(b.slug));
+        total += ads.length;
+        for (const ad of ads) {
+          const region = yardFor(ad)?.region;
+          if (region) counts.set(region, (counts.get(region) || 0) + 1);
+        }
+      }
+
+      function render(region) {
+        let visible = 0;
+        for (const section of sections) {
+          const all = groups.get(section.id);
+          const ads = region ? all.filter(ad => yardFor(ad)?.region === region) : all;
+          section.hidden = Boolean(region && !ads.length);
+          const jump = document.querySelector('.sh-jump a[href="#' + section.id + '"]');
+          if (jump) jump.hidden = section.hidden;
+          if (!section.hidden) visible++;
+          renderSection(section, ads);
+        }
+        document.querySelector('.sh-categories').style.setProperty('--sections', visible);
+        document.querySelector('.sh-jump')?.style.setProperty('--sections', visible);
+        if (!panel) return;
+        const count = region ? counts.get(region) : total;
+        panel.querySelector('[role=status]').textContent = count + (count === 1 ? ' listing' : ' listings');
+        clear.disabled = !region;
+      }
+
+      if (panel && counts.size) {
+        const key = name => name.toLowerCase().replaceAll(' ', '-');
+        const regions = [...counts.keys()].sort(alphabet.compare);
+        for (const name of regions) {
+          select.add(new Option(name + ' (' + counts.get(name) + ')', key(name)));
+        }
+        const current = new URL(location.href).searchParams.get('region');
+        select.value = regions.some(name => key(name) === current) ? current : '';
+        function applyFilter() {
+          render(regions.find(name => key(name) === select.value));
+          const url = new URL(location.href);
+          if (select.value) url.searchParams.set('region', select.value);
+          else url.searchParams.delete('region');
+          if (groups.has(url.hash.slice(1))) url.hash = '';
+          history.replaceState(history.state, '', url);
+        }
+        select.addEventListener('change', applyFilter);
+        clear.addEventListener('click', () => {
+          select.value = '';
+          select.focus();
+          applyFilter();
+        });
+        panel.hidden = false;
+        render(regions.find(name => key(name) === current));
+      } else {
+        render();
       }
     })
     .catch(() => {
