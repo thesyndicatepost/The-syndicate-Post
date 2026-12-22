@@ -39,3 +39,13 @@
   return c;
 }
 if(a.image){const img=el("img");img.src=a.image;img.alt=a.horse;img.loading="lazy";img.style.cssText="width:100%;aspect-ratio:16/9;object-fit:contain";c.append(img,el("p",a.credit,"sh-note"))}c.append(el("h2",a.horse),el("p",a.operator+" · Trainer: "+a.trainer),el("p",a.description),el("p","Arrangement: "+a.arrangement),el("p","Upfront cost: "+a.upfront),el("p","Ongoing costs and terms: "+a.ongoing),el("p","Advert ends "+format(a.end),"sh-note"));const link=el("a","Visit official offer ↗","sh-btn");link.href=a.url;link.rel="noopener noreferrer";c.append(link);return c};window.TSPAdverts={ids,valid,card,el};})();
+// Keep older detail pages in step with the main navigation.
+(() => {
+  const menu = document.querySelector('nav.nw-nav');
+  const shares = menu?.querySelector('a[href="shares.html"],a[href="/shares"]');
+  if (!shares || menu.querySelector('a[href="/syndication-opportunities"]')) return;
+  const link = document.createElement('a');
+  link.href = '/syndication-opportunities';
+  link.textContent = 'Syndication Opportunities';
+  shares.after(link);
+})();

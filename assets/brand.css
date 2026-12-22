@@ -63,3 +63,6 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
 .sh-preview:hover .sh-btn{background:var(--button-hover)}
 .sh-jump a:is(:active,:hover,:focus-visible){color:white}
 .sh-card .poster img,.sh-preview img{background-color:var(--surface)!important}
+/* Fit the expanded main menu on desktop and balance the rows on tablets. */
+@media(min-width:1090px){.nw-nav,.nav-inner{column-gap:17px}}
+@media(min-width:691px) and (max-width:1089px){.nw-nav{max-width:690px;margin-inline:auto;column-gap:18px;row-gap:3px}}

@@ -8,3 +8,14 @@ if (location.pathname.startsWith('/story-') || document.querySelector('#homepage
   reader.src = '/assets/reading.js';
   document.head.append(style, reader);
 }
+
+// Keep older detail pages in step with the main navigation.
+(() => {
+  const menu = document.querySelector('nav.nw-nav');
+  const shares = menu?.querySelector('a[href="shares.html"],a[href="/shares"]');
+  if (!shares || menu.querySelector('a[href="/syndication-opportunities"]')) return;
+  const link = document.createElement('a');
+  link.href = '/syndication-opportunities';
+  link.textContent = 'Syndication Opportunities';
+  shares.after(link);
+})();
