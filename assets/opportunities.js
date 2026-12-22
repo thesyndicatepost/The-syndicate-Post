@@ -1,4 +1,13 @@
 (() => {
+  // British racing ages advance on 1 January. Keep the dated fallback for non-JS readers.
+  const year = Number(new Intl.DateTimeFormat('en-GB', {year:'numeric', timeZone:'Europe/London'}).format(new Date()));
+  document.querySelectorAll('.horse [data-foaled]').forEach(label => {
+    const age = year - Number(label.dataset.foaled);
+    label.textContent = age + (age === 1 ? ' year old' : ' years old');
+    const female = label.closest('.horse').querySelector('[data-female]');
+    if (female) female.textContent = age < 5 ? 'filly' : 'mare';
+  });
+
   const form = document.getElementById('listing-form');
   const draft = document.getElementById('draft');
   const text = draft.querySelector('textarea');
