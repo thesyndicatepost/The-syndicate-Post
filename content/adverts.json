@@ -2020,35 +2020,6 @@
       "end": "2027-01-19"
     },
     {
-      "category": "flat",
-      "slug": "bdr-syndicates-nathaniel-x-katiola",
-      "horse": "Nathaniel × Katiola",
-      "operator": "BDR Syndicates",
-      "trainer": "James Owen",
-      "thumbnail": "assets/bdr-64.webp",
-      "localGallery": true,
-      "operatorLogo": "assets/bdr-syndicates-logo.webp",
-      "gallery": [
-        [
-          "bdr-64",
-          "Nathaniel × Katiola"
-        ]
-      ],
-      "description": "Dan Astbury and James Owen bought this daughter of Nathaniel for 22,000 guineas at the Tattersalls October Yearling Sale. The 2025 filly is out of Katiola, a daughter of Oratorio, and is set to join Owen in Newmarket.",
-      "arrangement": "25% shares",
-      "priceLabel": "Price on enquiry",
-      "upfront": "Price on enquiry",
-      "ongoing": "Ask Colin Burr about monthly costs",
-      "details": [
-        "BDR is offering quarter shares. Ask Colin for the purchase price, what the monthly fee covers and when payments begin."
-      ],
-      "url": "https://www.bdrsyndicates.com/horse.php?id=64",
-      "actionLabel": "View horse at BDR ↗",
-      "email": "colin@bdrsyndicates.com",
-      "start": "2026-12-21",
-      "end": "2027-01-19"
-    },
-    {
       "category": "national-hunt",
       "slug": "bdr-syndicates-lawsky",
       "horse": "Lawsky",
