@@ -4,6 +4,24 @@
   "workers_dev": true,
   "assets": {
     "directory": ".",
-    "html_handling": "auto-trailing-slash"
-  }
+    "html_handling": "auto-trailing-slash",
+    "binding": "ASSETS"
+  },
+  "main": "readership.js",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "READS",
+        "class_name": "Readership"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1-readership",
+      "new_sqlite_classes": [
+        "Readership"
+      ]
+    }
+  ]
 }

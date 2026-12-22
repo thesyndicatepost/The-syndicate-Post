@@ -1,0 +1,34 @@
+.read-next{max-width:760px;margin:32px auto 0;color:#181a19;text-align:left;line-height:1.35;overflow-wrap:anywhere}
+#news + .read-next{max-width:none;margin:0 auto 34px}
+.read-block{border-top:2px solid #b69a4e;padding-top:17px;margin:32px 0}
+.read-next .read-heading,.read-next .read-name{font:700 clamp(23px,3vw,29px)/1.12 Georgia,serif;letter-spacing:-.02em;color:#181a19;margin:0 0 16px}
+.read-next .read-name{font-size:22px;margin:0 0 5px}
+.read-ownership{padding:20px;background:#f7f2e7;border:1px solid #ded6c7;border-left:4px solid #ab8940}
+.read-row{display:flex;align-items:center;gap:18px}
+.read-row+.read-row{border-top:1px solid #ded6c7;padding-top:12px;margin-top:12px}
+.read-logo{width:76px;height:76px;object-fit:contain;flex:none}
+.read-actions{display:flex;gap:0 20px;flex-wrap:wrap}
+.read-next a{color:#714910;text-decoration:none}
+.read-actions a,.read-directory{display:inline-flex;align-items:center;font:700 14px/1.35 system-ui;min-height:44px}
+.read-directory{margin-top:5px}
+.read-next a:hover,.read-next a:focus-visible,.nw-article a.read-mention{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#a08240}
+.nw-article a.read-mention{color:#714910;font-weight:inherit}
+.read-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.read-related{display:flex;flex-direction:column;gap:11px;font:700 18px/1.25 Georgia,serif}
+.read-thumb,.read-guide{width:100%;aspect-ratio:1.6;object-fit:cover;object-position:50% 33%;display:block;background:#181a19;color:#fef5e6}
+.read-guide{display:grid;place-items:center;text-align:center;padding:8px;font:italic 19px/1.15 Georgia,serif;border-bottom:3px solid #b69a4e}
+.read-list{margin:0;padding:0;counter-reset:rank;list-style:none}
+.read-entry{display:flex;align-items:center;gap:15px;border-top:1px solid #ded6c7;counter-increment:rank;font:700 18px/1.25 Georgia,serif}
+.read-entry:before{content:counter(rank,decimal-leading-zero);font:italic 23px Georgia,serif;color:#805619}
+.read-popular,.read-current{display:block;flex:1;padding:14px 0}
+.read-current{color:#585c58;font-weight:400}
+@media(max-width:660px){
+.read-grid{grid-template-columns:1fr;gap:14px}
+.read-related{flex-direction:row;align-items:center;font-size:17px;gap:12px}
+.read-thumb,.read-guide{width:29%;aspect-ratio:1.12;flex:none;font-size:14px;padding:0}
+.read-row{align-items:flex-start;gap:11px}
+.read-logo{width:52px;height:52px}
+.read-ownership{padding:15px 12px}
+.read-next .read-name{font-size:19px}
+.read-entry{font-size:17px;gap:11px}
+}
