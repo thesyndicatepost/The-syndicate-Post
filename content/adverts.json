@@ -25,6 +25,7 @@
     "Susan Corbett Racing": "susan-corbett-racing",
     "The Barmy Army": "the-barmy-army",
     "The Smart Set": "the-smart-set",
+    "The Taking Part Racing Club": "the-taking-part-racing-club",
     "The Yorkshire 9": "the-yorkshire-9",
     "URSA Major Racing": "ursa-major-racing",
     "Vesper Solis Racing": "vesper-solis-racing",
@@ -3005,6 +3006,42 @@
       "phone": "07713 651215",
       "start": "2026-12-21",
       "end": "2027-01-19"
+    },
+    {
+      "category": "racing-clubs",
+      "slug": "the-taking-part-racing-club",
+      "horse": "Iamyouare",
+      "operator": "The Taking Part Racing Club",
+      "clubName": "The Taking Part Racing Club",
+      "trainer": "Donald McCain",
+      "thumbnail": "assets/taking-part-iamyouare.webp",
+      "listingThumbnail": "assets/taking-part-iamyouare.webp",
+      "operatorLogo": "assets/the-taking-part-racing-club.webp",
+      "localGallery": true,
+      "gallery": [
+        [
+          "taking-part-iamyouare",
+          "Iamyouare at the yard"
+        ],
+        [
+          "taking-part-racing",
+          "Iamyouare in the club colours"
+        ]
+      ],
+      "priceLabel": "From £80 for 12 months",
+      "upfront": "From £80 for 12 months",
+      "arrangement": "Club membership",
+      "ongoing": "A year costs £80 for one person, £140 for a couple or £300 for a family of up to four. Individuals can also pay in three instalments of £27 (£81 in total).",
+      "description": "Iamyouare won four times over hurdles in 2026 for The Taking Part Racing Club. The daughter of Jukebox Jury rounded off a hat-trick at Musselburgh in November, pulling 12 lengths clear under Brian Hughes.",
+      "details": [
+        "Meet Iamyouare on organised visits to Donald McCain’s Bankhouse yard in Cholmondeley, Cheshire. Members can follow her training and race plans through photos, videos and updates in the club’s WhatsApp group.",
+        "Members can apply for owners’ badges when she runs. The club allocates badges by ballot."
+      ],
+      "url": "https://www.itsthetakingpartracingclub.com/product-page/i-am-you-are",
+      "email": "davidbithellracing@hotmail.co.uk",
+      "start": "2026-12-22",
+      "end": "2027-01-20",
+      "actionLabel": "View membership options ↗"
     }
   ]
 }

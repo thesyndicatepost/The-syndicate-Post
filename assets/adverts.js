@@ -301,6 +301,7 @@
       yard('North East', 'Denton, County Durham', 'Michael Dods');
       yard('North East', 'Mordon, County Durham', 'Rebecca Menzies');
       yard('North East', 'Otterburn, Northumberland', 'Susan Corbett');
+      yard('North West', 'Cholmondeley, Cheshire', 'Donald McCain');
       yard('North West', 'Prescot, Merseyside', 'Patrick Morris', 'Pat Morris');
       yard('Scotland', 'Carrutherstown, Dumfries and Galloway', 'Iain Jardine');
       yard('Scotland', 'Galashiels, Scottish Borders', 'Katie Scott', 'Katie Scott (Arabica Queen)');
