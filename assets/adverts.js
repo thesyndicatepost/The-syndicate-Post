@@ -156,6 +156,17 @@
       c.append(el('strong',ad.upfront+' · '+ad.arrangement),el('p',ad.ongoing));
       const ul=el('ul');ul.style.paddingLeft='18px';for(const item of ad.benefits)ul.append(el('li',item));c.append(ul);
     }
+    if (Array.isArray(ad.contacts)) {
+      const calls = el('div', undefined, 'sh-actions');
+      for (const [name, number] of ad.contacts) {
+        const digits = number.replace(/ /g, '');
+        if (!/^07[0-9]{9}$/.test(digits)) continue;
+        const call = el('a', name+' · '+number);
+        call.href = 'tel:+44'+digits.slice(1);
+        calls.append(call);
+      }
+      c.append(calls);
+    }
     const go=el('a',ad.actionLabel || (ad.peakListing?'Contact Peak Racing ↗':ad.localGallery?'View Robin Hood Racing fees ↗':ad.options?'View shares at Wise Choice Racing ↗':'Visit the racing club ↗'),'sh-btn');
     go.href=ad.url;go.target='_blank';go.rel='noopener noreferrer';
     const email=el('a',ad.email);email.style.overflowWrap='anywhere';email.href='mailto:'+ad.email+'?subject='+encodeURIComponent(ad.horse+' enquiry');
@@ -319,6 +330,7 @@
       yard('South West', 'Stow-on-the-Wold, Gloucestershire', 'David Killahena & Graeme McPherson');
       yard('South West', 'Sutton Veny, Wiltshire', 'Max Comley');
       yard('South West', 'Near Tiverton, Devon', 'Joe Tickle');
+      yard('South West', 'Wroughton, Wiltshire', 'Robbie Llewellyn');
       yard('Wales', 'Penhow, Newport', 'Rob Stephens', 'Robert Stephens');
       yard('West Midlands', 'Alcester, Warwickshire', 'Dan Skelton');
       yard('West Midlands', 'Billingsley, Shropshire', 'Alastair Ralph');
@@ -378,7 +390,9 @@
           link.href = '/shares/' + ad.slug;
           const logo = el('img');
           logo.alt = '';
-          if (ad.photo) {
+          if (ad.previewPhoto && ad.listingThumbnail) {
+            logo.src = ad.listingThumbnail;
+          } else if (ad.photo) {
             horsePhoto(logo,ad);
             logo.style.cssText='aspect-ratio:1;object-fit:cover;border-radius:6px';
           } else if(ad.profileImage || ad.seasonImage){logo.src=ad.profileImage || ad.seasonImage;logo.style.cssText='aspect-ratio:1;object-fit:cover';} else if(ad.peakListing){logo.src='assets/peak-haydock.webp';logo.style.cssText='aspect-ratio:1;object-fit:cover';} else logo.src = ad.thumbnail;
@@ -444,6 +458,7 @@
           else if (leases.every(Number.isFinite)) info.append(el('span', 'Leases from £' + Math.min(...leases) + ' per month'));
         }
         else if(first.seasonImage) info.append(el('span','Seasonal club shares from £'+Math.min(...prices)));
+        else if(first.previewPhoto && horses.length === 1) info.append(el('span',first.arrangement));
         else if(first.peakListing) info.append(el('span',first.priceLabel));
         else if (prices.every(Number.isFinite)) {
           info.append(el('span', 'Shares from £' + Math.min(...prices).toLocaleString('en-GB') + ' upfront'));

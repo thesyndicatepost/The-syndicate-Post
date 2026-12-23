@@ -11,6 +11,7 @@
     "Hasmonean Racing": "hasmonean-racing",
     "Joe Tickle Racing Club": "joe-tickle-racing-club",
     "Middleham Park Racing": "middleham-park-racing",
+    "On The Gallops Racing Club": "on-the-gallops-racing",
     "Ownaracehorse": "ownaracehorse",
     "Pat Morris Racing": "pat-morris-racing-club",
     "Peak Racing": "peak-racing",
@@ -408,6 +409,46 @@
       "email": "hello@wisechoiceracing.co.uk",
       "brandImage": "assets/wcr-logo.jpg",
       "gallery": []
+    },
+    {
+      "slug": "on-the-gallops-jaccours",
+      "category": "national-hunt",
+      "operator": "On The Gallops Racing Club",
+      "horse": "Jaccours (FR)",
+      "trainer": "Robbie Llewellyn",
+      "thumbnail": "assets/on-the-gallops-logo.webp",
+      "listingThumbnail": "assets/jaccours-thumb.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "jaccours",
+          "Jaccours (FR)"
+        ]
+      ],
+      "arrangement": "10% share available",
+      "priceLabel": "Price on enquiry",
+      "upfront": "Price on enquiry",
+      "ongoing": "Two people can split the 10% share and share the raceday badges.",
+      "description": "Just 15 days after winning at Ffos Las, Jaccours put nine and a half lengths between himself and Miralago in the Surrey National at Lingfield. Charlie Price took the lead before the last and the seven-year-old drew clear on the run-in.",
+      "details": [
+        "By Gris De Gris out of Ty Perrine, the French-bred bay gelding has more staying handicap chases on the agenda this winter.",
+        "Contact Robbie or Rhys to check availability, the purchase price, monthly fees and the remaining term."
+      ],
+      "contacts": [
+        [
+          "Robbie",
+          "07772 205514"
+        ],
+        [
+          "Rhys",
+          "07792 112027"
+        ]
+      ],
+      "actionLabel": "View Jaccours with On The Gallops ↗",
+      "url": "https://onthegallopsracingclub.com/index.php/jaccours/",
+      "start": "2026-12-23",
+      "end": "2027-01-21"
     },
     {
       "slug": "peak-racing-some-good-men-gone",
