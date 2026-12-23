@@ -338,8 +338,8 @@
       yard('Yorkshire', 'Guiseley, West Yorkshire', 'Sam England');
       yard('Yorkshire', 'Kirklevington, North Yorkshire', 'Jessica Bedi');
       yard('Yorkshire', 'Malton, North Yorkshire', 'Richard & Peter Fahey', 'Ollie Pears');
-      yard('Yorkshire', 'Middleham, North Yorkshire', 'Micky Hammond & Becky Smith', 'Karl Burke', 'Charlie Johnston');
-      yard('Yorkshire', 'Norton, North Yorkshire', 'Craig Lidster', 'Brian Ellison');
+      yard('Yorkshire', 'Middleham, North Yorkshire', 'Micky Hammond & Becky Smith', 'Karl Burke', 'Charlie Johnston', 'Ed Bethell');
+      yard('Yorkshire', 'Norton, North Yorkshire', 'Craig Lidster', 'Brian Ellison', 'Adrian Keatley');
       yard('Yorkshire', 'Sheriff Hutton, North Yorkshire', 'Mick & David Easterby', 'Michael & David Easterby');
       yard('Yorkshire', 'Stillington, North Yorkshire', 'Ruth Carr');
       yard('Yorkshire', 'Thirsk, North Yorkshire', 'Bryan & Beth Smart');

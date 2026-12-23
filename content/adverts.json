@@ -16,11 +16,12 @@
     "Pat Morris Racing": "pat-morris-racing-club",
     "Peak Racing": "peak-racing",
     "Quest Thoroughbreds": "quest-thoroughbreds",
-    "Racing To Profit Syndicate": "racing-to-profit-syndicate",
     "RB Racing": "rb-syndicates",
+    "Racing To Profit Syndicate": "racing-to-profit-syndicate",
     "Rebecca Menzies Racing Club": "rebecca-menzies-racing-club",
     "Richard Fahey Ebor Racing Club": "richard-fahey-ebor-racing-club",
     "Robin Hood Racing": "robin-hood-racing",
+    "Rogues Gallery Racing": "rogues-gallery-racing",
     "Ruth Carr Racing": "ruth-carr-racing-club",
     "Simonell Racing Club": "simonell-racing-club",
     "Susan Corbett Racing": "susan-corbett-racing",
@@ -3083,6 +3084,234 @@
       "start": "2026-12-22",
       "end": "2027-01-20",
       "actionLabel": "View membership options ↗"
+    },
+    {
+      "slug": "rogues-gallery-racing-rogue-affair",
+      "category": "flat",
+      "operator": "Rogues Gallery Racing",
+      "horse": "Rogue Affair",
+      "trainer": "Ed Bethell",
+      "thumbnail": "assets/rogues-gallery-racing-logo.webp",
+      "operatorLogo": "assets/rogues-gallery-racing-logo.webp",
+      "listingThumbnail": "assets/rogues-gallery-racing-rogue-affair.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "rogues-gallery-racing-rogue-affair",
+          "Rogue Affair"
+        ]
+      ],
+      "arrangement": "2025 bay filly",
+      "priceLabel": "£1,000 per standard share",
+      "upfront": "£1,000",
+      "ongoing": "£26 per month plus extras or £50 per month on the inclusive plan, per share. Add £20 a month per owner.",
+      "description": "Sioux Nation × Learza (High Chaparral). A half-sister to champion sprinter Ten Sovereigns, Learza won three times herself. Her daughter Rogue Affair fetched 100,000 guineas at the Tattersalls December Yearling Sale and joins Ed Bethell in Middleham.",
+      "details": [
+        "The first plan splits transport, entries and vet bills between owners. The inclusive plan can still carry extra charges for high-value race entries or unexpected veterinary costs.",
+        "The administration fee applies once across all your shares. Ask Jade about the percentage you’ll own, instalments and discounts for multiple shares. Owners share in prize money and sale proceeds."
+      ],
+      "contacts": [
+        [
+          "Jade",
+          "07799 746548"
+        ]
+      ],
+      "email": "info@roguesgalleryracing.com",
+      "actionLabel": "View the official share offer ↗",
+      "url": "https://www.roguesgalleryracing.com/available-shares/rogues-gallery-racing",
+      "start": "2026-12-23",
+      "end": "2027-01-21"
+    },
+    {
+      "slug": "rogues-gallery-racing-rogue-empress",
+      "category": "flat",
+      "operator": "Rogues Gallery Racing",
+      "horse": "Rogue Empress",
+      "trainer": "Archie Watson",
+      "thumbnail": "assets/rogues-gallery-racing-logo.webp",
+      "operatorLogo": "assets/rogues-gallery-racing-logo.webp",
+      "listingThumbnail": "assets/rogues-gallery-racing-rogue-empress.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "rogues-gallery-racing-rogue-empress",
+          "Rogue Empress"
+        ]
+      ],
+      "arrangement": "2025 bay filly",
+      "priceLabel": "£1,000 per standard share",
+      "upfront": "£1,000",
+      "ongoing": "£16 per month plus extras or £32 per month on the inclusive plan, per share. Add £20 a month per owner.",
+      "description": "Sioux Nation × Robustly (Dandy Man). A €200,000 purchase at the Goffs Orby Sale, Rogue Empress joins Archie Watson at Upper Lambourn. Her sire Sioux Nation won the Norfolk Stakes at Royal Ascot, and her dam’s family includes Group 3 winner The Cheka.",
+      "details": [
+        "The first plan splits transport, entries and vet bills between owners. The inclusive plan can still carry extra charges for high-value race entries or unexpected veterinary costs.",
+        "The administration fee applies once across all your shares. Ask Jade about the percentage you’ll own, instalments and discounts for multiple shares. Owners share in prize money and sale proceeds."
+      ],
+      "contacts": [
+        [
+          "Jade",
+          "07799 746548"
+        ]
+      ],
+      "email": "info@roguesgalleryracing.com",
+      "actionLabel": "View the official share offer ↗",
+      "url": "https://www.roguesgalleryracing.com/available-shares/rogues-gallery-racing",
+      "start": "2026-12-23",
+      "end": "2027-01-21"
+    },
+    {
+      "slug": "rogues-gallery-racing-rogue-lover",
+      "category": "flat",
+      "operator": "Rogues Gallery Racing",
+      "horse": "Rogue Lover",
+      "trainer": "Ed Bethell",
+      "thumbnail": "assets/rogues-gallery-racing-logo.webp",
+      "operatorLogo": "assets/rogues-gallery-racing-logo.webp",
+      "listingThumbnail": "assets/rogues-gallery-racing-rogue-lover.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "rogues-gallery-racing-rogue-lover",
+          "Rogue Lover"
+        ]
+      ],
+      "arrangement": "2025 bay filly",
+      "priceLabel": "£1,000 per standard share",
+      "upfront": "£1,000",
+      "ongoing": "£25 per month plus extras or £50 per month on the inclusive plan, per share. Add £20 a month per owner.",
+      "description": "Mehmas × Coefficiente (Siyouni). The first foal of Coefficiente brings a French connection to Ed Bethell’s yard. Her dam won in France and Qatar, and the syndicate says this daughter of Mehmas qualifies for French owners’ premiums.",
+      "details": [
+        "The first plan splits transport, entries and vet bills between owners. The inclusive plan can still carry extra charges for high-value race entries or unexpected veterinary costs.",
+        "The administration fee applies once across all your shares. Ask Jade about the percentage you’ll own, instalments and discounts for multiple shares. Owners share in prize money and sale proceeds."
+      ],
+      "contacts": [
+        [
+          "Jade",
+          "07799 746548"
+        ]
+      ],
+      "email": "info@roguesgalleryracing.com",
+      "actionLabel": "View the official share offer ↗",
+      "url": "https://www.roguesgalleryracing.com/available-shares/rogues-gallery-racing",
+      "start": "2026-12-23",
+      "end": "2027-01-21"
+    },
+    {
+      "slug": "rogues-gallery-racing-rogue-obsession",
+      "category": "flat",
+      "operator": "Rogues Gallery Racing",
+      "horse": "Rogue Obsession",
+      "trainer": "Adrian Keatley",
+      "thumbnail": "assets/rogues-gallery-racing-logo.webp",
+      "operatorLogo": "assets/rogues-gallery-racing-logo.webp",
+      "listingThumbnail": "assets/rogues-gallery-racing-rogue-obsession.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "rogues-gallery-racing-rogue-obsession",
+          "Rogue Obsession"
+        ]
+      ],
+      "arrangement": "2025 bay filly",
+      "priceLabel": "£1,000 per standard share",
+      "upfront": "£1,000",
+      "ongoing": "Monthly training fees on enquiry for both plans. Add £20 a month per owner.",
+      "description": "Kodiac × Stunner (Pivotal). Adrian Keatley will prepare this Irish-bred daughter of Kodiac for the 2027 Flat season at Norton. Her dam Stunner has already produced two winners by the same sire.",
+      "details": [
+        "The first plan splits transport, entries and vet bills between owners. The inclusive plan can still carry extra charges for high-value race entries or unexpected veterinary costs.",
+        "The administration fee applies once across all your shares. Ask Jade about the percentage you’ll own, instalments and discounts for multiple shares. Owners share in prize money and sale proceeds."
+      ],
+      "contacts": [
+        [
+          "Jade",
+          "07799 746548"
+        ]
+      ],
+      "email": "info@roguesgalleryracing.com",
+      "actionLabel": "View the official share offer ↗",
+      "url": "https://www.roguesgalleryracing.com/available-shares/rogues-gallery-racing",
+      "start": "2026-12-23",
+      "end": "2027-01-21"
+    },
+    {
+      "slug": "rogues-gallery-racing-rogue-winter",
+      "category": "flat",
+      "operator": "Rogues Gallery Racing",
+      "horse": "Rogue Winter",
+      "trainer": "Ed Bethell",
+      "thumbnail": "assets/rogues-gallery-racing-logo.webp",
+      "operatorLogo": "assets/rogues-gallery-racing-logo.webp",
+      "listingThumbnail": "assets/rogues-gallery-racing-rogue-winter.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "rogues-gallery-racing-rogue-winter",
+          "Rogue Winter"
+        ]
+      ],
+      "arrangement": "2025 bay filly",
+      "priceLabel": "£1,000 per standard share",
+      "upfront": "£1,000",
+      "ongoing": "£28 per month plus extras or £50 per month on the inclusive plan, per share. Add £20 a month per owner.",
+      "description": "Ghaiyyath × Waldkönigin (Kingman). Rogue Winter cost 95,000 guineas at the Tattersalls October Yearling Sale. Her German family includes Derby winner Waldpark. Ed Bethell sees her starting over seven furlongs or a mile, with scope to step up in trip at three.",
+      "details": [
+        "The first plan splits transport, entries and vet bills between owners. The inclusive plan can still carry extra charges for high-value race entries or unexpected veterinary costs.",
+        "The administration fee applies once across all your shares. Ask Jade about the percentage you’ll own, instalments and discounts for multiple shares. Owners share in prize money and sale proceeds."
+      ],
+      "contacts": [
+        [
+          "Jade",
+          "07799 746548"
+        ]
+      ],
+      "email": "info@roguesgalleryracing.com",
+      "actionLabel": "View the official share offer ↗",
+      "url": "https://www.roguesgalleryracing.com/available-shares/rogues-gallery-racing",
+      "start": "2026-12-23",
+      "end": "2027-01-21"
+    },
+    {
+      "slug": "rogues-gallery-racing-temple",
+      "category": "national-hunt",
+      "operator": "Rogues Gallery Racing",
+      "horse": "Temple",
+      "trainer": "James Owen",
+      "thumbnail": "assets/rogues-gallery-racing-logo.webp",
+      "operatorLogo": "assets/rogues-gallery-racing-logo.webp",
+      "listingThumbnail": "assets/rogues-gallery-racing-temple.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "rogues-gallery-racing-temple",
+          "Temple"
+        ]
+      ],
+      "arrangement": "2023 bay gelding",
+      "priceLabel": "£1,000 per standard share",
+      "upfront": "£1,000",
+      "ongoing": "£25 per month plus extras or £50 per month on the inclusive plan, per share. Add £20 a month per owner.",
+      "description": "Wootton Bassett × Elizabethofaragon (Galileo). Temple won on his hurdling debut at Kempton in November, beating nine rivals under Jonathan Burke. The bay gelding gives owners the chance to follow a dual-purpose horse with James Owen in Newmarket.",
+      "details": [
+        "The first plan splits transport, entries and vet bills between owners. The inclusive plan can still carry extra charges for high-value race entries or unexpected veterinary costs.",
+        "The administration fee applies once across all your shares. Ask Jade about the percentage you’ll own, instalments and discounts for multiple shares. Owners share in prize money and sale proceeds."
+      ],
+      "contacts": [
+        [
+          "Jade",
+          "07799 746548"
+        ]
+      ],
+      "email": "info@roguesgalleryracing.com",
+      "actionLabel": "View the official share offer ↗",
+      "url": "https://www.roguesgalleryracing.com/available-shares/rogues-gallery-racing",
+      "start": "2026-12-23",
+      "end": "2027-01-21"
     }
   ]
 }
