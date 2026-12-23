@@ -2,6 +2,81 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-22-december-2026",
+      "title": "Jaccours storms to Surrey National success as Honour and Stenhouse strike again",
+      "category": "Winning Connections",
+      "date": "2026-12-23",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Four winners for shared racehorse ownership across Britain on Tuesday, with the Surrey National heading back to Wales, another successful afternoon for Chris Honour and a welcome return to winning ways for members of the Brian Ellison Racing Club.",
+      "body": [
+        {
+          "heading": "Tuesday’s Winning Connections · 22 December 2026",
+          "paragraphs": [
+            "13:00 Lingfield · In Limbo · Up In The Air Syndicate · Trainer: Chris Honour · Jockey: Jack Stenhouse · 11/8F · Won by 2¼ lengths",
+            "13:45 Sedgefield · Langton Wold · Brian Ellison Racing Club · Trainer: Brian Ellison · Jockey: Brian Hughes · 3/1 · Won by 6½ lengths",
+            "14:00 Lingfield · Jaccours · On The Gallops & Partner · Trainer: Robbie Llewellyn · Jockey: Charlie Price · 9/2 · Won by 9½ lengths",
+            "18:00 Wolverhampton · Macanudo · Giddy Up You Good Thing Racing Syndicate · Trainer: Ian Williams · Jockey: Billy Loughnane · 11/4F · Won by 3¼ lengths"
+          ]
+        },
+        {
+          "heading": "Jaccours delivers Surrey National glory",
+          "paragraphs": [
+            "Christmas came early for the owners of Jaccours, who produced a commanding performance to land the Surrey National at Lingfield for Robbie Llewellyn and Charlie Price.",
+            "The seven-year-old arrived in Surrey on the back of a victory at Ffos Las just 15 days earlier, having bounced back from a disappointing afternoon at Haydock in November.",
+            "Raised 4lb for that success, the French-bred gelding relished the stamina-sapping three-mile-five-furlong contest on soft ground, putting nine and a half lengths between himself and nearest challenger Miralago.",
+            "Karnaval Point finished a further nine lengths away in third for the David Pipe Racing Club.",
+            "Having also finished runner-up over three miles and four furlongs at Ffos Las in October, Jaccours is beginning to establish himself as a particularly interesting contender for staying handicap chases as the winter progresses.",
+            "For those involved with On The Gallops Racing, two victories in little more than a fortnight, including one of Lingfield’s most recognisable jumping contests, make this a December to remember."
+          ]
+        },
+        {
+          "heading": "Honour and Stenhouse strike again",
+          "paragraphs": [
+            "Less than 24 hours after celebrating victory with Dalcassian Girl at Taunton, Chris Honour and conditional jockey Jack Stenhouse were back in the winner’s enclosure.",
+            "This time it was the turn of the Up In The Air Syndicate to celebrate as In Limbo justified favouritism in Lingfield’s two-mile conditional jockeys’ handicap chase.",
+            "The eight-year-old had shown signs of returning to form when finishing third at Ffos Las at the end of November, having spent more than seven months away from the racecourse earlier in the year.",
+            "Sent off the 11/8 favourite, In Limbo duly rewarded supporters with a two-and-a-quarter-length victory over Just Forty.",
+            "It was a first success since winning over hurdles at Exeter in March 2025 and another particularly enjoyable afternoon for the Devon-based yard.",
+            "Two days, two different ownership groups and two winners for Chris Honour Racing.",
+            "Read about Monday’s success with Dalcassian Girl here."
+          ]
+        },
+        {
+          "heading": "Langton Wold rewards the patience of racing club members",
+          "paragraphs": [
+            "There could hardly have been a more appropriately named race for Langton Wold to win than the Winning Connections Conference Hire Handicap Hurdle at Sedgefield.",
+            "The seven-year-old gave members of the Brian Ellison Racing Club a welcome Christmas present with an emphatic six-and-a-half-length success under Brian Hughes.",
+            "Langton Wold had become something of a familiar face at the County Durham venue in recent months, finishing fourth in September before recording successive third-place finishes over fences and hurdles in November and December.",
+            "On Tuesday, however, there was little doubt about the outcome.",
+            "Returning to the same course and distance over which he had finished third just three weeks earlier, Langton Wold comfortably accounted for Bruce Banner, with Character Testing finishing third for URSA Major Racing and partner.",
+            "A thoroughly deserved success for a horse who had been knocking on the door and a fitting reward for his racing club members.",
+            "Find out more about joining the Brian Ellison Racing Club."
+          ]
+        },
+        {
+          "heading": "Consistency rewarded as Macanudo returns to winning ways",
+          "paragraphs": [
+            "Few could begrudge Macanudo his moment in the spotlight at Wolverhampton on Tuesday evening.",
+            "Representing the wonderfully named Giddy Up You Good Thing Racing Syndicate, the Ian Williams-trained gelding had finished in the first three on each of his previous five starts without managing to get his head in front.",
+            "His most recent appearance had seen him finish just half a length behind Let’s Go Hugo at Wolverhampton eight days earlier.",
+            "Stepping back up to six furlongs, Macanudo made no mistake this time.",
+            "Partnered by Billy Loughnane, the 11/4 favourite recorded a comfortable three-and-a-quarter-length victory over Macarone, with Monsieur Patat completing the places.",
+            "It also completed a double on the evening for Williams, who had struck earlier through 12/1 winner Duc De Kent.",
+            "For Macanudo’s owners, a sequence of near misses finally came to an end with a convincing success ahead of the Christmas break.",
+            "From Surrey National success at Lingfield to a long-awaited return to winning ways under the floodlights at Wolverhampton, Tuesday provided another reminder of the variety of experiences available through shared racehorse ownership.",
+            "Congratulations to all four sets of winning connections."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-22-december-2026.webp",
+        "alt": "Tuesday’s winning silks for In Limbo, Langton Wold, Jaccours and Macanudo, 22 December 2026.",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-22-december-2026"
+    },
+    {
       "slug": "ross-burdon-mesaafi",
       "title": "From Frankel to Dubai: The Rise of Ross Burdon",
       "category": "Interviews",
