@@ -91,6 +91,27 @@
       "end": "2027-01-16"
     },
     {
+      "slug": "ursa-major-freemasonry",
+      "horse": "Freemasonry",
+      "trainer": "Mark Walford",
+      "category": "national-hunt",
+      "operator": "URSA Major Racing",
+      "arrangement": "2.5% ownership share",
+      "upfront": "£250",
+      "ongoing": "£15 per month",
+      "monthlyFrom": "2027-03-01",
+      "remaining": 15,
+      "foaled": 2022,
+      "sex": "Gelding",
+      "pedigree": "Frammassone × Sula Bleue",
+      "description": "With experience in Irish point-to-points, Freemasonry offers owners the chance to follow a young jumps horse as he prepares for his career under rules. Mark Walford takes charge of this son of Frammassone, a full brother to Irish point-to-point winner Global Tariffs.",
+      "url": "https://www.ursamajorracing.com/freemasonry",
+      "photo": "https://images.squarespace-cdn.com/content/v1/67bdbbe31238397fcefdbc4f/670876d7-b7b4-4a49-8c46-4fd0eaaff92d/5863782213894214377.jpg",
+      "thumbnail": "assets/ursa-major-logo.webp",
+      "start": "2026-12-24",
+      "end": "2027-01-22"
+    },
+    {
       "slug": "ursa-major-kodi-bear-x-musicora",
       "listingThumbnail": "assets/horse-thumbs/ursa-major-kodi-bear-x-musicora.webp",
       "horse": "Kodi Bear × Musicora",
