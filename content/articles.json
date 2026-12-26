@@ -2,6 +2,81 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-26-december-2026",
+      "title": "Boxing Day bonanza as syndicates sweep opening three races at Market Rasen",
+      "category": "Winning Connections",
+      "date": "2026-12-26",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Syndicate owners enjoyed a memorable Boxing Day with nine winners across five British racecourses, including a clean sweep of the opening three races at Market Rasen.",
+      "body": [
+        {
+          "heading": "Boxing Day’s Winning Connections",
+          "paragraphs": [
+            "Another Classic · Hurlers On The Ditch Syndicate · Wetherby · 4/5F",
+            "Iamyouare · The Taking Part Racing Club · Aintree · 3/1F",
+            "Sea Tempest · Santorini Thoroughbreds · Market Rasen · 2/5F",
+            "Final Surprise · Final Surprise Syndicate · Wincanton · 11/2",
+            "Smart Decision · Reality Partnerships XIX · Market Rasen · 11/2",
+            "Briefly · Anthony Honeyball Racing Club · Wincanton · 3/1",
+            "Miss Jocund · G & T Racing Club · Market Rasen · 6/1",
+            "Ikarak · Middleham Park Racing & Mrs D J Brown · Wetherby · 7/4F",
+            "Macanudo · Giddy Up You Good Thing Racing Syndicate · Wolverhampton · 11/8F",
+            "Elsewhere, The Taking Part Racing Club celebrated a fourth consecutive victory with Iamyouare at Aintree, while members of the Anthony Honeyball Racing Club were rewarded for their patience following Briefly’s 636-day absence."
+          ]
+        },
+        {
+          "heading": "Market Rasen treble for shared ownership",
+          "paragraphs": [
+            "Sea Tempest maintained his unbeaten record over hurdles with an emphatic 15-length success under Stan Sheppard for Tom Lacey and Santorini Thoroughbreds.",
+            "His winning margin was bettered just 35 minutes later when Smart Decision powered 17 lengths clear under Thomas Easterby for his father Tim and Reality Partnerships.",
+            "Jack Andrews completed the treble aboard the Tom Ellis-trained Miss Jocund, recording a length-and-a-half victory for the G & T Racing Club.",
+            "Three races, three winners and a combined winning margin of 33½ lengths."
+          ]
+        },
+        {
+          "heading": "Four on the bounce for Iamyouare",
+          "paragraphs": [
+            "The remarkable progress of Iamyouare continued at Aintree as Donald McCain’s grey mare defied top weight to record her fourth consecutive victory.",
+            "Having already struck at Southwell, Bangor and Musselburgh, the six-year-old made every yard under Harry Brown to beat fellow racing club representative Silvereen by five lengths.",
+            "Quite the festive present for members of The Taking Part Racing Club."
+          ]
+        },
+        {
+          "heading": "Briefly makes up for lost time",
+          "paragraphs": [
+            "Few winners on Boxing Day will have given connections greater satisfaction than Briefly at Wincanton.",
+            "Making her chasing debut following 636 days away from the racecourse, the six-year-old recorded a six-length victory under Chad Bament for the Anthony Honeyball Racing Club.",
+            "A fine training performance from Honeyball and a just reward for the patience of her owners.",
+            "Earlier on the card, James Turner partnered Final Surprise to a three-quarter-length success for Alastair Ralph and the six-share Final Surprise Syndicate."
+          ]
+        },
+        {
+          "heading": "Sheehan doubles up at Wetherby",
+          "paragraphs": [
+            "Gavin Sheehan enjoyed a productive Boxing Day for syndicate owners, firstly guiding Another Classic to a seven-length success for Jamie Snowden and the Hurlers On The Ditch Syndicate.",
+            "He later partnered Olly Murphy’s Ikarak to victory for Middleham Park Racing and Mrs D J Brown, beating the West Yorkshire Racing Club’s Heather Honey by six and a half lengths."
+          ]
+        },
+        {
+          "heading": "Macanudo strikes again",
+          "paragraphs": [
+            "Having gone five consecutive starts without winning despite finishing in the first three on each occasion, Macanudo has now won twice in five days.",
+            "The Ian Williams-trained sprinter followed up Tuesday’s Wolverhampton success with another victory at the same venue for the wonderfully named Giddy Up You Good Thing Racing Syndicate.",
+            "His three-quarter-length success contributed towards a four-timer for Billy Loughnane.",
+            "Meanwhile, URSA Major Racing went close with Mini Mac at Lingfield, while Old Gold Racing were denied by just a neck with Stroll On By at Wetherby.",
+            "Congratulations to all nine sets of winning connections."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-26-december-2026-1.webp",
+        "alt": "Boxing Day winning silks 1 of 2 — Another Classic, Iamyouare, Sea Tempest, Final Surprise, Smart Decision",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-26-december-2026"
+    },
+    {
       "slug": "david-fitch-10-questions",
       "title": "10 Questions with David Fitch of Peak Racing",
       "category": "Interviews",
