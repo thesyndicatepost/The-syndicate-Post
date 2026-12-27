@@ -19,3 +19,10 @@ if (location.pathname.startsWith('/story-') || document.querySelector('#homepage
   link.textContent = 'Syndication Opportunities';
   shares.after(link);
 })();
+
+;(() => {
+  if (document.querySelector('script[src="/assets/outbound.js"]')) return;
+  const script = document.createElement('script');
+  script.src = '/assets/outbound.js';
+  document.head.append(script);
+})();

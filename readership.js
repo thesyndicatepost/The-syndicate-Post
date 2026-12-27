@@ -1,7 +1,20 @@
 import { DurableObject } from 'cloudflare:workers';
 import catalogue from './content/articles.json';
 const stories = new Set(catalogue.articles.map(a => a.slug));
-const profiles = new Set(["/syndicates/bdr-syndicates","/syndicates/brian-ellison-racing-club","/syndicates/crest-racing","/syndicates/dynasty-racing","/syndicates/ed-dunlop-racing","/syndicates/emris-racing","/syndicates/five-star-racing-club","/syndicates/hasmonean-racing","/syndicates/joe-tickle-racing-club","/syndicates/middleham-park-racing","/syndicates/ownaracehorse","/syndicates/pat-morris-racing-club","/syndicates/peak-racing","/syndicates/quest-thoroughbreds","/syndicates/racing-to-profit-syndicate","/syndicates/rb-syndicates","/syndicates/rebecca-menzies-racing-club","/syndicates/richard-fahey-ebor-racing-club","/syndicates/robin-hood-racing","/syndicates/rogues-gallery-racing","/syndicates/ruth-carr-racing-club","/syndicates/simonell-racing-club","/syndicates/susan-corbett-racing","/syndicates/the-barmy-army","/syndicates/the-smart-set","/syndicates/the-taking-part-racing-club","/syndicates/the-yorkshire-9","/syndicates/ursa-major-racing","/syndicates/vesper-solis-racing","/syndicates/wise-choice-racing"]);
+import listings from './content/adverts.json';
+const profiles = new Set(Object.values(listings.profiles).map(slug => '/syndicates/'+slug));
+const directory = new Set(["alan-king-racing-club", "anthony-honeyball-racing-club", "basher-watts-racing", "ben-pauling-racing-club", "bg-racing-syndicates", "blazing-blues-and-twos-racing-club", "chris-honour-racing", "dare-2-dream-racing", "david-pipe-racing-club", "diomed-racing", "donald-mccain-racing-club", "elite-racing-club", "ewan-whillans-racing-club", "foxtrot-racing", "fred-archer-racing", "gee-gees-racing", "geegeez-racing-syndicates", "the-good-racing-company", "grange-park-racing", "hambleton-racing", "harry-fry-racing-syndicate", "heart-of-the-south-racing", "highclere-thoroughbred-racing", "the-horse-watchers", "hot-to-trot-racing", "iain-jardine-racing-club", "insignia-racing", "jamie-snowden-racing-club", "kennet-valley-syndicates", "let-s-be-lucky-racing", "making-headway-racing", "martin-keighley-racing-partnerships", "mick-and-david-easterby-racing-club", "my-racing-manager", "myracehorse", "newmarket-racing-club", "nick-bradley-racing", "nick-brown-racing", "noel-fehily-racing-syndicates", "oakman-racing-club", "old-gold-racing", "ontoawinner", "opulence-thoroughbreds", "owners-group", "paddy-brennan-racing-syndicate", "pimlico-racing", "pompey-ventures", "premier-thoroughbred-racing", "quantum-leap-racing", "racing-club-rc-syndicates", "racing-knights", "roudee-racing", "royal-arch-racing", "run-away-racing", "stepping-stones-racing", "stuart-edmunds-racing-club", "surrey-racing", "tay-valley-chasers-racing-club", "thurloe-thoroughbreds", "tim-easterby-reality-partners", "value-racing-club", "whitsbury-racing-syndicates"]);
+const destinations = new Map([
+  ...Array.from(profiles, path => [path,path.slice('/syndicates/'.length)]),
+  ...listings.adverts.map(ad => ['/shares/'+ad.slug,listings.profiles[ad.operator]]),
+  ['/trainers/sara-ender','sara-ender'],
+  ['/story-sara-ender-10-questions','sara-ender'],
+  ['/story-ross-burdon-mesaafi','rb-racing'],
+  ['/story-jack-campbell-10-questions','five-star-racing-club'],
+  ['/story-craig-talbot-10-questions','ursa-major-racing'],
+  ['/story-winning-connections-18-december-2026','paddy-brennan-racing-syndicate']
+]);
+const outbound = new Set(['website','contact-page','email','phone','whatsapp','social']);
 const day = 86400000;
 function valid({source, kind, target = ''}) {
   if (source !== 'home' && !stories.has(source)) return false;
@@ -21,7 +34,16 @@ export default {
     if (!Number(request.headers.get('Content-Length')) || Number(request.headers.get('Content-Length'))>512)
       return new Response(null,{status:413});
     const data = await request.json().catch(()=>null);
-    if (!data || !valid(data)) return new Response(null,{status:400});
+    if (outbound.has(data?.kind)) {
+      if (data.source === '/syndicates') {
+        if (typeof data.target !== 'string' ||
+            !(directory.has(data.target) || profiles.has('/syndicates/'+data.target)))
+          return new Response(null,{status:400});
+      } else {
+        data.target = destinations.get(data.source);
+        if (!data.target) return new Response(null,{status:400});
+      }
+    } else if (!data || !valid(data)) return new Response(null,{status:400});
     if (/bot|crawl|spider|headless|preview/i.test(request.headers.get('User-Agent') || ''))
       return Response.json([]);
     const counter = env.READS.get(env.READS.idFromName('editorial'));
