@@ -8,20 +8,23 @@
     if (female) female.textContent = age < 5 ? 'filly' : 'mare';
   });
 
-  // Direct horse links should work even when the trainer panel starts closed.
-  function revealListing() {
-    const target = document.getElementById(location.hash.slice(1));
-    const yard = target?.closest('details.yard');
-    if (yard && !yard.open) {
-      yard.open = true;
-      target.scrollIntoView({block: 'start'});
-    }
-  }
-  window.addEventListener('hashchange', revealListing);
-  revealListing();
-
   const form = document.getElementById('listing-form');
   const draft = document.getElementById('draft');
+  if (!form || !draft) return;
+
+  // Preserve existing links to the yard and individual horses on the original page.
+  function openLegacyLink() {
+    const yard = document.getElementById('ender-racing');
+    if (!yard) return;
+    const hash = location.hash;
+    if (hash === '#ender-racing') location.replace(yard.href);
+    else if (['#nanny-park', '#its-only-fun', '#inspiring-speeches'].includes(hash)) {
+      location.replace(yard.href + hash);
+    }
+  }
+  window.addEventListener('hashchange', openLegacyLink);
+  openLegacyLink();
+
   const text = draft.querySelector('textarea');
   const status = draft.querySelector('[role=status]');
   const reset = () => { draft.hidden = true; status.textContent = ''; };
