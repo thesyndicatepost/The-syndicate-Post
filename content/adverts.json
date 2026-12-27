@@ -3382,10 +3382,11 @@
       "description": "From Salam Dubawi’s win at Hamilton to Spanish Hustle’s runs over longer trips, Johnnie Delta members have a busy race diary to follow. Jim Goldie trains the team at Uplawmoor, near Glasgow.",
       "benefits": [
         "Follow entries and race plans for all ten horses, with photographs, videos and news from the yard.",
-        "Full members qualify for an owner’s badge when the club has a runner, subject to racecourse allocations and racing rules.",
+        "Johnnie Delta Racing guarantees each full member one owner’s badge when a club horse runs, subject to racecourse allocations and racing rules.",
         "Members share in prize money under the club’s terms. Payments are not guaranteed."
       ],
       "url": "https://jdracing.co.uk/contact",
+      "enquiryOnly": true,
       "email": "info@jdracing.co.uk",
       "contact": "JDR",
       "phone": "07393 969278",
