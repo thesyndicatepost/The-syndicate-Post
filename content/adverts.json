@@ -12,6 +12,7 @@
     "Hasmonean Racing": "hasmonean-racing",
     "Joe Tickle Racing Club": "joe-tickle-racing-club",
     "Johnnie Delta Racing": "johnnie-delta-racing",
+    "L&L Racing": "ll-racing",
     "Middleham Park Racing": "middleham-park-racing",
     "On The Gallops Racing Club": "on-the-gallops-racing",
     "Ownaracehorse": "ownaracehorse",
@@ -3390,6 +3391,39 @@
       "email": "info@jdracing.co.uk",
       "contact": "JDR",
       "phone": "07393 969278",
+      "start": "2026-12-27",
+      "end": "2027-01-25"
+    },
+    {
+      "slug": "ll-racing-wee-dresser",
+      "category": "flat",
+      "operator": "L&L Racing",
+      "horse": "Wee Dresser",
+      "trainer": "Katie Scott",
+      "thumbnail": "assets/ll-racing.webp",
+      "operatorLogo": "assets/ll-racing.webp",
+      "listingThumbnail": "assets/ll-racing-wee-dresser.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "ll-racing-wee-dresser",
+          "Wee Dresser, by Lightning Spear out of Lady Clarissa"
+        ]
+      ],
+      "arrangement": "Ownership shares",
+      "priceLabel": "Price on enquiry",
+      "upfront": "Price on enquiry",
+      "ongoing": "Ask L&L Racing about share sizes, the purchase price and any monthly costs.",
+      "description": "Wee Dresser outran odds of 200/1 to finish third over six furlongs at Ayr in May 2026. The daughter of Lightning Spear went on to finish fourth in an 11-runner handicap at Carlisle in September.",
+      "details": [
+        "L&L Racing is offering shares in the filly with Katie Scott at Galashiels in the Scottish Borders.",
+        "Owners receive weekly updates, including photographs, videos and race plans. L&L also arranges yard visits and offers owners’ badges when available.",
+        "The syndicate agreement sets out each owner’s entitlement to any prize money."
+      ],
+      "actionLabel": "Enquire about Wee Dresser ↗",
+      "url": "https://llhorseracing.co.uk/horses/wee-dresser",
+      "email": "info@llhorseracing.co.uk",
       "start": "2026-12-27",
       "end": "2027-01-25"
     }
