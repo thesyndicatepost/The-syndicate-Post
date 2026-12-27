@@ -11,6 +11,7 @@
     "Foxbridge Stud Racehorses": "foxbridge-stud-racehorses",
     "Hasmonean Racing": "hasmonean-racing",
     "Joe Tickle Racing Club": "joe-tickle-racing-club",
+    "Johnnie Delta Racing": "johnnie-delta-racing",
     "Middleham Park Racing": "middleham-park-racing",
     "On The Gallops Racing Club": "on-the-gallops-racing",
     "Ownaracehorse": "ownaracehorse",
@@ -3364,6 +3365,30 @@
       "actionLabel": "Enquire on WhatsApp ↗",
       "url": "https://wa.me/447792360110",
       "instagram": "foxbridge_stud_racehorses",
+      "start": "2026-12-27",
+      "end": "2027-01-25"
+    },
+    {
+      "slug": "johnnie-delta-racing",
+      "horse": "Johnnie Delta Racing · Full Membership",
+      "operator": "Johnnie Delta Racing",
+      "category": "racing-clubs",
+      "trainer": "Jim Goldie",
+      "thumbnail": "assets/johnnie-delta-racing.webp",
+      "priceLabel": "Price on enquiry",
+      "upfront": "Price on enquiry",
+      "arrangement": "Full Membership",
+      "ongoing": "Contact the club for the current fee, payment schedule and minimum term. Membership covers the team of ten and does not give you ownership of an individual horse.",
+      "description": "From Salam Dubawi’s win at Hamilton to Spanish Hustle’s runs over longer trips, Johnnie Delta members have a busy race diary to follow. Jim Goldie trains the team at Uplawmoor, near Glasgow.",
+      "benefits": [
+        "Follow entries and race plans for all ten horses, with photographs, videos and news from the yard.",
+        "Full members qualify for an owner’s badge when the club has a runner, subject to racecourse allocations and racing rules.",
+        "Members share in prize money under the club’s terms. Payments are not guaranteed."
+      ],
+      "url": "https://jdracing.co.uk/contact",
+      "email": "info@jdracing.co.uk",
+      "contact": "JDR",
+      "phone": "07393 969278",
       "start": "2026-12-27",
       "end": "2027-01-25"
     }

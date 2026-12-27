@@ -322,6 +322,7 @@
       yard('North West', 'Cholmondeley, Cheshire', 'Donald McCain');
       yard('North West', 'Prescot, Merseyside', 'Patrick Morris', 'Pat Morris');
       yard('Scotland', 'Carrutherstown, Dumfries and Galloway', 'Iain Jardine');
+      yard('Scotland', 'Uplawmoor, near Glasgow', 'Jim Goldie');
       yard('Scotland', 'Galashiels, Scottish Borders', 'Katie Scott', 'Katie Scott (Arabica Queen)');
       yard('South East', 'Edgcote, near Banbury, Oxfordshire', 'Ben Case');
       yard('South East', 'Epsom, Surrey', 'Jim Boyle');
