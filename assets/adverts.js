@@ -171,6 +171,13 @@
     go.href=ad.url;go.target='_blank';go.rel='noopener noreferrer';
     const email=el('a',ad.email);email.style.overflowWrap='anywhere';email.href='mailto:'+ad.email+'?subject='+encodeURIComponent(ad.horse+' enquiry');
     const actions=el('div',undefined,'sh-actions');actions.append(go);if(ad.email)actions.append(email);
+    if (typeof ad.instagram === 'string' && /^[a-z0-9._]{1,30}$/i.test(ad.instagram)) {
+      const instagram = el('a', 'Message on Instagram ↗');
+      instagram.href = 'https://www.instagram.com/' + ad.instagram + '/';
+      instagram.target = '_blank';
+      instagram.rel = 'noopener noreferrer';
+      actions.append(instagram);
+    }
     c.append(actions,el('p','Advert ends '+new Date(ad.end+'T12:00Z').toLocaleDateString('en-GB',{dateStyle:'medium'}),'sh-note'));
     return c;
   }
@@ -307,7 +314,7 @@
       }
       yard('East Midlands', 'Adstone, Northamptonshire', 'Billy Aprahamian');
       yard('East Midlands', 'Newark, Nottinghamshire', 'Joey Ramsden');
-      yard('East of England', 'Newmarket, Suffolk', 'Oli Rix', 'Ross Burdon', 'Dylan Cunha',
+      yard('East of England', 'Newmarket, Suffolk', 'Gay Kelleway', 'Oli Rix', 'Ross Burdon', 'Dylan Cunha',
         'James Owen', 'William Knight', 'Ed Dunlop');
       yard('North East', 'Denton, County Durham', 'Michael Dods');
       yard('North East', 'Mordon, County Durham', 'Rebecca Menzies');

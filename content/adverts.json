@@ -3334,6 +3334,37 @@
       "url": "https://www.roguesgalleryracing.com/available-shares/rogues-gallery-racing",
       "start": "2026-12-23",
       "end": "2027-01-21"
+    },
+    {
+      "slug": "foxbridge-stud-sergei-prokofiev-x-on-route",
+      "category": "flat",
+      "operator": "Foxbridge Stud Racehorses",
+      "horse": "Sergei Prokofiev × On Route colt",
+      "trainer": "Gay Kelleway",
+      "thumbnail": "assets/foxbridge-on-route.webp",
+      "listingThumbnail": "assets/foxbridge-on-route.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "foxbridge-on-route",
+          "Sergei Prokofiev × On Route, foaled in 2025"
+        ]
+      ],
+      "arrangement": "Lease syndicate",
+      "priceLabel": "£95 per month",
+      "upfront": "No upfront fee",
+      "ongoing": "No upfront fee. Membership is limited to 25 people.",
+      "description": "Foxbridge Stud Racehorses is offering the chance to follow this son of Sergei Prokofiev through his two-year-old season with Gay Kelleway in 2027.",
+      "details": [
+        "A dedicated owners’ manager will share regular updates from the yard, from the colt’s progress on the gallops to his race plans.",
+        "The syndicate will lease the colt and share any prize money among members."
+      ],
+      "actionLabel": "Enquire on WhatsApp ↗",
+      "url": "https://wa.me/447792360110",
+      "instagram": "foxbridge_stud_racehorses",
+      "start": "2026-12-27",
+      "end": "2027-01-25"
     }
   ]
 }
