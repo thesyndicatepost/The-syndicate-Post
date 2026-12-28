@@ -2,6 +2,89 @@
   "version": 1,
   "articles": [
     {
+      "slug": "arc-all-weather-bonus-watch-28-december-2026",
+      "title": "ARC All-Weather Bonus Watch | Mini Mac hits the front as five share December lead",
+      "summary": "URSA Major Racing occupy the first two places in the race for the £100,000 Horse of the Year bonus after a Boxing Day second for Mini Mac at Lingfield. Freddie’s Star made it a five-way tie for December honours.",
+      "category": "News",
+      "date": "2026-12-28",
+      "author": "Mark Wilson",
+      "featured": true,
+      "staticPath": "story-arc-all-weather-bonus-watch-28-december-2026",
+      "body": [
+        {
+          "heading": "The week in review | 21–27 December",
+          "paragraphs": [
+            "URSA Major Racing occupy the first two places in the race for the £100,000 Horse of the Year bonus after a Boxing Day second for Mini Mac at Lingfield. Freddie’s Star made it a five-way tie for December honours."
+          ]
+        },
+        {
+          "heading": "Mini Mac takes over",
+          "paragraphs": [
+            "A half-length defeat was enough to put Mini Mac in front in the race for £100,000.",
+            "Marco Ghiani brought James Owen’s four-year-old home second to Madame De Sevigne in the opening race at Lingfield on Boxing Day. The 18 points lifted Mini Mac from fourth to first, ten clear of fellow URSA Major Racing runner Asian Journey, trained by Sam England."
+          ]
+        },
+        {
+          "heading": "Freddie’s Star makes it five",
+          "paragraphs": [
+            "Less than four hours later, Ghiani had a say in the destination of December’s prize money too.",
+            "Having won at Wolverhampton on 14 and 21 December, Homecroft Racing’s Freddie’s Star carried a 5lb penalty to victory at Lingfield, beating Serenity Dream by two and a quarter lengths. Ghiani partnered Roger Teal’s four-year-old in all three wins."
+          ]
+        },
+        {
+          "heading": "Macanudo at the double",
+          "paragraphs": [
+            "Giddy Up You Good Thing Racing Syndicate picked up 50 points in five days at Wolverhampton.",
+            "Ian Williams’ Macanudo beat Macarone by three and a quarter lengths on Tuesday before defying a 5lb penalty to see off Lieutenant Kije by three-quarters of a length on Boxing Day. Billy Loughnane rode him on both occasions. The double took Macanudo up to sixth in the overall standings."
+          ]
+        },
+        {
+          "heading": "Mehmar falls agonisingly short",
+          "paragraphs": [
+            "The Mammoth Pack came within half a length of making it a six-way tie on Sunday evening.",
+            "Chasing a hat-trick under Hector Crouch, Mehmar finished third behind Scott Dixon Racing Partnership’s Cosmic Clarets in the Wolverhampton finale. The 15 points lifted Jack Jones’ sprinter into third in the season-long competition."
+          ]
+        },
+        {
+          "heading": "December Horse of the Month",
+          "paragraphs": [
+            "Freddie’s Star joins Asian Journey, Dragonflame, Head For Freedom and Teardrops on the maximum 75 points. With four days remaining, the five can still be joined but nobody can pass them.",
+            "If the tie stands on New Year’s Eve, the £35,000 pot will be split five ways. That works out at £7,000 per horse, down from the £8,750 projected last week.",
+            "Under ARC’s rules, each ownership group would receive £6,125 and each trainer £875. Racing staff qualify for separate bonuses."
+          ]
+        },
+        {
+          "heading": "Horse of the Year | The race for £100,000",
+          "paragraphs": [
+            "Asian Journey holds second on countback with four qualifying wins to Mehmar’s two. Oxford Circus is just a point behind the pair in fourth.",
+            "Pat Morris’ Golspie drops from second to fifth, yet only 13 points separate him from Mini Mac. Morris knows what it takes to land the big prize, having won it with Tasever in 2024/25.",
+            "The first three take £100,000, £75,000 and £50,000 respectively, with prizes down to 30th place."
+          ]
+        },
+        {
+          "heading": "Jockeys | Loughnane in relentless form",
+          "paragraphs": [
+            "Billy Loughnane rode four winners at Wolverhampton on Boxing Day and returned on Sunday to ride another four, taking his tally for the calendar year to 298.",
+            "He now has 25 winners at Dunstall Park in the bonus competition, 15 clear of nearest challenger Marco Ghiani.",
+            "Jason Hart heads the professional standings at Newcastle, where Rhys Elliott leads the apprentices with five winners, three clear of his nearest rivals.",
+            "Each of the five tracks offers £7,000 to its leading professional and £3,000 to its top apprentice. Holding on to all four leads would earn Loughnane £28,000."
+          ]
+        },
+        {
+          "heading": "Looking ahead",
+          "paragraphs": [
+            "January’s monthly prize fund rises to £101,500 on New Year’s Day, with £40,000 for first place and prizes extending to tenth.",
+            "For syndicates and smaller yards, the first three qualifying runs in January will count towards both competitions. The monthly scores start afresh, while the points already earned stay on the Horse of the Year table."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/mini-mac-winning.webp",
+        "alt": "Mini Mac passing the winning post in the pink and yellow colours of URSA Major Racing.",
+        "credit": "Photo courtesy of URSA Major Racing"
+      }
+    },
+    {
       "slug": "sara-ender-10-questions",
       "title": "10 Questions with Sara Ender",
       "category": "Interviews",
