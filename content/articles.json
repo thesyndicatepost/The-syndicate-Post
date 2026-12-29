@@ -2,6 +2,47 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-28-december-2026",
+      "title": "Ms Cindy Kate delivers Christmas cheer for inspirational Borders racing club",
+      "category": "Winning Connections",
+      "date": "2026-12-28",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "There will have been few more welcome winners on Monday afternoon than Ms Cindy Kate, who carried the colours of the Multiple Sclerosis Borders Racing Club to victory at Catterick.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "There will have been few more welcome winners on Monday afternoon than Ms Cindy Kate, who carried the colours of the Multiple Sclerosis Borders Racing Club to victory at Catterick.",
+            "Meanwhile, Middleham Park Racing continued their remarkable festive run with a third winner in as many days."
+          ]
+        },
+        {
+          "heading": "A club making a difference",
+          "paragraphs": [
+            "Having finished third on her chasing debut at Sedgefield earlier this month, Ms Cindy Kate went two places better under Callum Bewley, powering clear to score by four and three-quarter lengths for trainer Nicky Richards.",
+            "Behind those distinctive black and orange silks lies a story stretching back more than two decades.",
+            "Founded in 2004 by former trainer Rhona Elliot MBE, herself diagnosed with multiple sclerosis, the club has combined the enjoyment of racehorse ownership with raising awareness and funds for causes including the MS Society and Injured Jockeys Fund.",
+            "Monday’s victory provided another memorable afternoon for a club whose contribution extends well beyond the racecourse."
+          ]
+        },
+        {
+          "heading": "Three days, three winners for Middleham Park",
+          "paragraphs": [
+            "Following victories for Ikarak and Largy Belter at Wetherby, Kylian ensured the Christmas celebrations continued for Middleham Park Racing.",
+            "The Robert Cowell-trained sprinter overcame a troubled passage under Billy Loughnane before quickening clear to land Southwell’s five-furlong handicap by a length and a quarter.",
+            "A festive hat-trick across both codes for the Yorkshire-based syndicate."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-28-december-2026.webp",
+        "alt": "Winning silks for Ms Cindy Kate and Kylian on Monday 28 December 2026",
+        "credit": "The Syndicate Post · Celebrating shared ownership success in British racing."
+      },
+      "staticPath": "story-winning-connections-28-december-2026"
+    },
+    {
       "slug": "arc-all-weather-bonus-watch-28-december-2026",
       "title": "ARC All-Weather Bonus Watch | Mini Mac hits the front as five share December lead",
       "summary": "URSA Major Racing occupy the first two places in the race for the £100,000 Horse of the Year bonus after a Boxing Day second for Mini Mac at Lingfield. Freddie’s Star made it a five-way tie for December honours.",
