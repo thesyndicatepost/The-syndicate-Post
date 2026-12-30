@@ -302,6 +302,9 @@
           share.append(button);
         }
         article.append(share);
+        // Keep the listing's captioned photos when the current club terms load.
+        const photos = detail.querySelector(':scope > .club-photos');
+        if (photos) article.querySelector('strong')?.after(photos);
         detail.replaceChildren(article);
         return;
       }
