@@ -9,6 +9,7 @@
     "Ed Dunlop Racing": "ed-dunlop-racing",
     "Emris Racing": "emris-racing",
     "Five Star Racing Club": "five-star-racing-club",
+    "For The Present Racing Club": "for-the-present-racing-club",
     "Foxbridge Stud Racehorses": "foxbridge-stud-racehorses",
     "Hasmonean Racing": "hasmonean-racing",
     "Joe Tickle Racing Club": "joe-tickle-racing-club",
@@ -3469,6 +3470,30 @@
       "url": "https://www.derbyshireracing.co.uk/",
       "email": "info@derbyshireracing.co.uk",
       "instagram": "derbyshire_racing",
+      "start": "2026-12-30",
+      "end": "2027-01-28"
+    },
+    {
+      "slug": "for-the-present-racing-club",
+      "horse": "For The Present Racing Club",
+      "operator": "For The Present Racing Club",
+      "category": "racing-clubs",
+      "trainer": "David & Nicola Barron",
+      "thumbnail": "assets/for-the-present-racing-club.webp",
+      "priceLabel": "£25 a month or £275 a year",
+      "upfront": "£25 a month or £275 a year",
+      "arrangement": "Club membership",
+      "ongoing": "Paying for the year saves £25 compared with twelve monthly payments.",
+      "description": "Follow Believe In Lies and Mr Dreamseller on the all-weather with David and Nicola Barron in North Yorkshire. Two youngsters, a gelding by Lope Y Fernandez and a colt by A’Ali, give members a pair of new names to look out for in 2027.",
+      "benefits": [
+        "Apply for owners’ badges when a club horse runs. Places depend on availability.",
+        "Visit the yard at Maunby and help choose names for young horses.",
+        "Keep up with the horses through a weekly newsletter and the members’ WhatsApp group."
+      ],
+      "url": "https://www.forthepresentracingclub.com/contact",
+      "email": "forthepresent@gmail.com",
+      "contact": "Club",
+      "phone": "07599 515497",
       "start": "2026-12-30",
       "end": "2027-01-28"
     }

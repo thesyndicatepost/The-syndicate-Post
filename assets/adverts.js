@@ -346,6 +346,7 @@
       yard('West Midlands', 'Woolhope, Herefordshire', 'Tom Lacey');
       yard('Yorkshire', 'Guiseley, West Yorkshire', 'Sam England');
       yard('Yorkshire', 'Kirklevington, North Yorkshire', 'Jessica Bedi');
+      yard('Yorkshire', 'Maunby, North Yorkshire', 'David & Nicola Barron');
       yard('Yorkshire', 'Malton, North Yorkshire', 'Richard & Peter Fahey', 'Ollie Pears');
       yard('Yorkshire', 'Middleham, North Yorkshire', 'Micky Hammond & Becky Smith', 'Karl Burke', 'Charlie Johnston', 'Ed Bethell');
       yard('Yorkshire', 'Norton, North Yorkshire', 'Craig Lidster', 'Brian Ellison', 'Adrian Keatley');
