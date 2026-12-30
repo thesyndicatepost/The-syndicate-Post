@@ -2,6 +2,55 @@
   "version": 1,
   "articles": [
     {
+      "slug": "racehorse-ownership-costs-2027",
+      "title": "How much does it cost to own a racehorse in 2027?",
+      "category": "Ownership guides",
+      "date": "2026-12-30",
+      "author": "The Syndicate Post",
+      "featured": false,
+      "summary": "A £28 monthly fee can mean £486 in year one. Compare the cost of buying a share, leasing a horse and joining a racing club, with examples from British yards.",
+      "body": [
+        {
+          "heading": "What does a 1% share actually cost?",
+          "paragraphs": [
+            "Two owners could stand together in the paddock, each with a 1% share, and have paid very different sums to get there. Start with the first invoice. Then ask the manager how many more will follow, what each one covers and when you can leave.",
+            "Take Littletown Lad, trained by Sam England. Racing To Profit advertised 1% for £150 upfront and £28 a month. Twelve payments come to £336. Add the purchase price and the first year comes to £486, or £40.50 a month if you spread the whole cost across the year.",
+            "With Mini Marj, trained by Dan Horsford, Wise Choice Racing advertised a permanent 1% share for £350 plus £45 per month. That works out at £890 over the same period. Both horses qualify for a search under £50 a month, yet the difference over a year is £404."
+          ]
+        },
+        {
+          "heading": "What changes if you lease?",
+          "paragraphs": [
+            "Emris Racing advertised a 1% lease in Silverhill Freya, trained by Tom Lacey, at £34 per month. Twelve monthly payments would total £408. Check for any initial fee, how long the lease runs and what happens if the horse is sold or takes time off.",
+            "The distinction matters when a horse attracts a bid. Ask the manager to explain what you would receive from a sale under the agreement you are about to sign. A percentage of a lease and the same percentage of the horse can give you different rights."
+          ]
+        },
+        {
+          "heading": "What if the day out is the attraction?",
+          "paragraphs": [
+            "The Taking Part Racing Club advertised individual membership at £80 for a year. Its three instalments of £27 come to £81. For someone keen to follow a horse and spend time with other members, the crucial question might be how often they can get to the races.",
+            "Club membership gives you no ownership of the horses. Check the badge allocation, whether a guest can come along and how often members visit the yard. Ask what happens if 30 people want to go to a meeting and the club has six badges."
+          ]
+        },
+        {
+          "heading": "What would a whole horse cost?",
+          "paragraphs": [
+            "For sole ownership, get a written estimate from the trainer for a full season. A daily training rate is only the starting point. For example, 300 days at an illustrative £65 a day comes to £19,500 before you price the other 65 days, buying the horse and any extras. This example shows the arithmetic. It is not a quoted 2027 yard rate.",
+            "Ask for an example bill for a month in which the horse ran twice, including one trip away from home. Check where transport, entry fees, veterinary work, shoeing, insurance and VAT appear. Then ask for the cost of a month at grass."
+          ]
+        },
+        {
+          "heading": "Three questions before paying",
+          "paragraphs": [
+            "What will I have paid by the end of the first year if the horse earns nothing? Ask for the joining payment, number of monthly payments and any separate management fees in writing.",
+            "If the horse needs six months off, which bills continue and who approves extra costs? Check what happens on retirement too.",
+            "How do I leave? Find out the notice period, whether you need to find a buyer and how prize money and sale proceeds are divided after deductions."
+          ]
+        }
+      ],
+      "staticPath": "story-racehorse-ownership-costs-2027"
+    },
+    {
       "slug": "winning-connections-29-december-2026",
       "title": "Grade 2 glory for Noel Fehily Racing as syndicates celebrate five winners across Britain",
       "category": "Winning Connections",

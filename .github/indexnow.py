@@ -59,7 +59,7 @@ def plan(before):
         if edits:
             urls.update(ROOT + prefix + s for s in edits)
             urls.update(ROOT + s for s in sections)
-    removed = {url for url in old.keys() - pages.keys() if not Path(old[url]).exists()}
+    removed = {url for url in old.keys() - pages.keys() if not Path(old[url]).exists() or url.startswith(ROOT + 'shares/')}
     return {url: pages[url] for url in urls if url in pages}, removed, checks
 
 
@@ -69,7 +69,7 @@ def live(pair):
         req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'User-Agent': 'TheSyndicatePost/1.0 (+https://thesyndicatepost.co.uk/)'})
         with urllib.request.urlopen(req, timeout=10) as response:
             if expected is None:
-                return response.url != url
+                return response.url != url or bool(re.search(rb'<meta[^>]*noindex', response.read(), re.I))
             body = response.read()
             if url.endswith('.txt') or url == ROOT:
                 print('Key' if url.endswith('.txt') else 'Homepage', response.status, len(body), 'redirect', response.url != url, flush=True)
@@ -77,6 +77,8 @@ def live(pair):
                 return False
             if url.endswith('.txt'):
                 return body.strip() == expected
+            if re.search(rb'<meta[^>]*noindex', body, re.I):
+                return False
             if url.endswith('.json'):
                 return json.loads(body) == json.loads(expected)
             if 'noindex' in response.headers.get('X-Robots-Tag', '').lower():
