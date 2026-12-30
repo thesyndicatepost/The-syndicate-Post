@@ -313,6 +313,7 @@
         for (const name of trainers) yards.set(trainerKey(name), {region, place});
       }
       yard('East Midlands', 'Adstone, Northamptonshire', 'Billy Aprahamian');
+      yard('East Midlands', 'Church Broughton, Derbyshire', 'John Mackie');
       yard('East Midlands', 'Newark, Nottinghamshire', 'Joey Ramsden');
       yard('East of England', 'Newmarket, Suffolk', 'Gay Kelleway', 'Oli Rix', 'Ross Burdon', 'Dylan Cunha',
         'James Owen', 'William Knight', 'Ed Dunlop');

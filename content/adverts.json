@@ -4,6 +4,7 @@
     "BDR Syndicates": "bdr-syndicates",
     "Brian Ellison Racing Club": "brian-ellison-racing-club",
     "Crest Racing": "crest-racing",
+    "Derbyshire Racing": "derbyshire-racing",
     "Dynasty Racing": "dynasty-racing",
     "Ed Dunlop Racing": "ed-dunlop-racing",
     "Emris Racing": "emris-racing",
@@ -3426,6 +3427,50 @@
       "email": "info@llhorseracing.co.uk",
       "start": "2026-12-27",
       "end": "2027-01-25"
+    },
+    {
+      "slug": "derbyshire-racing-cy-twombly",
+      "category": "flat",
+      "operator": "Derbyshire Racing",
+      "horse": "Cy Twombly",
+      "trainer": "John Mackie",
+      "thumbnail": "assets/cy-twombly-wolverhampton.webp",
+      "listingThumbnail": "assets/cy-twombly-wolverhampton.webp",
+      "previewPhoto": true,
+      "localGallery": true,
+      "gallery": [
+        [
+          "cy-twombly-wolverhampton",
+          "Lewis Edmunds and Cy Twombly win at Wolverhampton on 21 December 2026"
+        ]
+      ],
+      "arrangement": "5% and 10% shares",
+      "priceLabel": "5% for £400 upfront",
+      "upfront": "£400",
+      "ongoing": "£115 a month for 5%",
+      "options": [
+        [
+          "5%",
+          "£400",
+          "£115"
+        ],
+        [
+          "10%",
+          "£800",
+          "£210"
+        ]
+      ],
+      "description": "Lewis Edmunds sent Cy Twombly to the front approaching the final furlong at Wolverhampton on 21 December. The gelding quickly put 3½ lengths between himself and Mooretown Lad. Derbyshire Racing is offering up to 10% in John Mackie’s all-weather winner.",
+      "details": [
+        "By Mehmas out of Turuqaat, the bay gelding won over an extended mile. Derbyshire Racing expects him to relish a step up to nine furlongs or further this winter.",
+        "Derbyshire Racing has earmarked a return to Wolverhampton on Friday 8 January 2027, with an entry planned for the all-weather fixture."
+      ],
+      "actionLabel": "Visit Derbyshire Racing ↗",
+      "url": "https://www.derbyshireracing.co.uk/",
+      "email": "info@derbyshireracing.co.uk",
+      "instagram": "derbyshire_racing",
+      "start": "2026-12-30",
+      "end": "2027-01-28"
     }
   ]
 }
