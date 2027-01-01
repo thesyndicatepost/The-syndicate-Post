@@ -2,6 +2,67 @@
   "version": 1,
   "articles": [
     {
+      "slug": "winning-connections-31-december-2026",
+      "title": "Highclere share in Loughnane’s five-timer as syndicates sign off 2026 in style",
+      "category": "Winning Connections",
+      "date": "2026-12-31",
+      "author": "The Syndicate Post",
+      "featured": true,
+      "summary": "Tribe set Billy Loughnane on his way to a Lingfield five-timer as five shared ownership winners rounded off the year at Lingfield, Uttoxeter and Warwick.",
+      "body": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Tribe got off the mark at Lingfield on New Year’s Eve. By the time the afternoon was out, his jockey had ridden another four winners.",
+            "The colours of Highclere Thoroughbred Racing’s Mendelssohn syndicate were the first past the post as Billy Loughnane capped a record-breaking week with a five-timer.",
+            "Less than 24 hours after breaking Sir AP McCoy’s record aboard Tasever at Newcastle, Loughnane took his British calendar-year tally to 312."
+          ]
+        },
+        {
+          "heading": "Tribe makes it third time lucky",
+          "paragraphs": [
+            "11:40 Lingfield | 4/9 favourite",
+            "Highclere’s owners had seen George Boughey’s Tribe find one too good on each of his first two outings. This time Sand On The Run had to settle for second, with Loughnane and Tribe four lengths clear at the line."
+          ]
+        },
+        {
+          "heading": "A nose in it for Mulligans Racing Club",
+          "paragraphs": [
+            "12:15 Lingfield | 9/4",
+            "Thirty-five minutes later, the winning margin was as small as it gets. Joey Haynes and Combustion denied Methgal by a nose to give Chelsea Banham a New Year’s Eve winner for Mulligans Racing Club and David Reynolds."
+          ]
+        },
+        {
+          "heading": "Abrahamsen puts eight lengths between them",
+          "paragraphs": [
+            "13:25 Lingfield | 11/8 favourite",
+            "There was little doubt about the verdict for S A S Thoroughbreds. Archie Watson’s Abrahamsen ran away with the seven-furlong contest under Luke Morris, beating Glimmer by eight lengths for the widest winning margin of the five."
+          ]
+        },
+        {
+          "heading": "Eric Carmen springs a 12/1 surprise",
+          "paragraphs": [
+            "14:15 Uttoxeter | 12/1",
+            "At Uttoxeter, The Ed-Chester Partnership had to sit through a much closer finish. Benjamin Macey got Gary Hanmer’s Eric Carmen home by a neck from Amberelli, giving the partnership the biggest-priced winner of the five."
+          ]
+        },
+        {
+          "heading": "Conna King signs off for The B Lucky Partnership",
+          "paragraphs": [
+            "15:35 Warwick | 9/1",
+            "The final word went to The B Lucky Partnership at Warwick. Kielan Woods partnered the Fergal O’Brien-trained Conna King to a two-and-a-half-length victory over Clos Du Mouche to round off a New Year’s Eve double for shared ownership over jumps.",
+            "Looking to get involved in 2027? Browse our Syndicate Directory or see the latest Shares Available."
+          ]
+        }
+      ],
+      "image": {
+        "path": "assets/winning-connections-31-december-2026.webp",
+        "alt": "Lingfield winners Tribe, Combustion and Abrahamsen",
+        "credit": "The Syndicate Post"
+      },
+      "staticPath": "story-winning-connections-31-december-2026"
+    },
+    {
       "slug": "winning-connections-30-december-2026",
       "title": "Tasever makes history for Loughnane as Morris celebrates career-best year",
       "category": "Winning Connections",
